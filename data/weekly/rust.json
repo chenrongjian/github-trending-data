@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:08:11.744Z",
+  "generated_at": "2026-11-28T22:31:30.931Z",
   "since": "weekly",
   "language": "rust",
   "count": 7,
@@ -12,8 +12,8 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 54327,
-      "forks": 3790,
+      "stars": 54464,
+      "forks": 3793,
       "delta_stars": 1300,
       "url": "https://github.com/vercel-labs/agent-browser"
     },
@@ -25,8 +25,8 @@
       "description": "A hive mind communication platform",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 37806,
-      "forks": 4969,
+      "stars": 37818,
+      "forks": 4967,
       "delta_stars": 190,
       "url": "https://github.com/block/buzz"
     },
@@ -38,8 +38,8 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3322,
-      "forks": 344,
+      "stars": 3337,
+      "forks": 346,
       "delta_stars": 191,
       "url": "https://github.com/ModernRelay/omnigraph"
     },
@@ -51,8 +51,8 @@
       "description": "A WiFi security auditing software",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 7110,
-      "forks": 1138,
+      "stars": 7199,
+      "forks": 1146,
       "delta_stars": 396,
       "url": "https://github.com/martin-olivier/airgorah"
     },
@@ -64,8 +64,8 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5203,
-      "forks": 542,
+      "stars": 5267,
+      "forks": 554,
       "delta_stars": 396,
       "url": "https://github.com/crmne/zapfast"
     },
@@ -77,7 +77,7 @@
       "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 36588,
+      "stars": 36618,
       "forks": 1695,
       "delta_stars": 275,
       "url": "https://github.com/rustfs/rustfs"
@@ -90,8 +90,8 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 1869,
-      "forks": 203,
+      "stars": 1896,
+      "forks": 212,
       "delta_stars": 280,
       "url": "https://github.com/ViceVerse-cz/Serein"
     }
