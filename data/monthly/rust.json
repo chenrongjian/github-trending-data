@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:30.931Z",
+  "generated_at": "2026-11-29T22:45:36.893Z",
   "since": "monthly",
   "language": "rust",
   "count": 21,
@@ -12,9 +12,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 118481,
-      "forks": 7092,
-      "delta_stars": 28497,
+      "stars": 118956,
+      "forks": 7132,
+      "delta_stars": 27494,
       "url": "https://github.com/pbakaus/impeccable"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 54464,
-      "forks": 3793,
-      "delta_stars": 9765,
+      "stars": 54634,
+      "forks": 3810,
+      "delta_stars": 9856,
       "url": "https://github.com/vercel-labs/agent-browser"
     },
     {
@@ -38,8 +38,8 @@
       "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 12817,
-      "forks": 512,
+      "stars": 12828,
+      "forks": 516,
       "delta_stars": 3323,
       "url": "https://github.com/max-sixty/worktrunk"
     },
@@ -51,9 +51,9 @@
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 95911,
-      "forks": 11899,
-      "delta_stars": 4090,
+      "stars": 95973,
+      "forks": 11919,
+      "delta_stars": 4108,
       "url": "https://github.com/zed-industries/zed"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 40638,
-      "forks": 3832,
-      "delta_stars": 5727,
+      "stars": 40746,
+      "forks": 3847,
+      "delta_stars": 5770,
       "url": "https://github.com/cjpais/Handy"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 6494,
-      "forks": 1142,
-      "delta_stars": 803,
+      "stars": 6517,
+      "forks": 1143,
+      "delta_stars": 791,
       "url": "https://github.com/agentgateway/agentgateway"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 27235,
-      "forks": 2043,
-      "delta_stars": 25411,
+      "stars": 27379,
+      "forks": 2048,
+      "delta_stars": 25562,
       "url": "https://github.com/vercel-labs/agent-desktop"
     },
     {
@@ -103,9 +103,9 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 51481,
-      "forks": 2827,
-      "delta_stars": 2227,
+      "stars": 51585,
+      "forks": 2838,
+      "delta_stars": 2237,
       "url": "https://github.com/astral-sh/ruff"
     },
     {
@@ -116,9 +116,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 105414,
-      "forks": 13682,
-      "delta_stars": 5540,
+      "stars": 105527,
+      "forks": 13710,
+      "delta_stars": 5043,
       "url": "https://github.com/ruvnet/RuView"
     },
     {
@@ -129,9 +129,9 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 22540,
-      "forks": 1374,
-      "delta_stars": 7954,
+      "stars": 22739,
+      "forks": 1376,
+      "delta_stars": 8300,
       "url": "https://github.com/xerj-org/xerj"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 6593,
-      "forks": 620,
-      "delta_stars": 1503,
+      "stars": 6619,
+      "forks": 625,
+      "delta_stars": 1356,
       "url": "https://github.com/macro-inc/macro"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3337,
-      "forks": 346,
-      "delta_stars": 1544,
+      "stars": 3355,
+      "forks": 347,
+      "delta_stars": 1557,
       "url": "https://github.com/ModernRelay/omnigraph"
     },
     {
@@ -168,9 +168,9 @@
       "description": "The open-source CapCut alternative.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 22837,
-      "forks": 2817,
-      "delta_stars": 10491,
+      "stars": 23241,
+      "forks": 2868,
+      "delta_stars": 10535,
       "url": "https://github.com/jub0t/Concat"
     },
     {
@@ -181,9 +181,9 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5267,
-      "forks": 554,
-      "delta_stars": 2967,
+      "stars": 5339,
+      "forks": 565,
+      "delta_stars": 3005,
       "url": "https://github.com/crmne/zapfast"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 4245,
-      "forks": 540,
-      "delta_stars": 693,
+      "stars": 4251,
+      "forks": 541,
+      "delta_stars": 681,
       "url": "https://github.com/Mesh-LLM/mesh-llm"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 113223,
-      "forks": 4239,
-      "delta_stars": 1808,
+      "stars": 113279,
+      "forks": 4245,
+      "delta_stars": 1811,
       "url": "https://github.com/tauri-apps/tauri"
     },
     {
@@ -220,9 +220,9 @@
       "description": "A modern runtime for JavaScript and TypeScript.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 108958,
-      "forks": 6660,
-      "delta_stars": 1107,
+      "stars": 109044,
+      "forks": 6663,
+      "delta_stars": 1169,
       "url": "https://github.com/denoland/deno"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 96996,
-      "forks": 5233,
-      "delta_stars": 1020,
+      "stars": 97076,
+      "forks": 5230,
+      "delta_stars": 1037,
       "url": "https://github.com/oven-sh/bun"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 16557,
-      "forks": 1269,
-      "delta_stars": 2585,
+      "stars": 16595,
+      "forks": 1274,
+      "delta_stars": 2376,
       "url": "https://github.com/akitaonrails/ai-memory"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 25737,
-      "forks": 2455,
-      "delta_stars": 1846,
+      "stars": 25777,
+      "forks": 2469,
+      "delta_stars": 1793,
       "url": "https://github.com/CapSoftware/Cap"
     },
     {
@@ -272,9 +272,9 @@
       "description": "The Rust package manager",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 15817,
-      "forks": 3304,
-      "delta_stars": 203,
+      "stars": 15826,
+      "forks": 3316,
+      "delta_stars": 216,
       "url": "https://github.com/rust-lang/cargo"
     }
   ]

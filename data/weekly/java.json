@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:30.931Z",
+  "generated_at": "2026-11-29T22:45:36.893Z",
   "since": "weekly",
   "language": "java",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "JDK main-line development https://openjdk.org/projects/jdk",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 23592,
+      "stars": 23596,
       "forks": 6558,
-      "delta_stars": 40,
+      "delta_stars": 38,
       "url": "https://github.com/openjdk/jdk"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Morphe Patches",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5238,
-      "forks": 439,
-      "delta_stars": 210,
+      "stars": 5258,
+      "forks": 442,
+      "delta_stars": 200,
       "url": "https://github.com/MorpheApp/morphe-patches"
     },
     {
@@ -38,9 +38,9 @@
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 48657,
-      "forks": 16212,
-      "delta_stars": 120,
+      "stars": 48667,
+      "forks": 16216,
+      "delta_stars": 107,
       "url": "https://github.com/jeecgboot/JeecgBoot"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 34616,
-      "forks": 8733,
-      "delta_stars": 25,
+      "stars": 34620,
+      "forks": 8735,
+      "delta_stars": 26,
       "url": "https://github.com/SeleniumHQ/selenium"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1453,
-      "forks": 89,
-      "delta_stars": 41,
+      "stars": 1460,
+      "forks": 93,
+      "delta_stars": 34,
       "url": "https://github.com/jean-voila/FeurStagram"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 6263,
-      "forks": 1226,
-      "delta_stars": 41,
+      "stars": 6275,
+      "forks": 1228,
+      "delta_stars": 40,
       "url": "https://github.com/TGX-Android/Telegram-X"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12296,
-      "forks": 2696,
-      "delta_stars": 24,
+      "stars": 12299,
+      "forks": 2697,
+      "delta_stars": 21,
       "url": "https://github.com/StarRocks/starrocks"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 41008,
-      "forks": 4040,
-      "delta_stars": 158,
+      "stars": 41030,
+      "forks": 4044,
+      "delta_stars": 162,
       "url": "https://github.com/TeamNewPipe/NewPipe"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 38108,
-      "forks": 9261,
-      "delta_stars": 122,
+      "stars": 38125,
+      "forks": 9266,
+      "delta_stars": 130,
       "url": "https://github.com/keycloak/keycloak"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Apache NiFi",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 6344,
-      "forks": 3009,
-      "delta_stars": 14,
+      "stars": 6346,
+      "forks": 3010,
+      "delta_stars": 13,
       "url": "https://github.com/apache/nifi"
     },
     {
@@ -142,9 +142,9 @@
       "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
       "language": "Kotlin",
       "language_color": "#A97BFF",
-      "stars": 3791,
-      "forks": 509,
-      "delta_stars": 144,
+      "stars": 3813,
+      "forks": 511,
+      "delta_stars": 154,
       "url": "https://github.com/MewX/light-novel-library_Wenku8_Android"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 78739,
-      "forks": 26132,
-      "delta_stars": 341,
+      "stars": 78827,
+      "forks": 26133,
+      "delta_stars": 353,
       "url": "https://github.com/elastic/elasticsearch"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 65927,
-      "forks": 8500,
-      "delta_stars": 571,
+      "stars": 66003,
+      "forks": 8514,
+      "delta_stars": 580,
       "url": "https://github.com/termux/termux-app"
     },
     {
@@ -181,7 +181,7 @@
       "description": "Apache ZooKeeper",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12837,
+      "stars": 12838,
       "forks": 7328,
       "delta_stars": 6,
       "url": "https://github.com/apache/zookeeper"
@@ -194,8 +194,8 @@
       "description": "LeviLauncher for Android",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 751,
-      "forks": 225,
+      "stars": 752,
+      "forks": 227,
       "delta_stars": 24,
       "url": "https://github.com/LiteLDev/LeviLauncher-Android"
     },
@@ -207,9 +207,9 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 25698,
+      "stars": 25716,
       "forks": 3594,
-      "delta_stars": 128,
+      "delta_stars": 122,
       "url": "https://github.com/LSPosed/LSPosed"
     },
     {
@@ -221,8 +221,8 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 9460,
-      "forks": 3719,
-      "delta_stars": 13,
+      "forks": 3720,
+      "delta_stars": 14,
       "url": "https://github.com/apache/iceberg"
     },
     {
@@ -233,8 +233,8 @@
       "description": "Model-rocketry aerodynamics and trajectory simulation software",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 3290,
-      "forks": 726,
+      "stars": 3293,
+      "forks": 728,
       "delta_stars": 23,
       "url": "https://github.com/openrocket/openrocket"
     }

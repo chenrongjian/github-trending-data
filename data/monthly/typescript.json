@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:30.931Z",
+  "generated_at": "2026-11-29T22:45:36.893Z",
   "since": "monthly",
   "language": "typescript",
   "count": 21,
@@ -12,9 +12,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 28795,
-      "forks": 4090,
-      "delta_stars": 22900,
+      "stars": 29067,
+      "forks": 4128,
+      "delta_stars": 23013,
       "url": "https://github.com/milind-soni/OpenMausBot"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 82907,
-      "forks": 14595,
-      "delta_stars": 51428,
+      "stars": 83857,
+      "forks": 14725,
+      "delta_stars": 52086,
       "url": "https://github.com/pingdotgg/t3code"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 120405,
-      "forks": 10471,
-      "delta_stars": 17228,
+      "stars": 120653,
+      "forks": 10497,
+      "delta_stars": 17127,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15545,
-      "forks": 1478,
-      "delta_stars": 5746,
+      "stars": 15688,
+      "forks": 1481,
+      "delta_stars": 5859,
       "url": "https://github.com/backnotprop/plannotator"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 13883,
-      "forks": 1694,
-      "delta_stars": 4912,
+      "stars": 14256,
+      "forks": 1750,
+      "delta_stars": 5210,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 92041,
-      "forks": 8586,
-      "delta_stars": 18066,
+      "stars": 92667,
+      "forks": 8661,
+      "delta_stars": 17828,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -90,9 +90,9 @@
       "description": "ThinkRail is the agentic IDE that gets better every time you use it",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 8486,
-      "forks": 542,
-      "delta_stars": 4916,
+      "stars": 8497,
+      "forks": 544,
+      "delta_stars": 3807,
       "url": "https://github.com/JetBrains/thinkrail"
     },
     {
@@ -103,9 +103,9 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 13912,
-      "forks": 1740,
-      "delta_stars": 6546,
+      "stars": 13999,
+      "forks": 1758,
+      "delta_stars": 6395,
       "url": "https://github.com/CopilotKit/OpenBot"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 41266,
-      "forks": 3666,
-      "delta_stars": 4453,
+      "stars": 41391,
+      "forks": 3686,
+      "delta_stars": 4396,
       "url": "https://github.com/vercel-labs/skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "🎥 Make videos programmatically with React",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 76351,
-      "forks": 6554,
-      "delta_stars": 8195,
+      "stars": 76565,
+      "forks": 6588,
+      "delta_stars": 8003,
       "url": "https://github.com/remotion-dev/remotion"
     },
     {
@@ -142,9 +142,9 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 59757,
-      "forks": 8644,
-      "delta_stars": 16970,
+      "stars": 60179,
+      "forks": 8734,
+      "delta_stars": 16890,
       "url": "https://github.com/tashfeenahmed/freellmapi"
     },
     {
@@ -155,9 +155,9 @@
       "description": "📨 The ultimate agentic social media scheduling tool 🤖",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 42595,
-      "forks": 8163,
-      "delta_stars": 3681,
+      "stars": 42669,
+      "forks": 8185,
+      "delta_stars": 2824,
       "url": "https://github.com/gitroomhq/postiz-app"
     },
     {
@@ -168,9 +168,9 @@
       "description": "An open-source AI coding agent that lives in your terminal.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 31011,
-      "forks": 3591,
-      "delta_stars": 2384,
+      "stars": 31038,
+      "forks": 3598,
+      "delta_stars": 2386,
       "url": "https://github.com/QwenLM/qwen-code"
     },
     {
@@ -181,9 +181,9 @@
       "description": "一分钟搭建影视站，支持Docker等部署方式",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 26048,
-      "forks": 31812,
-      "delta_stars": 3881,
+      "stars": 26182,
+      "forks": 31849,
+      "delta_stars": 3733,
       "url": "https://github.com/LibreSpark/LibreTV"
     },
     {
@@ -194,9 +194,9 @@
       "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), billion-context is all you need .",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 8661,
-      "forks": 706,
-      "delta_stars": 5601,
+      "stars": 8722,
+      "forks": 712,
+      "delta_stars": 5513,
       "url": "https://github.com/ranxianglei/billion-context"
     },
     {
@@ -207,9 +207,9 @@
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 86226,
-      "forks": 16370,
-      "delta_stars": 2931,
+      "stars": 86261,
+      "forks": 16375,
+      "delta_stars": 2929,
       "url": "https://github.com/lobehub/lobehub"
     },
     {
@@ -220,9 +220,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 22062,
-      "forks": 2192,
-      "delta_stars": 5153,
+      "stars": 22160,
+      "forks": 2193,
+      "delta_stars": 5240,
       "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
@@ -233,9 +233,9 @@
       "description": "The open-source repo for docs.github.com",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 21568,
-      "forks": 69771,
-      "delta_stars": 793,
+      "stars": 21582,
+      "forks": 69803,
+      "delta_stars": 787,
       "url": "https://github.com/github/docs"
     },
     {
@@ -246,9 +246,9 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 7323,
-      "forks": 668,
-      "delta_stars": 578,
+      "stars": 7329,
+      "forks": 671,
+      "delta_stars": 523,
       "url": "https://github.com/anthropics/sandbox-runtime"
     },
     {
@@ -259,9 +259,9 @@
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 109307,
-      "forks": 15026,
-      "delta_stars": 1156,
+      "stars": 109380,
+      "forks": 15043,
+      "delta_stars": 1214,
       "url": "https://github.com/google-gemini/gemini-cli"
     },
     {
@@ -272,9 +272,9 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 10113,
-      "forks": 1808,
-      "delta_stars": 4045,
+      "stars": 10195,
+      "forks": 1834,
+      "delta_stars": 4054,
       "url": "https://github.com/elie222/rakazo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:30.931Z",
+  "generated_at": "2026-11-29T22:45:36.893Z",
   "since": "weekly",
   "language": "rust",
   "count": 7,
@@ -12,9 +12,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 54464,
-      "forks": 3793,
-      "delta_stars": 1300,
+      "stars": 54634,
+      "forks": 3810,
+      "delta_stars": 1290,
       "url": "https://github.com/vercel-labs/agent-browser"
     },
     {
@@ -25,9 +25,9 @@
       "description": "A hive mind communication platform",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 37818,
-      "forks": 4967,
-      "delta_stars": 190,
+      "stars": 37841,
+      "forks": 4970,
+      "delta_stars": 196,
       "url": "https://github.com/block/buzz"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3337,
-      "forks": 346,
-      "delta_stars": 191,
+      "stars": 3355,
+      "forks": 347,
+      "delta_stars": 174,
       "url": "https://github.com/ModernRelay/omnigraph"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A WiFi security auditing software",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 7199,
-      "forks": 1146,
-      "delta_stars": 396,
+      "stars": 7242,
+      "forks": 1150,
+      "delta_stars": 385,
       "url": "https://github.com/martin-olivier/airgorah"
     },
     {
@@ -64,9 +64,9 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5267,
-      "forks": 554,
-      "delta_stars": 396,
+      "stars": 5338,
+      "forks": 565,
+      "delta_stars": 400,
       "url": "https://github.com/crmne/zapfast"
     },
     {
@@ -77,9 +77,9 @@
       "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 36618,
-      "forks": 1695,
-      "delta_stars": 275,
+      "stars": 36645,
+      "forks": 1701,
+      "delta_stars": 281,
       "url": "https://github.com/rustfs/rustfs"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 1896,
-      "forks": 212,
-      "delta_stars": 280,
+      "stars": 1927,
+      "forks": 219,
+      "delta_stars": 231,
       "url": "https://github.com/ViceVerse-cz/Serein"
     }
   ]

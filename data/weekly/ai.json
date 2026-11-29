@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:30.931Z",
+  "generated_at": "2026-11-29T22:45:36.893Z",
   "since": "weekly",
   "language": "ai",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15545,
-      "forks": 1478,
-      "delta_stars": 1596,
+      "stars": 15688,
+      "forks": 1481,
+      "delta_stars": 1487,
       "url": "https://github.com/backnotprop/plannotator"
     },
     {
@@ -25,9 +25,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 13883,
-      "forks": 1694,
-      "delta_stars": 2616,
+      "stars": 14256,
+      "forks": 1750,
+      "delta_stars": 2587,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 11613,
-      "forks": 850,
-      "delta_stars": 2008,
+      "stars": 11753,
+      "forks": 854,
+      "delta_stars": 1866,
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 4830,
-      "forks": 721,
-      "delta_stars": 1424,
+      "stars": 5225,
+      "forks": 768,
+      "delta_stars": 1695,
       "url": "https://github.com/n8n-io/nod"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 57067,
-      "forks": 4718,
-      "delta_stars": 2335,
+      "stars": 57225,
+      "forks": 4722,
+      "delta_stars": 2117,
       "url": "https://github.com/alibaba/open-code-review"
     },
     {
@@ -77,9 +77,9 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 76817,
-      "forks": 6865,
-      "delta_stars": 5072,
+      "stars": 77433,
+      "forks": 6951,
+      "delta_stars": 5043,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 59712,
-      "forks": 4851,
-      "delta_stars": 1150,
+      "stars": 59824,
+      "forks": 4850,
+      "delta_stars": 1105,
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 8834,
-      "forks": 1577,
-      "delta_stars": 1332,
+      "stars": 9026,
+      "forks": 1588,
+      "delta_stars": 1279,
       "url": "https://github.com/tradermonty/claude-trading-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 22062,
-      "forks": 2192,
-      "delta_stars": 1185,
+      "stars": 22160,
+      "forks": 2193,
+      "delta_stars": 1105,
       "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
@@ -129,9 +129,9 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 33684,
-      "forks": 2628,
-      "delta_stars": 2306,
+      "stars": 33862,
+      "forks": 2643,
+      "delta_stars": 2042,
       "url": "https://github.com/meta/astryx"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 54592,
-      "forks": 3883,
-      "delta_stars": 950,
+      "stars": 55015,
+      "forks": 3914,
+      "delta_stars": 1179,
       "url": "https://github.com/obsidianmd/obsidian-skills"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 32071,
-      "forks": 2864,
-      "delta_stars": 1280,
+      "stars": 32138,
+      "forks": 2870,
+      "delta_stars": 1163,
       "url": "https://github.com/dream-num/univer"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 12275,
-      "forks": 1017,
-      "delta_stars": 3169,
+      "stars": 12623,
+      "forks": 1034,
+      "delta_stars": 3065,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     }
   ]
