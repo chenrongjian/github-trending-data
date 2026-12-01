@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "monthly",
   "language": "shell",
   "count": 17,
@@ -12,9 +12,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 329842,
-      "forks": 29383,
-      "delta_stars": 24768,
+      "stars": 331064,
+      "forks": 29518,
+      "delta_stars": 23735,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 55015,
-      "forks": 3914,
-      "delta_stars": 4462,
+      "stars": 55420,
+      "forks": 3929,
+      "delta_stars": 5009,
       "url": "https://github.com/obsidianmd/obsidian-skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 41402,
-      "forks": 5443,
-      "delta_stars": 13043,
+      "stars": 41620,
+      "forks": 5467,
+      "delta_stars": 10613,
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 4262,
+      "stars": 4267,
       "forks": 286,
-      "delta_stars": 741,
+      "delta_stars": 298,
       "url": "https://github.com/expo/skills"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 96279,
-      "forks": 10704,
-      "delta_stars": 1366,
+      "stars": 96314,
+      "forks": 10706,
+      "delta_stars": 1389,
       "url": "https://github.com/nvm-sh/nvm"
     },
     {
@@ -77,9 +77,9 @@
       "description": "This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 years under our belt covering all things DevOps, including Principles, Processes, Tooling and Use Cases surrounding this vast topic.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 30964,
+      "stars": 30963,
       "forks": 6811,
-      "delta_stars": 1131,
+      "delta_stars": 1104,
       "url": "https://github.com/MichaelCade/90DaysOfDevOps"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 335534,
-      "forks": 28255,
-      "delta_stars": 30198,
+      "stars": 336581,
+      "forks": 28360,
+      "delta_stars": 29187,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 62291,
-      "forks": 3406,
-      "delta_stars": 827,
+      "stars": 62312,
+      "forks": 3407,
+      "delta_stars": 793,
       "url": "https://github.com/pi-hole/pi-hole"
     },
     {
@@ -116,9 +116,9 @@
       "description": "最好用的 sing-box 一键安装脚本 & 管理脚本，自动创建 Hysteria2 协议；支持 TUIC，Trojan，REALITY 等所有常见的协议",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 5735,
-      "forks": 1925,
-      "delta_stars": 630,
+      "stars": 5752,
+      "forks": 1929,
+      "delta_stars": 596,
       "url": "https://github.com/233boy/sing-box"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 9150,
-      "forks": 758,
-      "delta_stars": 8181,
+      "stars": 9898,
+      "forks": 833,
+      "delta_stars": 9394,
       "url": "https://github.com/mjmirza/app-store-compliance"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 171712,
-      "forks": 27957,
-      "delta_stars": 6574,
+      "stars": 172386,
+      "forks": 28073,
+      "delta_stars": 7110,
       "url": "https://github.com/msitarzewski/agency-agents"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 3522,
-      "forks": 372,
-      "delta_stars": 318,
+      "stars": 3549,
+      "forks": 373,
+      "delta_stars": 320,
       "url": "https://github.com/cloudflare/skills"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Claude Code skill to support Android app's reverse engineering",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 8828,
-      "forks": 1013,
-      "delta_stars": 494,
+      "stars": 8831,
+      "forks": 1014,
+      "delta_stars": 260,
       "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill"
     },
     {
@@ -181,9 +181,9 @@
       "description": "OSS-Fuzz - continuous fuzzing for open source software.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 12996,
-      "forks": 3023,
-      "delta_stars": 200,
+      "stars": 12995,
+      "forks": 3024,
+      "delta_stars": 191,
       "url": "https://github.com/google/oss-fuzz"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2343,
+      "stars": 2346,
       "forks": 111,
-      "delta_stars": 281,
+      "delta_stars": 252,
       "url": "https://github.com/StressOzz/Zapret-Manager"
     },
     {
@@ -207,9 +207,9 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 190901,
-      "forks": 27037,
-      "delta_stars": 1524,
+      "stars": 190971,
+      "forks": 27041,
+      "delta_stars": 1551,
       "url": "https://github.com/ohmyzsh/ohmyzsh"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 22531,
+      "stars": 22535,
       "forks": 5564,
-      "delta_stars": 390,
+      "delta_stars": 353,
       "url": "https://github.com/mack-a/v2ray-agent"
     }
   ]

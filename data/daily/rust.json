@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "daily",
   "language": "rust",
   "count": 14,
@@ -12,8 +12,8 @@
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 46285,
-      "forks": 3291,
+      "stars": 46312,
+      "forks": 3302,
       "delta_stars": 27,
       "url": "https://github.com/janhq/jan"
     },
@@ -25,9 +25,9 @@
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 6305,
-      "forks": 256,
-      "delta_stars": 89,
+      "stars": 6336,
+      "forks": 261,
+      "delta_stars": 39,
       "url": "https://github.com/malisper/pgrust"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Extremely fast Query Engine for DataFrames, written in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 40586,
-      "forks": 3279,
-      "delta_stars": 21,
+      "stars": 40610,
+      "forks": 3283,
+      "delta_stars": 19,
       "url": "https://github.com/pola-rs/polars"
     },
     {
@@ -51,9 +51,9 @@
       "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 31836,
-      "forks": 2897,
-      "delta_stars": 66,
+      "stars": 32010,
+      "forks": 2918,
+      "delta_stars": 123,
       "url": "https://github.com/t8y2/dbx"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 45946,
+      "stars": 45949,
       "forks": 6708,
-      "delta_stars": 11,
+      "delta_stars": 9,
       "url": "https://github.com/juspay/hyperswitch"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 34528,
-      "forks": 3619,
-      "delta_stars": 86,
+      "stars": 34656,
+      "forks": 3628,
+      "delta_stars": 83,
       "url": "https://github.com/lbjlaq/Antigravity-Manager"
     },
     {
@@ -90,9 +90,9 @@
       "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5611,
-      "forks": 459,
-      "delta_stars": 9,
+      "stars": 5626,
+      "forks": 504,
+      "delta_stars": 11,
       "url": "https://github.com/SaladDay/cc-switch-cli"
     },
     {
@@ -103,9 +103,9 @@
       "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 9312,
-      "forks": 1037,
-      "delta_stars": 9,
+      "stars": 9333,
+      "forks": 1036,
+      "delta_stars": 13,
       "url": "https://github.com/0xPlaygrounds/rig"
     },
     {
@@ -116,9 +116,9 @@
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 88211,
-      "forks": 5678,
-      "delta_stars": 92,
+      "stars": 88367,
+      "forks": 5691,
+      "delta_stars": 128,
       "url": "https://github.com/rtk-ai/rtk"
     },
     {
@@ -129,9 +129,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 132076,
-      "forks": 21409,
-      "delta_stars": 133,
+      "stars": 132316,
+      "forks": 21468,
+      "delta_stars": 188,
       "url": "https://github.com/rustdesk/rustdesk"
     },
     {
@@ -142,8 +142,8 @@
       "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 11884,
-      "forks": 1390,
+      "stars": 11916,
+      "forks": 1391,
       "delta_stars": 27,
       "url": "https://github.com/perspective-dev/perspective"
     },
@@ -155,9 +155,9 @@
       "description": "Generate any location from the real world in Minecraft with a high level of detail.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 18899,
-      "forks": 1596,
-      "delta_stars": 13,
+      "stars": 18935,
+      "forks": 1601,
+      "delta_stars": 20,
       "url": "https://github.com/louis-e/arnis"
     },
     {
@@ -168,9 +168,9 @@
       "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 9828,
-      "forks": 858,
-      "delta_stars": 12,
+      "stars": 9845,
+      "forks": 863,
+      "delta_stars": 8,
       "url": "https://github.com/wealthfolio/wealthfolio"
     },
     {
@@ -181,9 +181,9 @@
       "description": "A Flash Player emulator written in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 18992,
-      "forks": 1210,
-      "delta_stars": 11,
+      "stars": 19008,
+      "forks": 1215,
+      "delta_stars": 17,
       "url": "https://github.com/ruffle-rs/ruffle"
     }
   ]

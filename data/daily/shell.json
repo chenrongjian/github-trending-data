@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "daily",
   "language": "shell",
   "count": 17,
@@ -12,9 +12,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 329841,
-      "forks": 29383,
-      "delta_stars": 825,
+      "stars": 331064,
+      "forks": 29518,
+      "delta_stars": 911,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 9150,
-      "forks": 757,
-      "delta_stars": 717,
+      "stars": 9898,
+      "forks": 833,
+      "delta_stars": 538,
       "url": "https://github.com/mjmirza/app-store-compliance"
     },
     {
@@ -38,8 +38,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 96279,
-      "forks": 10704,
+      "stars": 96314,
+      "forks": 10706,
       "delta_stars": 32,
       "url": "https://github.com/nvm-sh/nvm"
     },
@@ -51,9 +51,9 @@
       "description": "Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2947,
-      "forks": 545,
-      "delta_stars": 14,
+      "stars": 2961,
+      "forks": 546,
+      "delta_stars": 13,
       "url": "https://github.com/liandu2024/Open-Box"
     },
     {
@@ -66,7 +66,7 @@
       "language_color": "#89e051",
       "stars": 768,
       "forks": 64,
-      "delta_stars": 3,
+      "delta_stars": 2,
       "url": "https://github.com/itsnotkubrick/3X-UI_KIT"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 1685,
-      "forks": 276,
-      "delta_stars": 2,
+      "stars": 1684,
+      "forks": 277,
+      "delta_stars": 0,
       "url": "https://github.com/microsoft/azure-skills"
     },
     {
@@ -90,9 +90,9 @@
       "description": "最好用的 V2Ray 一键安装脚本 & 管理脚本",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 29935,
+      "stars": 29942,
       "forks": 16487,
-      "delta_stars": 3,
+      "delta_stars": 6,
       "url": "https://github.com/233boy/v2ray"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 3522,
-      "forks": 372,
-      "delta_stars": 14,
+      "stars": 3549,
+      "forks": 373,
+      "delta_stars": 28,
       "url": "https://github.com/cloudflare/skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 335534,
-      "forks": 28255,
-      "delta_stars": 775,
+      "stars": 336581,
+      "forks": 28360,
+      "delta_stars": 895,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -129,8 +129,8 @@
       "description": "",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 12069,
-      "forks": 1590,
+      "stars": 12080,
+      "forks": 1592,
       "delta_stars": 10,
       "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds"
     },
@@ -142,9 +142,9 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2343,
+      "stars": 2346,
       "forks": 111,
-      "delta_stars": 4,
+      "delta_stars": 5,
       "url": "https://github.com/StressOzz/Zapret-Manager"
     },
     {
@@ -155,9 +155,9 @@
       "description": "A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 11582,
-      "forks": 1135,
-      "delta_stars": 6,
+      "stars": 11586,
+      "forks": 1136,
+      "delta_stars": 3,
       "url": "https://github.com/edoardottt/awesome-hacker-search-engines"
     },
     {
@@ -168,9 +168,9 @@
       "description": "OSS-Fuzz - continuous fuzzing for open source software.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 12996,
-      "forks": 3023,
-      "delta_stars": 4,
+      "stars": 12995,
+      "forks": 3024,
+      "delta_stars": 3,
       "url": "https://github.com/google/oss-fuzz"
     },
     {
@@ -181,9 +181,9 @@
       "description": "n8n skillset for Claude Code to build flawless n8n workflows",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 6735,
-      "forks": 1097,
-      "delta_stars": 6,
+      "stars": 6740,
+      "forks": 1098,
+      "delta_stars": 3,
       "url": "https://github.com/czlonkowski/n8n-skills"
     },
     {
@@ -194,9 +194,9 @@
       "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 4262,
+      "stars": 4267,
       "forks": 286,
-      "delta_stars": 9,
+      "delta_stars": 3,
       "url": "https://github.com/expo/skills"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get reviewable results with a receipt for each item showing what changed, which checks ran, and what needs your attention. Available for Claude Code, Codex, and Cursor.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 511,
-      "forks": 32,
-      "delta_stars": 4,
+      "stars": 559,
+      "forks": 40,
+      "delta_stars": 48,
       "url": "https://github.com/orwa-mahmoud/nightshift"
     },
     {
@@ -220,9 +220,9 @@
       "description": "🧰 The official Apps repository for Home Assistant",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2280,
+      "stars": 2281,
       "forks": 1876,
-      "delta_stars": 0,
+      "delta_stars": 2,
       "url": "https://github.com/home-assistant/apps"
     }
   ]

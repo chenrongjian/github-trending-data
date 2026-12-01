@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "monthly",
   "language": "php",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 67283,
-      "forks": 6135,
-      "delta_stars": 2100,
+      "stars": 67389,
+      "forks": 6159,
+      "delta_stars": 2172,
       "url": "https://github.com/coollabsio/coolify"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The Symfony PHP framework",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 31489,
-      "forks": 9965,
-      "delta_stars": 549,
+      "stars": 31494,
+      "forks": 9967,
+      "delta_stars": 559,
       "url": "https://github.com/symfony/symfony"
     },
     {
@@ -38,9 +38,9 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 37683,
-      "forks": 5399,
-      "delta_stars": 427,
+      "stars": 37692,
+      "forks": 5401,
+      "delta_stars": 407,
       "url": "https://github.com/nextcloud/server"
     },
     {
@@ -51,9 +51,9 @@
       "description": "mailcow: dockerized - 🐮 + 🐋 = 💕",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 13894,
-      "forks": 1882,
-      "delta_stars": 199,
+      "stars": 13896,
+      "forks": 1884,
+      "delta_stars": 198,
       "url": "https://github.com/mailcow/mailcow-dockerized"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The Roundcube Webmail suite",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 7307,
+      "stars": 7311,
       "forks": 1828,
-      "delta_stars": 65,
+      "delta_stars": 64,
       "url": "https://github.com/roundcube/roundcubemail"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10613,
-      "forks": 10665,
-      "delta_stars": 63,
+      "stars": 10617,
+      "forks": 10669,
+      "delta_stars": 62,
       "url": "https://github.com/woocommerce/woocommerce"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Laravel is a web application framework with expressive, elegant syntax.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 35245,
-      "forks": 12219,
-      "delta_stars": 298,
+      "stars": 35286,
+      "forks": 12270,
+      "delta_stars": 333,
       "url": "https://github.com/laravel/framework"
     },
     {
@@ -103,9 +103,9 @@
       "description": "📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10919,
-      "forks": 1133,
-      "delta_stars": 207,
+      "stars": 10923,
+      "forks": 1134,
+      "delta_stars": 190,
       "url": "https://github.com/nextcloud/all-in-one"
     },
     {
@@ -118,7 +118,7 @@
       "language_color": "#4F5D95",
       "stars": 29601,
       "forks": 4875,
-      "delta_stars": 58,
+      "delta_stars": 52,
       "url": "https://github.com/composer/composer"
     },
     {
@@ -129,9 +129,9 @@
       "description": "openmediavault is the next generation network attached storage (NAS) solution based on Debian Linux. Thanks to the modular design of the framework it can be enhanced via plugins. openmediavault is primarily designed to be used in home environments or small home offices.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 7126,
-      "forks": 622,
-      "delta_stars": 94,
+      "stars": 7130,
+      "forks": 623,
+      "delta_stars": 91,
       "url": "https://github.com/openmediavault/openmediavault"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5189,
-      "forks": 898,
-      "delta_stars": 87,
+      "stars": 5191,
+      "forks": 897,
+      "delta_stars": 80,
       "url": "https://github.com/kimai/kimai"
     },
     {
@@ -155,9 +155,9 @@
       "description": "The classic email sending library for PHP",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 22353,
-      "forks": 9758,
-      "delta_stars": 60,
+      "stars": 22356,
+      "forks": 9760,
+      "delta_stars": 56,
       "url": "https://github.com/PHPMailer/PHPMailer"
     },
     {
@@ -168,9 +168,9 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 15286,
-      "forks": 4088,
-      "delta_stars": 191,
+      "stars": 15300,
+      "forks": 4092,
+      "delta_stars": 186,
       "url": "https://github.com/grokability/snipe-it"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Guzzle, an extensible PHP HTTP client",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 23445,
-      "forks": 2397,
-      "delta_stars": 22,
+      "stars": 23446,
+      "forks": 2399,
+      "delta_stars": 21,
       "url": "https://github.com/guzzle/guzzle"
     },
     {
@@ -195,8 +195,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 23601,
-      "forks": 1766,
-      "delta_stars": 35,
+      "forks": 1767,
+      "delta_stars": 34,
       "url": "https://github.com/livewire/livewire"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 1329,
-      "forks": 141,
-      "delta_stars": 1327,
+      "stars": 1373,
+      "forks": 147,
+      "delta_stars": 1298,
       "url": "https://github.com/metadist/synaplan"
     },
     {
@@ -220,9 +220,9 @@
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10630,
-      "forks": 2818,
-      "delta_stars": 301,
+      "stars": 10633,
+      "forks": 2820,
+      "delta_stars": 224,
       "url": "https://github.com/invoiceninja/invoiceninja"
     },
     {
@@ -233,9 +233,9 @@
       "description": "SuiteCRM - Open source CRM for the world",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5891,
+      "stars": 5892,
       "forks": 2448,
-      "delta_stars": 83,
+      "delta_stars": 73,
       "url": "https://github.com/SuiteCRM/SuiteCRM"
     },
     {
@@ -246,9 +246,9 @@
       "description": "The PHP Unit Testing framework.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 20078,
+      "stars": 20077,
       "forks": 2211,
-      "delta_stars": 30,
+      "delta_stars": 27,
       "url": "https://github.com/sebastianbergmann/phpunit"
     },
     {
@@ -260,8 +260,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 7982,
-      "forks": 3625,
-      "delta_stars": 33,
+      "forks": 3630,
+      "delta_stars": 31,
       "url": "https://github.com/phpmyadmin/phpmyadmin"
     }
   ]

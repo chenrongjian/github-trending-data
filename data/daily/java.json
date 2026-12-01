@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "daily",
   "language": "java",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "JDK main-line development https://openjdk.org/projects/jdk",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 23596,
-      "forks": 6558,
-      "delta_stars": 6,
+      "stars": 23601,
+      "forks": 6561,
+      "delta_stars": 8,
       "url": "https://github.com/openjdk/jdk"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 38125,
-      "forks": 9266,
-      "delta_stars": 15,
+      "stars": 38148,
+      "forks": 9272,
+      "delta_stars": 18,
       "url": "https://github.com/keycloak/keycloak"
     },
     {
@@ -38,9 +38,9 @@
       "description": "🔎 Open source distributed and RESTful search engine.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 14090,
-      "forks": 3028,
-      "delta_stars": 3,
+      "stars": 14096,
+      "forks": 3030,
+      "delta_stars": 6,
       "url": "https://github.com/opensearch-project/OpenSearch"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 52571,
+      "stars": 52584,
       "forks": 4477,
-      "delta_stars": 9,
+      "delta_stars": 12,
       "url": "https://github.com/dbeaver/dbeaver"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 10723,
-      "forks": 1542,
-      "delta_stars": 3,
+      "stars": 10728,
+      "forks": 1546,
+      "delta_stars": 1,
       "url": "https://github.com/microsoft/copilot-sdk"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4545,
-      "forks": 884,
-      "delta_stars": 3,
+      "stars": 4561,
+      "forks": 886,
+      "delta_stars": 10,
       "url": "https://github.com/DependencyTrack/dependency-track"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Disable Player Chat Reporting and make user messages untrackable.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1287,
+      "stars": 1292,
       "forks": 314,
-      "delta_stars": 3,
+      "delta_stars": 4,
       "url": "https://github.com/Aizistral-Studios/No-Chat-Reports"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 729,
-      "forks": 97,
-      "delta_stars": 9,
+      "stars": 747,
+      "forks": 99,
+      "delta_stars": 12,
       "url": "https://github.com/AbdurazaaqMohammed/MP-Manager"
     },
     {
@@ -117,7 +117,7 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 2129,
-      "forks": 582,
+      "forks": 583,
       "delta_stars": 0,
       "url": "https://github.com/apache/polaris"
     },
@@ -129,9 +129,9 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 25037,
-      "forks": 6630,
-      "delta_stars": 3,
+      "stars": 25039,
+      "forks": 6631,
+      "delta_stars": 4,
       "url": "https://github.com/apache/skywalking"
     },
     {
@@ -143,8 +143,8 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 5990,
-      "forks": 1578,
-      "delta_stars": 1,
+      "forks": 1580,
+      "delta_stars": 0,
       "url": "https://github.com/strimzi/strimzi-kafka-operator"
     },
     {
@@ -155,9 +155,9 @@
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 13455,
-      "forks": 2718,
-      "delta_stars": 0,
+      "stars": 13460,
+      "forks": 2722,
+      "delta_stars": 6,
       "url": "https://github.com/langchain4j/langchain4j"
     },
     {
@@ -168,8 +168,8 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 9841,
-      "forks": 2482,
+      "stars": 9845,
+      "forks": 2479,
       "delta_stars": 3,
       "url": "https://github.com/apache/seatunnel"
     },
@@ -181,8 +181,8 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12299,
-      "forks": 2697,
+      "stars": 12300,
+      "forks": 2698,
       "delta_stars": 3,
       "url": "https://github.com/StarRocks/starrocks"
     },
@@ -194,9 +194,9 @@
       "description": "Apache NiFi",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 6346,
+      "stars": 6348,
       "forks": 3010,
-      "delta_stars": 2,
+      "delta_stars": 3,
       "url": "https://github.com/apache/nifi"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 30394,
-      "forks": 3556,
-      "delta_stars": 9,
+      "stars": 30407,
+      "forks": 3565,
+      "delta_stars": 12,
       "url": "https://github.com/kestra-io/kestra"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Apache Fineract",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 2682,
-      "forks": 3031,
-      "delta_stars": 3,
+      "stars": 2689,
+      "forks": 3038,
+      "delta_stars": 8,
       "url": "https://github.com/apache/fineract"
     },
     {
@@ -233,7 +233,7 @@
       "description": "Apache Solr open-source search software",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1710,
+      "stars": 1711,
       "forks": 874,
       "delta_stars": 1,
       "url": "https://github.com/apache/solr"

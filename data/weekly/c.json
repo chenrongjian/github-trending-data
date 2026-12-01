@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "weekly",
   "language": "c",
-  "count": 11,
+  "count": 12,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1569,
-      "forks": 140,
-      "delta_stars": 162,
+      "stars": 1592,
+      "forks": 143,
+      "delta_stars": 122,
       "url": "https://github.com/Gamer92000/echo-dot-assist"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 18068,
-      "forks": 1231,
-      "delta_stars": 166,
+      "stars": 18101,
+      "forks": 1233,
+      "delta_stars": 182,
       "url": "https://github.com/semgrep/semgrep"
     },
     {
@@ -38,9 +38,9 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 54015,
-      "forks": 6540,
-      "delta_stars": 1285,
+      "stars": 54157,
+      "forks": 6538,
+      "delta_stars": 1041,
       "url": "https://github.com/JustVugg/colibri"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "language_color": "#555555",
-      "stars": 156108,
-      "forks": 14294,
-      "delta_stars": 721,
+      "stars": 156229,
+      "forks": 14308,
+      "delta_stars": 769,
       "url": "https://github.com/Genymobile/scrcpy"
     },
     {
@@ -64,9 +64,9 @@
       "description": "ClamAV - Documentation is here: https://docs.clamav.net",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7767,
-      "forks": 997,
-      "delta_stars": 67,
+      "stars": 7773,
+      "forks": 998,
+      "delta_stars": 65,
       "url": "https://github.com/Cisco-Talos/clamav"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A new bootable USB solution.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 81223,
-      "forks": 5087,
-      "delta_stars": 431,
+      "stars": 81297,
+      "forks": 5096,
+      "delta_stars": 353,
       "url": "https://github.com/ventoy/Ventoy"
     },
     {
@@ -90,9 +90,9 @@
       "description": "stb single-file public domain libraries for C/C++",
       "language": "C",
       "language_color": "#555555",
-      "stars": 35123,
-      "forks": 8134,
-      "delta_stars": 141,
+      "stars": 35132,
+      "forks": 8131,
+      "delta_stars": 49,
       "url": "https://github.com/nothings/stb"
     },
     {
@@ -103,9 +103,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 33860,
-      "forks": 8586,
-      "delta_stars": 1087,
+      "stars": 34052,
+      "forks": 8661,
+      "delta_stars": 995,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Eclipse Mosquitto - An open source MQTT broker",
       "language": "C",
       "language_color": "#555555",
-      "stars": 11514,
-      "forks": 2676,
-      "delta_stars": 31,
+      "stars": 11516,
+      "forks": 2678,
+      "delta_stars": 28,
       "url": "https://github.com/eclipse-mosquitto/mosquitto"
     },
     {
@@ -129,22 +129,35 @@
       "description": "",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1186,
-      "forks": 527,
-      "delta_stars": 148,
+      "stars": 1201,
+      "forks": 535,
+      "delta_stars": 114,
       "url": "https://github.com/diabl0w/DFRoot"
     },
     {
       "rank": 11,
+      "owner": "jaredgei",
+      "name": "wow-forever-android",
+      "full_name": "jaredgei/wow-forever-android",
+      "description": "Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative.",
+      "language": "C",
+      "language_color": "#555555",
+      "stars": 330,
+      "forks": 82,
+      "delta_stars": 20,
+      "url": "https://github.com/jaredgei/wow-forever-android"
+    },
+    {
+      "rank": 12,
       "owner": "meshcore-dev",
       "name": "MeshCore",
       "full_name": "meshcore-dev/MeshCore",
       "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
       "language": "C",
       "language_color": "#555555",
-      "stars": 4178,
-      "forks": 1682,
-      "delta_stars": 62,
+      "stars": 4185,
+      "forks": 1686,
+      "delta_stars": 55,
       "url": "https://github.com/meshcore-dev/MeshCore"
     }
   ]

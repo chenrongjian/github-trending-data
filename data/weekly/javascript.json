@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:45:36.893Z",
+  "generated_at": "2026-12-01T07:06:29.994Z",
   "since": "weekly",
   "language": "javascript",
   "count": 11,
@@ -12,9 +12,9 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 36896,
-      "forks": 7067,
-      "delta_stars": 1097,
+      "stars": 37132,
+      "forks": 7109,
+      "delta_stars": 1134,
       "url": "https://github.com/Anil-matcha/Open-Generative-AI"
     },
     {
@@ -25,9 +25,9 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 9628,
-      "forks": 1206,
-      "delta_stars": 899,
+      "stars": 9765,
+      "forks": 1207,
+      "delta_stars": 783,
       "url": "https://github.com/DeanChensj/jiangshan-map"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 63416,
-      "forks": 9255,
-      "delta_stars": 1350,
+      "stars": 63659,
+      "forks": 9285,
+      "delta_stars": 1395,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
@@ -51,9 +51,9 @@
       "description": "jQuery JavaScript Library",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 60074,
-      "forks": 20635,
-      "delta_stars": 272,
+      "stars": 60108,
+      "forks": 20632,
+      "delta_stars": 172,
       "url": "https://github.com/jquery/jquery"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 312958,
-      "forks": 45961,
-      "delta_stars": 4421,
+      "stars": 313872,
+      "forks": 46069,
+      "delta_stars": 4376,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
@@ -77,8 +77,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 89982,
-      "forks": 6002,
+      "stars": 90053,
+      "forks": 5990,
       "delta_stars": 548,
       "url": "https://github.com/sveltejs/svelte"
     },
@@ -90,9 +90,9 @@
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 95035,
-      "forks": 8908,
-      "delta_stars": 308,
+      "stars": 95075,
+      "forks": 8889,
+      "delta_stars": 304,
       "url": "https://github.com/louislam/uptime-kuma"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 121344,
-      "forks": 12627,
-      "delta_stars": 1484,
+      "stars": 121678,
+      "forks": 12660,
+      "delta_stars": 1725,
       "url": "https://github.com/addyosmani/agent-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 35167,
-      "forks": 3071,
-      "delta_stars": 449,
+      "stars": 35258,
+      "forks": 3076,
+      "delta_stars": 451,
       "url": "https://github.com/vercel-labs/agent-skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 43049,
-      "forks": 1734,
-      "delta_stars": 131,
+      "stars": 43057,
+      "forks": 1735,
+      "delta_stars": 125,
       "url": "https://github.com/saadeghi/daisyui"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Automated auditing, performance metrics, and best practices for the web.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 31235,
-      "forks": 9807,
-      "delta_stars": 58,
+      "stars": 31249,
+      "forks": 9804,
+      "delta_stars": 56,
       "url": "https://github.com/GoogleChrome/lighthouse"
     }
   ]
