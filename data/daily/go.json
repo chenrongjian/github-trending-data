@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "daily",
   "language": "go",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 2496,
-      "forks": 361,
-      "delta_stars": 72,
+      "stars": 2551,
+      "forks": 369,
+      "delta_stars": 56,
       "url": "https://github.com/datazip-inc/olake-go"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 35361,
-      "forks": 5730,
-      "delta_stars": 63,
+      "stars": 35516,
+      "forks": 5774,
+      "delta_stars": 85,
       "url": "https://github.com/vxcontrol/pentagi"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 6296,
-      "forks": 884,
-      "delta_stars": 127,
+      "stars": 6123,
+      "forks": 881,
+      "delta_stars": 131,
       "url": "https://github.com/Tencent/LoopForge"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 8661,
-      "forks": 966,
-      "delta_stars": 55,
+      "stars": 8706,
+      "forks": 974,
+      "delta_stars": 44,
       "url": "https://github.com/agent-substrate/substrate"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 10751,
+      "stars": 10780,
       "forks": 578,
-      "delta_stars": 28,
+      "delta_stars": 33,
       "url": "https://github.com/getarcaneapp/arcane"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 58581,
-      "forks": 7713,
-      "delta_stars": 147,
+      "stars": 58810,
+      "forks": 7742,
+      "delta_stars": 177,
       "url": "https://github.com/multica-ai/multica"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18053,
-      "forks": 1753,
-      "delta_stars": 20,
+      "stars": 18108,
+      "forks": 1767,
+      "delta_stars": 49,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     {
@@ -103,9 +103,9 @@
       "description": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 21255,
-      "forks": 2076,
-      "delta_stars": 27,
+      "stars": 21282,
+      "forks": 2080,
+      "delta_stars": 18,
       "url": "https://github.com/nats-io/nats-server"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 29269,
-      "forks": 1971,
-      "delta_stars": 31,
+      "stars": 29312,
+      "forks": 1972,
+      "delta_stars": 30,
       "url": "https://github.com/gastownhall/beads"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 13508,
-      "forks": 1255,
-      "delta_stars": 14,
+      "stars": 13530,
+      "forks": 1258,
+      "delta_stars": 16,
       "url": "https://github.com/TencentCloud/CubeSandbox"
     },
     {
@@ -142,9 +142,9 @@
       "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 2761,
-      "forks": 757,
-      "delta_stars": 16,
+      "stars": 2775,
+      "forks": 763,
+      "delta_stars": 10,
       "url": "https://github.com/Autumn-27/ScopeSentry"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 7291,
-      "forks": 471,
-      "delta_stars": 85,
+      "stars": 7390,
+      "forks": 479,
+      "delta_stars": 79,
       "url": "https://github.com/egoist/mygo"
     },
     {
@@ -168,8 +168,8 @@
       "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 21675,
-      "forks": 2652,
+      "stars": 21701,
+      "forks": 2659,
       "delta_stars": 25,
       "url": "https://github.com/putyy/res-downloader"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "monthly",
   "language": "go",
   "count": 22,
@@ -12,9 +12,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 43944,
-      "forks": 4038,
-      "delta_stars": 17361,
+      "stars": 44778,
+      "forks": 4120,
+      "delta_stars": 17257,
       "url": "https://github.com/yetone/magpie"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 7291,
-      "forks": 471,
-      "delta_stars": 3462,
+      "stars": 7390,
+      "forks": 479,
+      "delta_stars": 3394,
       "url": "https://github.com/egoist/mygo"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 188680,
-      "forks": 19313,
-      "delta_stars": 4110,
+      "stars": 188842,
+      "forks": 19335,
+      "delta_stars": 4129,
       "url": "https://github.com/ollama/ollama"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 68059,
-      "forks": 11076,
-      "delta_stars": 1635,
+      "stars": 68108,
+      "forks": 11083,
+      "delta_stars": 1643,
       "url": "https://github.com/prometheus/prometheus"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 39136,
-      "forks": 6083,
-      "delta_stars": 1683,
+      "stars": 39212,
+      "forks": 6095,
+      "delta_stars": 1708,
       "url": "https://github.com/docker/compose"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 10751,
+      "stars": 10780,
       "forks": 578,
-      "delta_stars": 2655,
+      "delta_stars": 2671,
       "url": "https://github.com/getarcaneapp/arcane"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 39927,
-      "forks": 979,
-      "delta_stars": 1091,
+      "stars": 39964,
+      "forks": 984,
+      "delta_stars": 1102,
       "url": "https://github.com/aquasecurity/trivy"
     },
     {
@@ -103,9 +103,9 @@
       "description": "freehire — the open-source search engine for job seekers",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 3810,
+      "stars": 3835,
       "forks": 410,
-      "delta_stars": 635,
+      "delta_stars": 607,
       "url": "https://github.com/strelov1/freehire"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 72338,
+      "stars": 72341,
       "forks": 19393,
-      "delta_stars": 455,
+      "delta_stars": 454,
       "url": "https://github.com/moby/moby"
     },
     {
@@ -129,9 +129,9 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 31422,
-      "forks": 1900,
-      "delta_stars": 1091,
+      "stars": 31461,
+      "forks": 1901,
+      "delta_stars": 1013,
       "url": "https://github.com/netbirdio/netbird"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Declarative Continuous Deployment for Kubernetes",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 24726,
-      "forks": 8131,
-      "delta_stars": 268,
+      "stars": 24736,
+      "forks": 8140,
+      "delta_stars": 270,
       "url": "https://github.com/argoproj/argo-cd"
     },
     {
@@ -155,9 +155,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 47368,
+      "stars": 47427,
       "forks": 9517,
-      "delta_stars": 661,
+      "delta_stars": 677,
       "url": "https://github.com/cli/cli"
     },
     {
@@ -168,9 +168,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 94980,
-      "forks": 11454,
-      "delta_stars": 1910,
+      "stars": 95056,
+      "forks": 11473,
+      "delta_stars": 1925,
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18053,
-      "forks": 1753,
-      "delta_stars": 1742,
+      "stars": 18108,
+      "forks": 1767,
+      "delta_stars": 1764,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 8540,
-      "forks": 1356,
-      "delta_stars": 1443,
+      "stars": 8573,
+      "forks": 1361,
+      "delta_stars": 1429,
       "url": "https://github.com/gosom/google-maps-scraper"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 59395,
-      "forks": 7457,
-      "delta_stars": 729,
+      "stars": 59422,
+      "forks": 7461,
+      "delta_stars": 735,
       "url": "https://github.com/go-gitea/gitea"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 58581,
-      "forks": 7713,
-      "delta_stars": 4275,
+      "stars": 58810,
+      "forks": 7742,
+      "delta_stars": 4381,
       "url": "https://github.com/multica-ai/multica"
     },
     {
@@ -233,9 +233,9 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 61416,
-      "forks": 5784,
-      "delta_stars": 861,
+      "stars": 61467,
+      "forks": 5792,
+      "delta_stars": 858,
       "url": "https://github.com/rclone/rclone"
     },
     {
@@ -246,8 +246,8 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 11672,
-      "forks": 882,
+      "stars": 11684,
+      "forks": 883,
       "delta_stars": 349,
       "url": "https://github.com/google/osv-scanner"
     },
@@ -259,7 +259,7 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 52687,
+      "stars": 52693,
       "forks": 10643,
       "delta_stars": 523,
       "url": "https://github.com/etcd-io/etcd"
@@ -272,9 +272,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 39960,
-      "forks": 3597,
-      "delta_stars": 1611,
+      "stars": 40083,
+      "forks": 3613,
+      "delta_stars": 1640,
       "url": "https://github.com/tailscale/tailscale"
     },
     {
@@ -285,9 +285,9 @@
       "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18258,
-      "forks": 1824,
-      "delta_stars": 311,
+      "stars": 18282,
+      "forks": 1821,
+      "delta_stars": 315,
       "url": "https://github.com/VictoriaMetrics/VictoriaMetrics"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "monthly",
   "language": "python",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 202919,
-      "forks": 23753,
-      "delta_stars": 17538,
+      "stars": 203511,
+      "forks": 23819,
+      "delta_stars": 17593,
       "url": "https://github.com/anthropics/skills"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10784,
-      "forks": 1743,
-      "delta_stars": 6570,
+      "stars": 11195,
+      "forks": 1775,
+      "delta_stars": 6655,
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
@@ -38,9 +38,9 @@
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 64661,
-      "forks": 7797,
-      "delta_stars": 12526,
+      "stars": 65076,
+      "forks": 7839,
+      "delta_stars": 11735,
       "url": "https://github.com/HKUDS/DeepTutor"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 119777,
-      "forks": 13640,
-      "delta_stars": 24620,
+      "stars": 120269,
+      "forks": 13676,
+      "delta_stars": 24973,
       "url": "https://github.com/sherlock-project/sherlock"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 33700,
-      "forks": 4056,
-      "delta_stars": 8860,
+      "stars": 34131,
+      "forks": 4120,
+      "delta_stars": 8692,
       "url": "https://github.com/AgriciDaniel/claude-seo"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 30572,
-      "forks": 3116,
-      "delta_stars": 24242,
+      "stars": 32600,
+      "forks": 3272,
+      "delta_stars": 25825,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -87,12 +87,12 @@
       "owner": "kajisho5",
       "name": "ffmpeg-skill",
       "full_name": "kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 13139,
-      "forks": 1046,
-      "delta_stars": 8776,
+      "stars": 13582,
+      "forks": 1081,
+      "delta_stars": 9066,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
     {
@@ -103,9 +103,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 156543,
-      "forks": 16513,
-      "delta_stars": 13516,
+      "stars": 157334,
+      "forks": 16579,
+      "delta_stars": 13690,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 37437,
-      "forks": 4171,
-      "delta_stars": 3366,
+      "stars": 37520,
+      "forks": 4183,
+      "delta_stars": 3260,
       "url": "https://github.com/anthropics/knowledge-work-plugins"
     },
     {
@@ -129,9 +129,9 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 124250,
-      "forks": 23763,
-      "delta_stars": 5635,
+      "stars": 124391,
+      "forks": 23783,
+      "delta_stars": 5296,
       "url": "https://github.com/TauricResearch/TradingAgents"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 28358,
-      "forks": 2551,
-      "delta_stars": 4699,
+      "stars": 28541,
+      "forks": 2569,
+      "delta_stars": 4647,
       "url": "https://github.com/NVIDIA/SkillSpector"
     },
     {
@@ -155,9 +155,9 @@
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 107346,
-      "forks": 11293,
-      "delta_stars": 17009,
+      "stars": 107624,
+      "forks": 11325,
+      "delta_stars": 16340,
       "url": "https://github.com/D4Vinci/Scrapling"
     },
     {
@@ -168,9 +168,9 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 78425,
-      "forks": 7075,
-      "delta_stars": 12258,
+      "stars": 79333,
+      "forks": 7192,
+      "delta_stars": 12866,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -181,9 +181,9 @@
       "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 47791,
-      "forks": 3712,
-      "delta_stars": 2760,
+      "stars": 47859,
+      "forks": 3728,
+      "delta_stars": 2579,
       "url": "https://github.com/AstrBotDevs/AstrBot"
     },
     {
@@ -194,9 +194,9 @@
       "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 16776,
-      "forks": 2269,
-      "delta_stars": 3012,
+      "stars": 16821,
+      "forks": 2274,
+      "delta_stars": 3009,
       "url": "https://github.com/The-PR-Agent/pr-agent"
     },
     {
@@ -207,9 +207,9 @@
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 146962,
-      "forks": 23714,
-      "delta_stars": 10652,
+      "stars": 147230,
+      "forks": 23761,
+      "delta_stars": 10596,
       "url": "https://github.com/harry0703/MoneyPrinterTurbo"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 75568,
-      "forks": 5941,
-      "delta_stars": 12682,
+      "stars": 76161,
+      "forks": 5993,
+      "delta_stars": 12816,
       "url": "https://github.com/blader/humanizer"
     },
     {
@@ -233,9 +233,9 @@
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 105139,
+      "stars": 105183,
       "forks": 10417,
-      "delta_stars": 2408,
+      "delta_stars": 2296,
       "url": "https://github.com/fastapi/fastapi"
     }
   ]

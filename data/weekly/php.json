@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "weekly",
   "language": "php",
   "count": 17,
@@ -12,9 +12,9 @@
       "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 6692,
-      "forks": 1941,
-      "delta_stars": 41,
+      "stars": 6699,
+      "forks": 1946,
+      "delta_stars": 44,
       "url": "https://github.com/glpi-project/glpi"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 1373,
-      "forks": 147,
-      "delta_stars": 224,
+      "stars": 1429,
+      "forks": 150,
+      "delta_stars": 207,
       "url": "https://github.com/metadist/synaplan"
     },
     {
@@ -38,9 +38,9 @@
       "description": "EspoCRM – Open Source CRM Application",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 3688,
-      "forks": 1069,
-      "delta_stars": 28,
+      "stars": 3693,
+      "forks": 1071,
+      "delta_stars": 27,
       "url": "https://github.com/espocrm/espocrm"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 15300,
-      "forks": 4092,
-      "delta_stars": 65,
+      "stars": 15310,
+      "forks": 4094,
+      "delta_stars": 64,
       "url": "https://github.com/grokability/snipe-it"
     },
     {
@@ -64,9 +64,9 @@
       "description": "mailcow: dockerized - 🐮 + 🐋 = 💕",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 13896,
+      "stars": 13906,
       "forks": 1884,
-      "delta_stars": 37,
+      "delta_stars": 39,
       "url": "https://github.com/mailcow/mailcow-dockerized"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5936,
-      "forks": 753,
-      "delta_stars": 5,
+      "stars": 5939,
+      "forks": 754,
+      "delta_stars": 4,
       "url": "https://github.com/vimeo/psalm"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 12321,
-      "forks": 639,
-      "delta_stars": 49,
+      "stars": 12328,
+      "forks": 642,
+      "delta_stars": 44,
       "url": "https://github.com/aureuserp/aureuserp"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Damn Vulnerable Web Application (DVWA)",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 14113,
+      "stars": 14117,
       "forks": 5300,
-      "delta_stars": 39,
+      "delta_stars": 41,
       "url": "https://github.com/digininja/DVWA"
     },
     {
@@ -116,7 +116,7 @@
       "description": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5191,
+      "stars": 5194,
       "forks": 897,
       "delta_stars": 15,
       "url": "https://github.com/kimai/kimai"
@@ -129,9 +129,9 @@
       "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 24238,
-      "forks": 1708,
-      "delta_stars": 40,
+      "stars": 24246,
+      "forks": 1713,
+      "delta_stars": 42,
       "url": "https://github.com/krayin/laravel-crm"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Firefly III: a personal finances manager",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 25382,
-      "forks": 2421,
-      "delta_stars": 66,
+      "stars": 25392,
+      "forks": 2424,
+      "delta_stars": 60,
       "url": "https://github.com/firefly-iii/firefly-iii"
     },
     {
@@ -155,9 +155,9 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 75063,
-      "forks": 25200,
-      "delta_stars": 157,
+      "stars": 75089,
+      "forks": 25203,
+      "delta_stars": 152,
       "url": "https://github.com/danielmiessler/SecLists"
     },
     {
@@ -168,9 +168,9 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 37692,
-      "forks": 5401,
-      "delta_stars": 100,
+      "stars": 37704,
+      "forks": 5415,
+      "delta_stars": 94,
       "url": "https://github.com/nextcloud/server"
     },
     {
@@ -181,9 +181,9 @@
       "description": "wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 13076,
-      "forks": 923,
-      "delta_stars": 20,
+      "stars": 13079,
+      "forks": 924,
+      "delta_stars": 18,
       "url": "https://github.com/wallabag/wallabag"
     },
     {
@@ -194,9 +194,9 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 32612,
-      "forks": 4265,
-      "delta_stars": 78,
+      "stars": 32627,
+      "forks": 4264,
+      "delta_stars": 76,
       "url": "https://github.com/filamentphp/filament"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 22079,
-      "forks": 2949,
-      "delta_stars": 34,
+      "stars": 22084,
+      "forks": 2948,
+      "delta_stars": 33,
       "url": "https://github.com/matomo-org/matomo"
     },
     {
@@ -220,9 +220,9 @@
       "description": "The most popular open source electronic health records and medical practice management solution.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5645,
-      "forks": 3162,
-      "delta_stars": 26,
+      "stars": 5646,
+      "forks": 3163,
+      "delta_stars": 22,
       "url": "https://github.com/openemr/openemr"
     }
   ]

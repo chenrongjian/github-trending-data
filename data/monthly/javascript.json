@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "monthly",
   "language": "javascript",
-  "count": 14,
+  "count": 15,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 80781,
-      "forks": 5500,
-      "delta_stars": 26065,
+      "stars": 81478,
+      "forks": 5551,
+      "delta_stars": 25473,
       "url": "https://github.com/cloudflare/security-audit-skill"
     },
     {
@@ -25,9 +25,9 @@
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 91682,
-      "forks": 2607,
-      "delta_stars": 40507,
+      "stars": 92724,
+      "forks": 2640,
+      "delta_stars": 39629,
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 123767,
-      "forks": 8368,
-      "delta_stars": 17193,
+      "stars": 124467,
+      "forks": 8430,
+      "delta_stars": 16988,
       "url": "https://github.com/Leonxlnx/taste-skill"
     },
     {
@@ -51,9 +51,9 @@
       "description": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 2454,
-      "forks": 166,
-      "delta_stars": 927,
+      "stars": 2468,
+      "forks": 170,
+      "delta_stars": 893,
       "url": "https://github.com/rorygallagher2024/glasshouse"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 24899,
-      "forks": 3364,
-      "delta_stars": 6742,
+      "stars": 25239,
+      "forks": 3401,
+      "delta_stars": 6711,
       "url": "https://github.com/DuarteSantos8/openGym"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 25371,
-      "forks": 1438,
-      "delta_stars": 4293,
+      "stars": 25829,
+      "forks": 1455,
+      "delta_stars": 4577,
       "url": "https://github.com/citrolabs/ego-lite"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 63659,
-      "forks": 9285,
-      "delta_stars": 6104,
+      "stars": 63935,
+      "forks": 9335,
+      "delta_stars": 6129,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
@@ -103,9 +103,9 @@
       "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 16070,
-      "forks": 1806,
-      "delta_stars": 2704,
+      "stars": 16138,
+      "forks": 1813,
+      "delta_stars": 2715,
       "url": "https://github.com/ConardLi/garden-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 119933,
-      "forks": 37114,
-      "delta_stars": 2718,
+      "stars": 120059,
+      "forks": 37123,
+      "delta_stars": 2766,
       "url": "https://github.com/mrdoob/three.js"
     },
     {
@@ -129,9 +129,9 @@
       "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 41931,
-      "forks": 3002,
-      "delta_stars": 5277,
+      "stars": 42115,
+      "forks": 3014,
+      "delta_stars": 5149,
       "url": "https://github.com/hmjz100/LinkSwift"
     },
     {
@@ -142,9 +142,9 @@
       "description": "jQuery JavaScript Library",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 60108,
+      "stars": 60140,
       "forks": 20632,
-      "delta_stars": 1018,
+      "delta_stars": 1043,
       "url": "https://github.com/jquery/jquery"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 41720,
-      "forks": 5474,
-      "delta_stars": 1227,
+      "stars": 41773,
+      "forks": 5483,
+      "delta_stars": 1237,
       "url": "https://github.com/github/awesome-copilot"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 35258,
-      "forks": 3076,
-      "delta_stars": 2033,
+      "stars": 35337,
+      "forks": 3086,
+      "delta_stars": 2055,
       "url": "https://github.com/vercel-labs/agent-skills"
     },
     {
@@ -181,10 +181,23 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 121679,
-      "forks": 12660,
-      "delta_stars": 9852,
+      "stars": 121987,
+      "forks": 12695,
+      "delta_stars": 9763,
       "url": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "rank": 15,
+      "owner": "QingYunA",
+      "name": "answer-me-with-html",
+      "full_name": "QingYunA/answer-me-with-html",
+      "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 6782,
+      "forks": 466,
+      "delta_stars": 1751,
+      "url": "https://github.com/QingYunA/answer-me-with-html"
     }
   ]
 }

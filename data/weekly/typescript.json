@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "weekly",
   "language": "typescript",
   "count": 19,
@@ -12,9 +12,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15935,
-      "forks": 1409,
-      "delta_stars": 1258,
+      "stars": 16151,
+      "forks": 1426,
+      "delta_stars": 1222,
       "url": "https://github.com/backnotprop/plannotator"
     },
     {
@@ -25,9 +25,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14988,
-      "forks": 1792,
-      "delta_stars": 2555,
+      "stars": 15511,
+      "forks": 1855,
+      "delta_stars": 2622,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 12101,
-      "forks": 797,
-      "delta_stars": 1547,
+      "stars": 12349,
+      "forks": 806,
+      "delta_stars": 1487,
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 5744,
-      "forks": 834,
-      "delta_stars": 2264,
+      "stars": 6135,
+      "forks": 893,
+      "delta_stars": 2504,
       "url": "https://github.com/n8n-io/nod"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 60023,
-      "forks": 4841,
-      "delta_stars": 1006,
+      "stars": 60167,
+      "forks": 4849,
+      "delta_stars": 969,
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
     {
@@ -77,9 +77,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 22313,
-      "forks": 2110,
-      "delta_stars": 947,
+      "stars": 22459,
+      "forks": 2114,
+      "delta_stars": 883,
       "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
@@ -90,9 +90,9 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 34168,
-      "forks": 2664,
-      "delta_stars": 1655,
+      "stars": 34396,
+      "forks": 2680,
+      "delta_stars": 1529,
       "url": "https://github.com/meta/astryx"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 32268,
-      "forks": 2847,
-      "delta_stars": 975,
+      "stars": 32383,
+      "forks": 2857,
+      "delta_stars": 826,
       "url": "https://github.com/dream-num/univer"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 19125,
-      "forks": 1520,
-      "delta_stars": 787,
+      "stars": 19196,
+      "forks": 1528,
+      "delta_stars": 661,
       "url": "https://github.com/a2ui-project/a2ui"
     },
     {
@@ -129,9 +129,9 @@
       "description": "An open-source AI coding agent that lives in your terminal.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 31061,
-      "forks": 3591,
-      "delta_stars": 178,
+      "stars": 31088,
+      "forks": 3599,
+      "delta_stars": 176,
       "url": "https://github.com/QwenLM/qwen-code"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3455,
-      "forks": 442,
-      "delta_stars": 522,
+      "stars": 3534,
+      "forks": 455,
+      "delta_stars": 572,
       "url": "https://github.com/ardia-browser/ardia"
     },
     {
@@ -155,9 +155,9 @@
       "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14504,
-      "forks": 1163,
-      "delta_stars": 203,
+      "stars": 14536,
+      "forks": 1165,
+      "delta_stars": 198,
       "url": "https://github.com/openai/codex-security"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Email for professionals and teams",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 8182,
-      "forks": 1472,
-      "delta_stars": 646,
+      "stars": 8379,
+      "forks": 1502,
+      "delta_stars": 668,
       "url": "https://github.com/hieunc229/mailflare"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 29500,
-      "forks": 4202,
-      "delta_stars": 2283,
+      "stars": 29948,
+      "forks": 4276,
+      "delta_stars": 2348,
       "url": "https://github.com/milind-soni/OpenMausBot"
     },
     {
@@ -194,9 +194,9 @@
       "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 3383,
-      "forks": 984,
-      "delta_stars": 65,
+      "stars": 3400,
+      "forks": 988,
+      "delta_stars": 66,
       "url": "https://github.com/Viren070/AIOStreams"
     },
     {
@@ -207,9 +207,9 @@
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 86306,
-      "forks": 16379,
-      "delta_stars": 299,
+      "stars": 86365,
+      "forks": 16389,
+      "delta_stars": 289,
       "url": "https://github.com/lobehub/lobehub"
     },
     {
@@ -220,9 +220,9 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14211,
-      "forks": 1794,
-      "delta_stars": 824,
+      "stars": 14487,
+      "forks": 1833,
+      "delta_stars": 963,
       "url": "https://github.com/CopilotKit/OpenBot"
     },
     {
@@ -233,9 +233,9 @@
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 29240,
-      "forks": 2365,
-      "delta_stars": 185,
+      "stars": 29295,
+      "forks": 2371,
+      "delta_stars": 182,
       "url": "https://github.com/google-labs-code/design.md"
     },
     {
@@ -246,9 +246,9 @@
       "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 31752,
-      "forks": 1998,
-      "delta_stars": 325,
+      "stars": 31791,
+      "forks": 2002,
+      "delta_stars": 217,
       "url": "https://github.com/tobi/qmd"
     }
   ]

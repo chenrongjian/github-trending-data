@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "monthly",
   "language": "c",
   "count": 19,
@@ -12,8 +12,8 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "language_color": "#555555",
-      "stars": 41886,
-      "forks": 8548,
+      "stars": 41890,
+      "forks": 8549,
       "delta_stars": 215,
       "url": "https://github.com/php/php-src"
     },
@@ -25,9 +25,9 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 12862,
-      "forks": 1989,
-      "delta_stars": 3670,
+      "stars": 12895,
+      "forks": 1996,
+      "delta_stars": 3679,
       "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c"
     },
     {
@@ -38,8 +38,8 @@
       "description": "",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1201,
-      "forks": 535,
+      "stars": 1213,
+      "forks": 539,
       "delta_stars": 548,
       "url": "https://github.com/diabl0w/DFRoot"
     },
@@ -51,9 +51,9 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "language_color": "#555555",
-      "stars": 31589,
-      "forks": 11664,
-      "delta_stars": 537,
+      "stars": 31600,
+      "forks": 11667,
+      "delta_stars": 535,
       "url": "https://github.com/openssl/openssl"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 54157,
-      "forks": 6538,
-      "delta_stars": 8986,
+      "stars": 54294,
+      "forks": 6554,
+      "delta_stars": 8832,
       "url": "https://github.com/JustVugg/colibri"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Extremely Fast Compression algorithm",
       "language": "C",
       "language_color": "#555555",
-      "stars": 12918,
-      "forks": 1678,
-      "delta_stars": 776,
+      "stars": 12930,
+      "forks": 1682,
+      "delta_stars": 785,
       "url": "https://github.com/lz4/lz4"
     },
     {
@@ -90,9 +90,9 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "language_color": "#555555",
-      "stars": 80342,
-      "forks": 11422,
-      "delta_stars": 2457,
+      "stars": 80429,
+      "forks": 11436,
+      "delta_stars": 2460,
       "url": "https://github.com/obsproject/obs-studio"
     },
     {
@@ -103,9 +103,9 @@
       "description": "🎥 Command line media player",
       "language": "C",
       "language_color": "#555555",
-      "stars": 38380,
+      "stars": 38403,
       "forks": 3704,
-      "delta_stars": 839,
+      "delta_stars": 838,
       "url": "https://github.com/mpv-player/mpv"
     },
     {
@@ -116,9 +116,9 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 77838,
-      "forks": 24981,
-      "delta_stars": 1578,
+      "stars": 77918,
+      "forks": 24982,
+      "delta_stars": 1626,
       "url": "https://github.com/redis/redis"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "language_color": "#555555",
-      "stars": 141601,
-      "forks": 8750,
-      "delta_stars": 1606,
+      "stars": 141685,
+      "forks": 8755,
+      "delta_stars": 1608,
       "url": "https://github.com/microsoft/PowerToys"
     },
     {
@@ -142,9 +142,9 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "language_color": "#555555",
-      "stars": 5037,
-      "forks": 1324,
-      "delta_stars": 402,
+      "stars": 5051,
+      "forks": 1327,
+      "delta_stars": 403,
       "url": "https://github.com/KernelSU-Next/KernelSU-Next"
     },
     {
@@ -155,9 +155,9 @@
       "description": "",
       "language": "C",
       "language_color": "#555555",
-      "stars": 6195,
-      "forks": 1043,
-      "delta_stars": 419,
+      "stars": 6200,
+      "forks": 1044,
+      "delta_stars": 410,
       "url": "https://github.com/HarbourMasters/Shipwright"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17225,
-      "forks": 10617,
-      "delta_stars": 293,
+      "stars": 17237,
+      "forks": 10634,
+      "delta_stars": 291,
       "url": "https://github.com/zephyrproject-rtos/zephyr"
     },
     {
@@ -181,9 +181,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 34052,
-      "forks": 8661,
-      "delta_stars": 2061,
+      "stars": 34222,
+      "forks": 8690,
+      "delta_stars": 2183,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -194,9 +194,9 @@
       "description": "The systemd System and Service Manager",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17077,
-      "forks": 4874,
-      "delta_stars": 143,
+      "stars": 17079,
+      "forks": 4879,
+      "delta_stars": 129,
       "url": "https://github.com/systemd/systemd"
     },
     {
@@ -207,9 +207,9 @@
       "description": "ClamAV - Documentation is here: https://docs.clamav.net",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7773,
+      "stars": 7787,
       "forks": 998,
-      "delta_stars": 310,
+      "delta_stars": 311,
       "url": "https://github.com/Cisco-Talos/clamav"
     },
     {
@@ -220,9 +220,9 @@
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "language_color": "#555555",
-      "stars": 43757,
-      "forks": 7534,
-      "delta_stars": 639,
+      "stars": 43790,
+      "forks": 7542,
+      "delta_stars": 640,
       "url": "https://github.com/curl/curl"
     },
     {
@@ -233,9 +233,9 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "language_color": "#555555",
-      "stars": 29749,
-      "forks": 795,
-      "delta_stars": 1357,
+      "stars": 29816,
+      "forks": 799,
+      "delta_stars": 1352,
       "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 19650,
-      "forks": 8627,
-      "delta_stars": 271,
+      "stars": 19660,
+      "forks": 8634,
+      "delta_stars": 272,
       "url": "https://github.com/espressif/esp-idf"
     }
   ]

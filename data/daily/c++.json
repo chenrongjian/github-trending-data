@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "daily",
   "language": "c++",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 13362,
-      "forks": 3993,
-      "delta_stars": 143,
+      "stars": 13555,
+      "forks": 4035,
+      "delta_stars": 157,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 63460,
-      "forks": 6205,
-      "delta_stars": 163,
+      "stars": 63599,
+      "forks": 6210,
+      "delta_stars": 146,
       "url": "https://github.com/boykopovar/AnyPS5"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 42565,
-      "forks": 4024,
-      "delta_stars": 28,
+      "stars": 42586,
+      "forks": 4026,
+      "delta_stars": 16,
       "url": "https://github.com/microsoft/BitNet"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Open-source simulator for autonomous driving research.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 14739,
-      "forks": 4760,
-      "delta_stars": 9,
+      "stars": 14749,
+      "forks": 4759,
+      "delta_stars": 13,
       "url": "https://github.com/carla-simulator/carla"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 819,
+      "stars": 824,
       "forks": 103,
-      "delta_stars": 4,
+      "delta_stars": 2,
       "url": "https://github.com/intrinsic-ai/intrinsic-core"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 16354,
-      "forks": 1947,
-      "delta_stars": 22,
+      "stars": 16391,
+      "forks": 1953,
+      "delta_stars": 31,
       "url": "https://github.com/k2-fsa/sherpa-onnx"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Fast C++ logging library.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 29864,
-      "forks": 5333,
-      "delta_stars": 13,
+      "stars": 29884,
+      "forks": 5332,
+      "delta_stars": 9,
       "url": "https://github.com/gabime/spdlog"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 3096,
-      "forks": 295,
-      "delta_stars": 34,
+      "stars": 3144,
+      "forks": 300,
+      "delta_stars": 35,
       "url": "https://github.com/incoai/splash"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 1661,
-      "forks": 508,
-      "delta_stars": 116,
+      "stars": 1734,
+      "forks": 525,
+      "delta_stars": 65,
       "url": "https://github.com/hypery11/flipper-tesla-fsd"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 7167,
-      "forks": 1556,
-      "delta_stars": 1,
+      "stars": 7183,
+      "forks": 1565,
+      "delta_stars": 12,
       "url": "https://github.com/kvcache-ai/Mooncake"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 6864,
-      "forks": 968,
-      "delta_stars": 4,
+      "stars": 6879,
+      "forks": 970,
+      "delta_stars": 10,
       "url": "https://github.com/google/perfetto"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 650,
-      "forks": 64,
-      "delta_stars": 3,
+      "stars": 654,
+      "forks": 65,
+      "delta_stars": 4,
       "url": "https://github.com/Jetsku/KytyPS5"
     },
     {
@@ -168,9 +168,9 @@
       "description": "JSON for Modern C++",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 51037,
-      "forks": 7590,
-      "delta_stars": 13,
+      "stars": 51061,
+      "forks": 7592,
+      "delta_stars": 19,
       "url": "https://github.com/nlohmann/json"
     }
   ]

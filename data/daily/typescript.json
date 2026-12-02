@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T07:06:29.994Z",
+  "generated_at": "2026-12-02T13:58:52.574Z",
   "since": "daily",
   "language": "typescript",
-  "count": 18,
+  "count": 19,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 20692,
-      "forks": 2443,
-      "delta_stars": 247,
+      "stars": 20977,
+      "forks": 2495,
+      "delta_stars": 232,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 213959,
-      "forks": 11388,
-      "delta_stars": 794,
+      "stars": 214987,
+      "forks": 11460,
+      "delta_stars": 842,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -38,9 +38,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14988,
-      "forks": 1792,
-      "delta_stars": 571,
+      "stars": 15511,
+      "forks": 1855,
+      "delta_stars": 399,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -51,9 +51,9 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 80978,
-      "forks": 6074,
-      "delta_stars": 535,
+      "stars": 81558,
+      "forks": 6120,
+      "delta_stars": 466,
       "url": "https://github.com/toeverything/AFFiNE"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 26084,
-      "forks": 834,
-      "delta_stars": 40,
+      "stars": 26127,
+      "forks": 843,
+      "delta_stars": 26,
       "url": "https://github.com/bendlang/bend"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 58691,
-      "forks": 5919,
-      "delta_stars": 38,
+      "stars": 58750,
+      "forks": 5920,
+      "delta_stars": 46,
       "url": "https://github.com/appwrite/appwrite"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 29930,
-      "forks": 3164,
-      "delta_stars": 29,
+      "stars": 29966,
+      "forks": 3173,
+      "delta_stars": 22,
       "url": "https://github.com/mastra-ai/mastra"
     },
     {
@@ -103,9 +103,9 @@
       "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 3846,
-      "forks": 1968,
-      "delta_stars": 42,
+      "stars": 3874,
+      "forks": 1991,
+      "delta_stars": 22,
       "url": "https://github.com/tianma-if/edgeever"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The open alternative to Salesforce, designed for AI.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 61740,
-      "forks": 10256,
-      "delta_stars": 60,
+      "stars": 61805,
+      "forks": 10273,
+      "delta_stars": 64,
       "url": "https://github.com/twentyhq/twenty"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Email for professionals and teams",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 8182,
-      "forks": 1472,
-      "delta_stars": 132,
+      "stars": 8379,
+      "forks": 1502,
+      "delta_stars": 103,
       "url": "https://github.com/hieunc229/mailflare"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 79296,
-      "forks": 5297,
-      "delta_stars": 123,
+      "stars": 79411,
+      "forks": 5311,
+      "delta_stars": 104,
       "url": "https://github.com/colbymchenry/codegraph"
     },
     {
@@ -155,9 +155,9 @@
       "description": "WebGL2 powered visualization framework",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14848,
+      "stars": 14855,
       "forks": 2314,
-      "delta_stars": 5,
+      "delta_stars": 2,
       "url": "https://github.com/visgl/deck.gl"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 76115,
-      "forks": 5226,
-      "delta_stars": 97,
+      "stars": 76265,
+      "forks": 5236,
+      "delta_stars": 118,
       "url": "https://github.com/Fission-AI/OpenSpec"
     },
     {
@@ -181,9 +181,9 @@
       "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 37039,
-      "forks": 1226,
-      "delta_stars": 16,
+      "stars": 37067,
+      "forks": 1229,
+      "delta_stars": 14,
       "url": "https://github.com/solidjs/solid"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Open-source document signature platform. Not affiliated with DocuSign.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 3880,
-      "forks": 843,
-      "delta_stars": 80,
+      "stars": 3944,
+      "forks": 865,
+      "delta_stars": 58,
       "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
     },
     {
@@ -207,35 +207,48 @@
       "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 2798,
-      "forks": 376,
+      "stars": 2832,
+      "forks": 378,
       "delta_stars": 30,
       "url": "https://github.com/croffasia/itsaplan"
     },
     {
       "rank": 17,
+      "owner": "chrisryugj",
+      "name": "kordoc",
+      "full_name": "chrisryugj/kordoc",
+      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 3211,
+      "forks": 557,
+      "delta_stars": 16,
+      "url": "https://github.com/chrisryugj/kordoc"
+    },
+    {
+      "rank": 18,
       "owner": "anomalyco",
       "name": "opencode",
       "full_name": "anomalyco/opencode",
       "description": "The open source coding agent.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 230315,
-      "forks": 31417,
-      "delta_stars": 271,
+      "stars": 230598,
+      "forks": 31490,
+      "delta_stars": 284,
       "url": "https://github.com/anomalyco/opencode"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "owner": "earendil-works",
       "name": "pi",
       "full_name": "earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 124973,
-      "forks": 16168,
-      "delta_stars": 216,
+      "stars": 125232,
+      "forks": 16215,
+      "delta_stars": 207,
       "url": "https://github.com/earendil-works/pi"
     }
   ]
