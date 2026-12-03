@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "daily",
   "language": "ai",
   "count": 11,
@@ -12,9 +12,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 32599,
-      "forks": 3272,
-      "delta_stars": 1593,
+      "stars": 34208,
+      "forks": 3354,
+      "delta_stars": 1418,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -25,9 +25,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 69750,
-      "forks": 6546,
-      "delta_stars": 578,
+      "stars": 70414,
+      "forks": 6604,
+      "delta_stars": 588,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -38,9 +38,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 74661,
-      "forks": 9903,
-      "delta_stars": 557,
+      "stars": 75233,
+      "forks": 9964,
+      "delta_stars": 512,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 214987,
-      "forks": 11460,
-      "delta_stars": 842,
+      "stars": 216089,
+      "forks": 11527,
+      "delta_stars": 969,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -64,9 +64,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 13555,
-      "forks": 4035,
-      "delta_stars": 157,
+      "stars": 13720,
+      "forks": 4049,
+      "delta_stars": 128,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "language_color": "#e34c26",
-      "stars": 77599,
-      "forks": 5411,
-      "delta_stars": 807,
+      "stars": 78452,
+      "forks": 5454,
+      "delta_stars": 761,
       "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
@@ -87,12 +87,12 @@
       "owner": "mvanhorn",
       "name": "last30days-skill",
       "full_name": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 79333,
-      "forks": 7192,
-      "delta_stars": 691,
+      "stars": 80111,
+      "forks": 7374,
+      "delta_stars": 687,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15511,
-      "forks": 1855,
-      "delta_stars": 399,
+      "stars": 16050,
+      "forks": 1848,
+      "delta_stars": 493,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 10435,
-      "forks": 874,
-      "delta_stars": 395,
+      "stars": 10897,
+      "forks": 885,
+      "delta_stars": 399,
       "url": "https://github.com/mjmirza/app-store-compliance"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 17489,
-      "forks": 2389,
-      "delta_stars": 303,
+      "stars": 17949,
+      "forks": 2417,
+      "delta_stars": 366,
       "url": "https://github.com/Tracer-Cloud/opensre"
     },
     {
@@ -142,9 +142,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 20728,
-      "forks": 2915,
-      "delta_stars": 793,
+      "stars": 21499,
+      "forks": 2983,
+      "delta_stars": 702,
       "url": "https://github.com/zhouxiaoka/autoclip"
     }
   ]

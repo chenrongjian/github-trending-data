@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "weekly",
   "language": "shell",
   "count": 14,
@@ -12,9 +12,9 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 55772,
-      "forks": 3949,
-      "delta_stars": 1935,
+      "stars": 56044,
+      "forks": 3957,
+      "delta_stars": 2082,
       "url": "https://github.com/obsidianmd/obsidian-skills"
     },
     {
@@ -25,8 +25,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 96350,
-      "forks": 10706,
+      "stars": 96362,
+      "forks": 10709,
       "delta_stars": 212,
       "url": "https://github.com/nvm-sh/nvm"
     },
@@ -38,9 +38,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 331083,
-      "forks": 29631,
-      "delta_stars": 6288,
+      "stars": 332112,
+      "forks": 29713,
+      "delta_stars": 6350,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -51,9 +51,9 @@
       "description": "",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 773,
+      "stars": 775,
       "forks": 64,
-      "delta_stars": 20,
+      "delta_stars": 23,
       "url": "https://github.com/itsnotkubrick/3X-UI_KIT"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2977,
-      "forks": 548,
-      "delta_stars": 92,
+      "stars": 2989,
+      "forks": 552,
+      "delta_stars": 95,
       "url": "https://github.com/liandu2024/Open-Box"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 62323,
-      "forks": 3408,
-      "delta_stars": 126,
+      "stars": 62340,
+      "forks": 3407,
+      "delta_stars": 117,
       "url": "https://github.com/pi-hole/pi-hole"
     },
     {
@@ -90,9 +90,9 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 191073,
-      "forks": 27040,
-      "delta_stars": 396,
+      "stars": 191109,
+      "forks": 27039,
+      "delta_stars": 416,
       "url": "https://github.com/ohmyzsh/ohmyzsh"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 22542,
-      "forks": 5560,
-      "delta_stars": 64,
+      "stars": 22549,
+      "forks": 5556,
+      "delta_stars": 58,
       "url": "https://github.com/mack-a/v2ray-agent"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 337611,
-      "forks": 28462,
-      "delta_stars": 5245,
+      "stars": 338469,
+      "forks": 28551,
+      "delta_stars": 5283,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 1688,
-      "forks": 278,
-      "delta_stars": 15,
+      "stars": 1692,
+      "forks": 281,
+      "delta_stars": 17,
       "url": "https://github.com/microsoft/azure-skills"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2351,
-      "forks": 111,
-      "delta_stars": 48,
+      "stars": 2360,
+      "forks": 112,
+      "delta_stars": 46,
       "url": "https://github.com/StressOzz/Zapret-Manager"
     },
     {
@@ -155,9 +155,9 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 17501,
-      "forks": 4604,
-      "delta_stars": 61,
+      "stars": 17510,
+      "forks": 4603,
+      "delta_stars": 65,
       "url": "https://github.com/termux/termux-packages"
     },
     {
@@ -168,9 +168,9 @@
       "description": "最好用的 sing-box 一键安装脚本 & 管理脚本，自动创建 Hysteria2 协议；支持 TUIC，Trojan，REALITY 等所有常见的协议",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 5772,
-      "forks": 1932,
-      "delta_stars": 98,
+      "stars": 5781,
+      "forks": 1937,
+      "delta_stars": 96,
       "url": "https://github.com/233boy/sing-box"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 26787,
-      "forks": 2728,
-      "delta_stars": 109,
+      "stars": 26814,
+      "forks": 2731,
+      "delta_stars": 116,
       "url": "https://github.com/a2aproject/A2A"
     }
   ]

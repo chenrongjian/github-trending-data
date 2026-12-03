@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "daily",
   "language": "c",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 34222,
-      "forks": 8690,
-      "delta_stars": 130,
+      "stars": 34337,
+      "forks": 8693,
+      "delta_stars": 119,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17237,
-      "forks": 10634,
-      "delta_stars": 7,
+      "stars": 17250,
+      "forks": 10642,
+      "delta_stars": 13,
       "url": "https://github.com/zephyrproject-rtos/zephyr"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "language_color": "#555555",
-      "stars": 41890,
-      "forks": 8549,
-      "delta_stars": 8,
+      "stars": 41889,
+      "forks": 8548,
+      "delta_stars": 6,
       "url": "https://github.com/php/php-src"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2532,
-      "forks": 149,
-      "delta_stars": 40,
+      "stars": 2567,
+      "forks": 150,
+      "delta_stars": 30,
       "url": "https://github.com/LiberNT/LiberNT"
     },
     {
@@ -64,8 +64,8 @@
       "description": "LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu-ray menus for Intel, AMD and NVIDIA.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 476,
-      "forks": 40,
+      "stars": 481,
+      "forks": 41,
       "delta_stars": 5,
       "url": "https://github.com/CroqueMr/libreelec-CB1"
     },
@@ -77,9 +77,9 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "language_color": "#555555",
-      "stars": 28424,
-      "forks": 2730,
-      "delta_stars": 13,
+      "stars": 28452,
+      "forks": 2734,
+      "delta_stars": 28,
       "url": "https://github.com/meta/zstd"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 18139,
-      "forks": 1232,
-      "delta_stars": 33,
+      "stars": 18169,
+      "forks": 1238,
+      "delta_stars": 27,
       "url": "https://github.com/semgrep/semgrep"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7310,
-      "forks": 2930,
-      "delta_stars": 19,
+      "stars": 7325,
+      "forks": 2932,
+      "delta_stars": 11,
       "url": "https://github.com/madler/zlib"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 19660,
-      "forks": 8634,
-      "delta_stars": 7,
+      "stars": 19667,
+      "forks": 8638,
+      "delta_stars": 11,
       "url": "https://github.com/espressif/esp-idf"
     },
     {
@@ -129,9 +129,9 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1412,
+      "stars": 1416,
       "forks": 207,
-      "delta_stars": 9,
+      "delta_stars": 4,
       "url": "https://github.com/ESPARGOS/esp-sdr"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A project aimed at providing a better PC VR mode for BotW using the Cemu emulator",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1717,
+      "stars": 1718,
       "forks": 220,
-      "delta_stars": 2,
+      "delta_stars": 1,
       "url": "https://github.com/Crementif/BotW-BetterVR"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "language_color": "#555555",
-      "stars": 23905,
+      "stars": 23914,
       "forks": 1420,
-      "delta_stars": 16,
+      "delta_stars": 10,
       "url": "https://github.com/pgvector/pgvector"
     },
     {
@@ -168,9 +168,9 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "language_color": "#555555",
-      "stars": 31600,
-      "forks": 11667,
-      "delta_stars": 11,
+      "stars": 31611,
+      "forks": 11675,
+      "delta_stars": 14,
       "url": "https://github.com/openssl/openssl"
     },
     {
@@ -181,9 +181,9 @@
       "description": "An open source cross-platform USB stack for embedded system",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7314,
-      "forks": 1593,
-      "delta_stars": 1,
+      "stars": 7318,
+      "forks": 1595,
+      "delta_stars": 4,
       "url": "https://github.com/hathach/tinyusb"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 14764,
-      "forks": 2402,
-      "delta_stars": 12,
+      "stars": 14772,
+      "forks": 2403,
+      "delta_stars": 11,
       "url": "https://github.com/libretro/RetroArch"
     },
     {
@@ -207,9 +207,9 @@
       "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17991,
-      "forks": 1723,
-      "delta_stars": 6,
+      "stars": 17994,
+      "forks": 1726,
+      "delta_stars": 5,
       "url": "https://github.com/ImageMagick/ImageMagick"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17114,
-      "forks": 3199,
-      "delta_stars": 6,
+      "stars": 17126,
+      "forks": 3206,
+      "delta_stars": 13,
       "url": "https://github.com/libsdl-org/SDL"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Flipper Zero firmware source code",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17082,
-      "forks": 3572,
-      "delta_stars": 9,
+      "stars": 17098,
+      "forks": 3574,
+      "delta_stars": 14,
       "url": "https://github.com/flipperdevices/flipperzero-firmware"
     }
   ]

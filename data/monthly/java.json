@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "monthly",
   "language": "java",
   "count": 19,
@@ -12,9 +12,9 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 78925,
-      "forks": 26132,
-      "delta_stars": 1219,
+      "stars": 78938,
+      "forks": 26131,
+      "delta_stars": 1247,
       "url": "https://github.com/elastic/elasticsearch"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 32282,
-      "forks": 3606,
-      "delta_stars": 4879,
+      "stars": 32311,
+      "forks": 3615,
+      "delta_stars": 4661,
       "url": "https://github.com/floci-io/floci"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Morphe Patches",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5316,
-      "forks": 460,
-      "delta_stars": 863,
+      "stars": 5356,
+      "forks": 467,
+      "delta_stars": 867,
       "url": "https://github.com/MorpheApp/morphe-patches"
     },
     {
@@ -51,9 +51,9 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 67386,
-      "forks": 21551,
-      "delta_stars": 753,
+      "stars": 67423,
+      "forks": 21554,
+      "delta_stars": 766,
       "url": "https://github.com/TheAlgorithms/Java"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A tool for reverse engineering Android apk files",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 27446,
-      "forks": 4283,
-      "delta_stars": 597,
+      "stars": 27461,
+      "forks": 4287,
+      "delta_stars": 579,
       "url": "https://github.com/iBotPeaches/Apktool"
     },
     {
@@ -78,8 +78,8 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 60346,
-      "forks": 38949,
-      "delta_stars": 123,
+      "forks": 39015,
+      "delta_stars": 124,
       "url": "https://github.com/spring-projects/spring-framework"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Multi-engine Android VPN — Xray, WARP, Psiphon, Tor, Geph, OpenVPN, MASQUE/AmneziaWG, and the MLM Adaptive Engine that routes each app by its own best path; Cloudflare panels, Config Studio, game booster. Kotlin + Jetpack Compose. | اپلیکیشن VPN چندموتورهٔ اندروید با موتور تطبیقی",
       "language": "Kotlin",
       "language_color": "#A97BFF",
-      "stars": 779,
-      "forks": 140,
-      "delta_stars": 180,
+      "stars": 781,
+      "forks": 145,
+      "delta_stars": 164,
       "url": "https://github.com/mlmvpn/mlmvpn_android"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Mac.apk: Run Android apps natively on Apple Silicon Macs",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4544,
-      "forks": 204,
-      "delta_stars": 705,
+      "stars": 4554,
+      "forks": 206,
+      "delta_stars": 676,
       "url": "https://github.com/kksimp/Mac.apk"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 101937,
-      "forks": 11609,
-      "delta_stars": 5442,
+      "stars": 102046,
+      "forks": 11630,
+      "delta_stars": 5118,
       "url": "https://github.com/NationalSecurityAgency/ghidra"
     },
     {
@@ -129,9 +129,9 @@
       "description": "JDK main-line development https://openjdk.org/projects/jdk",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 23602,
-      "forks": 6562,
-      "delta_stars": 157,
+      "stars": 23605,
+      "forks": 6561,
+      "delta_stars": 155,
       "url": "https://github.com/openjdk/jdk"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4567,
-      "forks": 886,
-      "delta_stars": 180,
+      "stars": 4574,
+      "forks": 889,
+      "delta_stars": 177,
       "url": "https://github.com/DependencyTrack/dependency-track"
     },
     {
@@ -155,9 +155,9 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 25759,
-      "forks": 3591,
-      "delta_stars": 580,
+      "stars": 25775,
+      "forks": 3590,
+      "delta_stars": 568,
       "url": "https://github.com/LSPosed/LSPosed"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 700,
-      "forks": 154,
-      "delta_stars": 173,
+      "stars": 701,
+      "forks": 155,
+      "delta_stars": 169,
       "url": "https://github.com/appdevforall/CodeOnTheGo"
     },
     {
@@ -181,9 +181,9 @@
       "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
       "language": "Kotlin",
       "language_color": "#A97BFF",
-      "stars": 3879,
-      "forks": 517,
-      "delta_stars": 599,
+      "stars": 3899,
+      "forks": 518,
+      "delta_stars": 570,
       "url": "https://github.com/MewX/light-novel-library_Wenku8_Android"
     },
     {
@@ -194,9 +194,9 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 41074,
-      "forks": 4055,
-      "delta_stars": 786,
+      "stars": 41106,
+      "forks": 4058,
+      "delta_stars": 787,
       "url": "https://github.com/TeamNewPipe/NewPipe"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 8240,
-      "forks": 3522,
-      "delta_stars": 222,
+      "stars": 8263,
+      "forks": 3530,
+      "delta_stars": 227,
       "url": "https://github.com/traccar/traccar"
     },
     {
@@ -220,8 +220,8 @@
       "description": "Automated mass refactoring of source code.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4023,
-      "forks": 615,
+      "stars": 4025,
+      "forks": 617,
       "delta_stars": 192,
       "url": "https://github.com/openrewrite/rewrite"
     },
@@ -233,9 +233,9 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 40461,
-      "forks": 10309,
-      "delta_stars": 462,
+      "stars": 40475,
+      "forks": 10308,
+      "delta_stars": 463,
       "url": "https://github.com/halo-dev/halo"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 762,
+      "stars": 770,
       "forks": 103,
-      "delta_stars": 277,
+      "delta_stars": 278,
       "url": "https://github.com/AbdurazaaqMohammed/MP-Manager"
     }
   ]

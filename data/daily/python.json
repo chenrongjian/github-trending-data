@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "daily",
   "language": "python",
   "count": 24,
@@ -12,9 +12,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 32599,
-      "forks": 3272,
-      "delta_stars": 1593,
+      "stars": 34208,
+      "forks": 3354,
+      "delta_stars": 1418,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -25,9 +25,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 69750,
-      "forks": 6546,
-      "delta_stars": 578,
+      "stars": 70414,
+      "forks": 6604,
+      "delta_stars": 588,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -38,9 +38,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 74661,
-      "forks": 9903,
-      "delta_stars": 557,
+      "stars": 75233,
+      "forks": 9964,
+      "delta_stars": 512,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -48,12 +48,12 @@
       "owner": "mvanhorn",
       "name": "last30days-skill",
       "full_name": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 79333,
-      "forks": 7192,
-      "delta_stars": 691,
+      "stars": 80111,
+      "forks": 7374,
+      "delta_stars": 687,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 17489,
-      "forks": 2389,
-      "delta_stars": 303,
+      "stars": 17949,
+      "forks": 2417,
+      "delta_stars": 366,
       "url": "https://github.com/Tracer-Cloud/opensre"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 23232,
-      "forks": 1630,
-      "delta_stars": 771,
+      "stars": 24164,
+      "forks": 1704,
+      "delta_stars": 834,
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
     },
     {
@@ -90,9 +90,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 20728,
-      "forks": 2915,
-      "delta_stars": 793,
+      "stars": 21499,
+      "forks": 2983,
+      "delta_stars": 702,
       "url": "https://github.com/zhouxiaoka/autoclip"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 59382,
-      "forks": 4515,
-      "delta_stars": 143,
+      "stars": 59546,
+      "forks": 4521,
+      "delta_stars": 153,
       "url": "https://github.com/Imbad0202/academic-research-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 43139,
-      "forks": 4576,
-      "delta_stars": 28,
+      "stars": 43183,
+      "forks": 4578,
+      "delta_stars": 43,
       "url": "https://github.com/wshobson/agents"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 47803,
-      "forks": 18466,
-      "delta_stars": 29,
+      "stars": 47826,
+      "forks": 18480,
+      "delta_stars": 26,
       "url": "https://github.com/apache/airflow"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 199425,
-      "forks": 15172,
-      "delta_stars": 184,
+      "stars": 199649,
+      "forks": 15212,
+      "delta_stars": 216,
       "url": "https://github.com/microsoft/markitdown"
     },
     {
@@ -155,9 +155,9 @@
       "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10250,
-      "forks": 1391,
-      "delta_stars": 23,
+      "stars": 10288,
+      "forks": 1393,
+      "delta_stars": 35,
       "url": "https://github.com/SWE-agent/mini-swe-agent"
     },
     {
@@ -168,9 +168,9 @@
       "description": "A PyTorch native platform for training generative AI models",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 6039,
-      "forks": 1121,
-      "delta_stars": 12,
+      "stars": 6047,
+      "forks": 1122,
+      "delta_stars": 8,
       "url": "https://github.com/pytorch/torchtitan"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 1821,
-      "forks": 367,
-      "delta_stars": 26,
+      "stars": 1858,
+      "forks": 369,
+      "delta_stars": 25,
       "url": "https://github.com/awslabs/cli-agent-orchestrator"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 3187,
-      "forks": 2916,
-      "delta_stars": 3,
+      "stars": 3199,
+      "forks": 2925,
+      "delta_stars": 14,
       "url": "https://github.com/vllm-project/vllm-ascend"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 5681,
-      "forks": 798,
-      "delta_stars": 97,
+      "stars": 5771,
+      "forks": 810,
+      "delta_stars": 80,
       "url": "https://github.com/FlashML-org/FreeVideo"
     },
     {
@@ -220,9 +220,9 @@
       "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10076,
-      "forks": 1060,
-      "delta_stars": 85,
+      "stars": 10177,
+      "forks": 1083,
+      "delta_stars": 94,
       "url": "https://github.com/superdesigndev/treg"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 44971,
-      "forks": 7924,
-      "delta_stars": 520,
+      "stars": 45250,
+      "forks": 8318,
+      "delta_stars": 241,
       "url": "https://github.com/p-e-w/heretic"
     },
     {
@@ -246,9 +246,9 @@
       "description": "MCP server integration for DaVinci Resolve Studio",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 4544,
-      "forks": 517,
-      "delta_stars": 21,
+      "stars": 4577,
+      "forks": 518,
+      "delta_stars": 26,
       "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
     },
     {
@@ -259,9 +259,9 @@
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 153439,
-      "forks": 13777,
-      "delta_stars": 210,
+      "stars": 153655,
+      "forks": 13807,
+      "delta_stars": 198,
       "url": "https://github.com/github/spec-kit"
     },
     {
@@ -272,9 +272,9 @@
       "description": "let your agent control your phone",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 6618,
-      "forks": 694,
-      "delta_stars": 60,
+      "stars": 6688,
+      "forks": 703,
+      "delta_stars": 64,
       "url": "https://github.com/phone-harness/phone-harness"
     },
     {
@@ -285,9 +285,9 @@
       "description": "Odoo. Open Source Apps To Grow Your Business.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 56263,
-      "forks": 34475,
-      "delta_stars": 31,
+      "stars": 56304,
+      "forks": 34486,
+      "delta_stars": 40,
       "url": "https://github.com/odoo/odoo"
     },
     {
@@ -298,9 +298,9 @@
       "description": "Build and run agents you can see, understand and trust.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 37051,
-      "forks": 3973,
-      "delta_stars": 77,
+      "stars": 37127,
+      "forks": 3979,
+      "delta_stars": 70,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     {
@@ -311,9 +311,9 @@
       "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 7134,
-      "forks": 878,
-      "delta_stars": 105,
+      "stars": 7219,
+      "forks": 884,
+      "delta_stars": 63,
       "url": "https://github.com/google-research/paper-orchestra"
     }
   ]

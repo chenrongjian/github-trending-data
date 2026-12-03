@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "daily",
   "language": "php",
   "count": 21,
@@ -12,9 +12,9 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 15310,
-      "forks": 4094,
-      "delta_stars": 8,
+      "stars": 15326,
+      "forks": 4103,
+      "delta_stars": 18,
       "url": "https://github.com/grokability/snipe-it"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Mautic: Open Source Marketing Automation Software.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 11152,
-      "forks": 3580,
-      "delta_stars": 5,
+      "stars": 11162,
+      "forks": 3585,
+      "delta_stars": 8,
       "url": "https://github.com/mautic/mautic"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Community-based GPL-licensed network monitoring system",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5050,
+      "stars": 5052,
       "forks": 2896,
-      "delta_stars": 4,
+      "delta_stars": 2,
       "url": "https://github.com/librenms/librenms"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at: https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 12252,
-      "forks": 9353,
-      "delta_stars": 1,
+      "stars": 12254,
+      "forks": 9356,
+      "delta_stars": 2,
       "url": "https://github.com/magento/magento2"
     },
     {
@@ -64,9 +64,9 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 6719,
-      "forks": 1686,
-      "delta_stars": 0,
+      "stars": 6726,
+      "forks": 1688,
+      "delta_stars": 6,
       "url": "https://github.com/MISP/MISP"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 25880,
-      "forks": 2644,
-      "delta_stars": 6,
+      "stars": 25882,
+      "forks": 2645,
+      "delta_stars": 3,
       "url": "https://github.com/monicahq/monica"
     },
     {
@@ -91,8 +91,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 1860,
-      "forks": 913,
-      "delta_stars": 0,
+      "forks": 914,
+      "delta_stars": 1,
       "url": "https://github.com/Automattic/jetpack"
     },
     {
@@ -103,8 +103,8 @@
       "description": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 3482,
-      "forks": 1225,
+      "stars": 3486,
+      "forks": 1227,
       "delta_stars": 2,
       "url": "https://github.com/shopware/shopware"
     },
@@ -116,9 +116,9 @@
       "description": "PrestaShop is the universal open-source software platform to build your e-commerce solution.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 9273,
-      "forks": 5061,
-      "delta_stars": 1,
+      "stars": 9272,
+      "forks": 5063,
+      "delta_stars": 0,
       "url": "https://github.com/PrestaShop/PrestaShop"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 24246,
-      "forks": 1713,
-      "delta_stars": 9,
+      "stars": 24254,
+      "forks": 1712,
+      "delta_stars": 8,
       "url": "https://github.com/krayin/laravel-crm"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between 🎟️ If you find this project helpful, please consider giving us a star ⭐️",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 4210,
+      "stars": 4213,
       "forks": 767,
-      "delta_stars": 1,
+      "delta_stars": 3,
       "url": "https://github.com/HiEventsDev/Hi.Events"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 22084,
-      "forks": 2948,
-      "delta_stars": 4,
+      "stars": 22087,
+      "forks": 2949,
+      "delta_stars": 3,
       "url": "https://github.com/matomo-org/matomo"
     },
     {
@@ -168,9 +168,9 @@
       "description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 3520,
-      "forks": 3801,
-      "delta_stars": 1,
+      "stars": 3522,
+      "forks": 3805,
+      "delta_stars": 2,
       "url": "https://github.com/WordPress/wordpress-develop"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Laravel is a web application framework with expressive, elegant syntax.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 35325,
-      "forks": 12303,
-      "delta_stars": 34,
+      "stars": 35370,
+      "forks": 12306,
+      "delta_stars": 41,
       "url": "https://github.com/laravel/framework"
     },
     {
@@ -196,7 +196,7 @@
       "language_color": "#4F5D95",
       "stars": 1954,
       "forks": 245,
-      "delta_stars": 4,
+      "delta_stars": 1,
       "url": "https://github.com/relaticle/relaticle"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Damn Vulnerable Web Application (DVWA)",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 14117,
-      "forks": 5300,
-      "delta_stars": 6,
+      "stars": 14125,
+      "forks": 5303,
+      "delta_stars": 8,
       "url": "https://github.com/digininja/DVWA"
     },
     {
@@ -220,9 +220,9 @@
       "description": "mailcow: dockerized - 🐮 + 🐋 = 💕",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 13906,
-      "forks": 1884,
-      "delta_stars": 4,
+      "stars": 13914,
+      "forks": 1885,
+      "delta_stars": 7,
       "url": "https://github.com/mailcow/mailcow-dockerized"
     },
     {
@@ -233,9 +233,9 @@
       "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10618,
-      "forks": 10669,
-      "delta_stars": 1,
+      "stars": 10619,
+      "forks": 10670,
+      "delta_stars": 2,
       "url": "https://github.com/woocommerce/woocommerce"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 12184,
+      "stars": 12192,
       "forks": 1193,
-      "delta_stars": 10,
+      "delta_stars": 6,
       "url": "https://github.com/Leantime/leantime"
     },
     {
@@ -259,9 +259,9 @@
       "description": "The most popular open source electronic health records and medical practice management solution.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5646,
+      "stars": 5652,
       "forks": 3163,
-      "delta_stars": 1,
+      "delta_stars": 6,
       "url": "https://github.com/openemr/openemr"
     },
     {
@@ -272,9 +272,9 @@
       "description": "High-performance panel based on V2board secondary development supporting new protocols and new features",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 4929,
-      "forks": 1401,
-      "delta_stars": 14,
+      "stars": 4934,
+      "forks": 1398,
+      "delta_stars": 4,
       "url": "https://github.com/cedar2025/Xboard"
     }
   ]

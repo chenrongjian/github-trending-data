@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:58:52.574Z",
+  "generated_at": "2026-12-03T18:19:22.501Z",
   "since": "weekly",
   "language": "python",
   "count": 15,
@@ -9,12 +9,12 @@
       "owner": "mvanhorn",
       "name": "last30days-skill",
       "full_name": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 79333,
-      "forks": 7192,
-      "delta_stars": 4939,
+      "stars": 80112,
+      "forks": 7374,
+      "delta_stars": 4684,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 9452,
-      "forks": 1553,
-      "delta_stars": 1116,
+      "stars": 9618,
+      "forks": 1519,
+      "delta_stars": 1076,
       "url": "https://github.com/tradermonty/claude-trading-skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 13582,
-      "forks": 1081,
-      "delta_stars": 2804,
+      "stars": 13963,
+      "forks": 1097,
+      "delta_stars": 2675,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
     {
@@ -51,9 +51,9 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 75700,
-      "forks": 59329,
-      "delta_stars": 1408,
+      "stars": 75831,
+      "forks": 59393,
+      "delta_stars": 1260,
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
     },
     {
@@ -64,9 +64,9 @@
       "description": "",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 19768,
-      "forks": 2832,
-      "delta_stars": 197,
+      "stars": 20077,
+      "forks": 2883,
+      "delta_stars": 196,
       "url": "https://github.com/andrewyng/openworker"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 203511,
-      "forks": 23819,
-      "delta_stars": 3492,
+      "stars": 203970,
+      "forks": 23877,
+      "delta_stars": 3361,
       "url": "https://github.com/anthropics/skills"
     },
     {
@@ -90,9 +90,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 74662,
-      "forks": 9903,
-      "delta_stars": 4273,
+      "stars": 75233,
+      "forks": 9964,
+      "delta_stars": 3992,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -103,9 +103,9 @@
       "description": "An open-source OpusClip alternative",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 4361,
-      "forks": 1039,
-      "delta_stars": 202,
+      "stars": 4376,
+      "forks": 1042,
+      "delta_stars": 168,
       "url": "https://github.com/FujiwaraChoki/supoclip"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 34689,
-      "forks": 4219,
-      "delta_stars": 472,
+      "stars": 34752,
+      "forks": 4240,
+      "delta_stars": 525,
       "url": "https://github.com/davila7/claude-code-templates"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 5245,
-      "forks": 1169,
-      "delta_stars": 184,
+      "stars": 5259,
+      "forks": 1175,
+      "delta_stars": 178,
       "url": "https://github.com/microsoft/PyRIT"
     },
     {
@@ -142,9 +142,9 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 41518,
-      "forks": 3383,
-      "delta_stars": 283,
+      "stars": 41550,
+      "forks": 3390,
+      "delta_stars": 279,
       "url": "https://github.com/soxoj/maigret"
     },
     {
@@ -155,9 +155,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 32600,
-      "forks": 3272,
-      "delta_stars": 10452,
+      "stars": 34208,
+      "forks": 3354,
+      "delta_stars": 10451,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -168,9 +168,9 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 80845,
-      "forks": 10011,
-      "delta_stars": 603,
+      "stars": 80922,
+      "forks": 10029,
+      "delta_stars": 628,
       "url": "https://github.com/ComposioHQ/awesome-claude-skills"
     },
     {
@@ -181,9 +181,9 @@
       "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 41307,
-      "forks": 3758,
-      "delta_stars": 219,
+      "stars": 41343,
+      "forks": 3767,
+      "delta_stars": 210,
       "url": "https://github.com/PostHog/posthog"
     },
     {
@@ -194,9 +194,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 20728,
-      "forks": 2915,
-      "delta_stars": 4950,
+      "stars": 21499,
+      "forks": 2983,
+      "delta_stars": 4876,
       "url": "https://github.com/zhouxiaoka/autoclip"
     }
   ]
