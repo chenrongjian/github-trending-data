@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T23:23:07.930Z",
+  "generated_at": "2026-12-05T22:44:07.897Z",
   "since": "monthly",
   "language": "go",
-  "count": 21,
+  "count": 20,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 5955,
-      "forks": 4365,
-      "delta_stars": 3164,
+      "stars": 5996,
+      "forks": 4394,
+      "delta_stars": 3287,
       "url": "https://github.com/jiwoochris/artex-global"
     },
     {
@@ -25,9 +25,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 47499,
-      "forks": 9515,
-      "delta_stars": 745,
+      "stars": 47525,
+      "forks": 9520,
+      "delta_stars": 780,
       "url": "https://github.com/cli/cli"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18162,
-      "forks": 1778,
-      "delta_stars": 1753,
+      "stars": 18180,
+      "forks": 1780,
+      "delta_stars": 1762,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 78459,
-      "forks": 15079,
-      "delta_stars": 1052,
+      "stars": 78466,
+      "forks": 15084,
+      "delta_stars": 1056,
       "url": "https://github.com/grafana/grafana"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 45730,
-      "forks": 4209,
-      "delta_stars": 16764,
+      "stars": 45986,
+      "forks": 4245,
+      "delta_stars": 16579,
       "url": "https://github.com/yetone/magpie"
     },
     {
@@ -77,9 +77,9 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 124901,
-      "forks": 7322,
-      "delta_stars": 8009,
+      "stars": 125071,
+      "forks": 7333,
+      "delta_stars": 7977,
       "url": "https://github.com/JuliusBrussee/caveman"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40271,
-      "forks": 3638,
-      "delta_stars": 1718,
+      "stars": 40334,
+      "forks": 3646,
+      "delta_stars": 1752,
       "url": "https://github.com/tailscale/tailscale"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 8784,
-      "forks": 987,
-      "delta_stars": 2749,
+      "stars": 8803,
+      "forks": 990,
+      "delta_stars": 2748,
       "url": "https://github.com/agent-substrate/substrate"
     },
     {
@@ -116,9 +116,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 4894,
-      "forks": 343,
-      "delta_stars": 4495,
+      "stars": 4926,
+      "forks": 344,
+      "delta_stars": 4517,
       "url": "https://github.com/google-gemini/gemini-api-cli"
     },
     {
@@ -129,36 +129,36 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 65964,
-      "forks": 6341,
-      "delta_stars": 591,
+      "stars": 65989,
+      "forks": 6345,
+      "delta_stars": 629,
       "url": "https://github.com/traefik/traefik"
     },
     {
       "rank": 11,
-      "owner": "getarcaneapp",
-      "name": "arcane",
-      "full_name": "getarcaneapp/arcane",
-      "description": "Modern Docker Management, Designed for Everyone",
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "stars": 10838,
-      "forks": 565,
-      "delta_stars": 2690,
-      "url": "https://github.com/getarcaneapp/arcane"
-    },
-    {
-      "rank": 12,
       "owner": "docker",
       "name": "compose",
       "full_name": "docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 39249,
-      "forks": 6078,
-      "delta_stars": 1748,
+      "stars": 39263,
+      "forks": 6080,
+      "delta_stars": 1780,
       "url": "https://github.com/docker/compose"
+    },
+    {
+      "rank": 12,
+      "owner": "getarcaneapp",
+      "name": "arcane",
+      "full_name": "getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "stars": 10863,
+      "forks": 568,
+      "delta_stars": 2707,
+      "url": "https://github.com/getarcaneapp/arcane"
     },
     {
       "rank": 13,
@@ -168,9 +168,9 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 11993,
-      "forks": 569,
-      "delta_stars": 3256,
+      "stars": 12144,
+      "forks": 578,
+      "delta_stars": 3285,
       "url": "https://github.com/tailscale/tailcat"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 189131,
-      "forks": 19395,
-      "delta_stars": 4155,
+      "stars": 189257,
+      "forks": 19418,
+      "delta_stars": 4178,
       "url": "https://github.com/ollama/ollama"
     },
     {
@@ -194,88 +194,75 @@
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 59185,
-      "forks": 7794,
-      "delta_stars": 4459,
+      "stars": 59241,
+      "forks": 7799,
+      "delta_stars": 4514,
       "url": "https://github.com/multica-ai/multica"
     },
     {
       "rank": 16,
-      "owner": "prometheus",
-      "name": "prometheus",
-      "full_name": "prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "stars": 68181,
-      "forks": 11102,
-      "delta_stars": 1681,
-      "url": "https://github.com/prometheus/prometheus"
-    },
-    {
-      "rank": 17,
       "owner": "gitleaks",
       "name": "gitleaks",
       "full_name": "gitleaks/gitleaks",
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 31552,
-      "forks": 2442,
-      "delta_stars": 942,
+      "stars": 31577,
+      "forks": 2447,
+      "delta_stars": 940,
       "url": "https://github.com/gitleaks/gitleaks"
     },
     {
-      "rank": 18,
-      "owner": "google",
-      "name": "agentmesh",
-      "full_name": "google/agentmesh",
-      "description": "Agent Mesh",
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "stars": 1875,
-      "forks": 256,
-      "delta_stars": 696,
-      "url": "https://github.com/google/agentmesh"
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "owner": "netdata",
       "name": "netdata",
       "full_name": "netdata/netdata",
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 81781,
-      "forks": 6752,
-      "delta_stars": 620,
+      "stars": 81788,
+      "forks": 6754,
+      "delta_stars": 618,
       "url": "https://github.com/netdata/netdata"
     },
     {
-      "rank": 20,
-      "owner": "etcd-io",
-      "name": "etcd",
-      "full_name": "etcd-io/etcd",
-      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "stars": 52697,
-      "forks": 10652,
-      "delta_stars": 525,
-      "url": "https://github.com/etcd-io/etcd"
-    },
-    {
-      "rank": 21,
+      "rank": 18,
       "owner": "aquasecurity",
       "name": "trivy",
       "full_name": "aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40032,
-      "forks": 996,
-      "delta_stars": 1121,
+      "stars": 40046,
+      "forks": 1000,
+      "delta_stars": 1107,
       "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "rank": 19,
+      "owner": "dsx-ai-factory",
+      "name": "nvke",
+      "full_name": "dsx-ai-factory/nvke",
+      "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "stars": 1262,
+      "forks": 188,
+      "delta_stars": 1202,
+      "url": "https://github.com/dsx-ai-factory/nvke"
+    },
+    {
+      "rank": 20,
+      "owner": "trufflesecurity",
+      "name": "trufflehog",
+      "full_name": "trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "stars": 29876,
+      "forks": 2840,
+      "delta_stars": 1060,
+      "url": "https://github.com/trufflesecurity/trufflehog"
     }
   ]
 }
