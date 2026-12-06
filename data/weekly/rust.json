@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T22:44:07.897Z",
+  "generated_at": "2026-12-06T22:50:41.084Z",
   "since": "weekly",
   "language": "rust",
-  "count": 6,
+  "count": 5,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 9808,
-      "forks": 729,
-      "delta_stars": 677,
+      "stars": 10567,
+      "forks": 784,
+      "delta_stars": 639,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
@@ -25,62 +25,49 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 34976,
-      "forks": 3659,
-      "delta_stars": 637,
+      "stars": 35024,
+      "forks": 3666,
+      "delta_stars": 580,
       "url": "https://github.com/lbjlaq/Antigravity-Manager"
     },
     {
       "rank": 3,
+      "owner": "LootJunkieAzza",
+      "name": "NVForever",
+      "full_name": "LootJunkieAzza/NVForever",
+      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 369,
+      "forks": 59,
+      "delta_stars": 136,
+      "url": "https://github.com/LootJunkieAzza/NVForever"
+    },
+    {
+      "rank": 4,
+      "owner": "grapedjuice",
+      "name": "ytm-rs",
+      "full_name": "grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 3385,
+      "forks": 279,
+      "delta_stars": 1536,
+      "url": "https://github.com/grapedjuice/ytm-rs"
+    },
+    {
+      "rank": 5,
       "owner": "rustdesk",
       "name": "rustdesk",
       "full_name": "rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 133383,
-      "forks": 21753,
-      "delta_stars": 1483,
+      "stars": 133578,
+      "forks": 21805,
+      "delta_stars": 1519,
       "url": "https://github.com/rustdesk/rustdesk"
-    },
-    {
-      "rank": 4,
-      "owner": "ajeetdsouza",
-      "name": "zoxide",
-      "full_name": "ajeetdsouza/zoxide",
-      "description": "A smarter cd command. Supports all major shells.",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 41039,
-      "forks": 1046,
-      "delta_stars": 273,
-      "url": "https://github.com/ajeetdsouza/zoxide"
-    },
-    {
-      "rank": 5,
-      "owner": "pydantic",
-      "name": "monty",
-      "full_name": "pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 9258,
-      "forks": 534,
-      "delta_stars": 233,
-      "url": "https://github.com/pydantic/monty"
-    },
-    {
-      "rank": 6,
-      "owner": "hyperium",
-      "name": "hyper",
-      "full_name": "hyperium/hyper",
-      "description": "An HTTP library for Rust",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 16562,
-      "forks": 1859,
-      "delta_stars": 66,
-      "url": "https://github.com/hyperium/hyper"
     }
   ]
 }

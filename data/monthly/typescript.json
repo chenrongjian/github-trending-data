@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:44:07.897Z",
+  "generated_at": "2026-12-06T22:50:41.084Z",
   "since": "monthly",
   "language": "typescript",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16605,
-      "forks": 1437,
-      "delta_stars": 6704,
+      "stars": 16718,
+      "forks": 1438,
+      "delta_stars": 6788,
       "url": "https://github.com/backnotprop/plannotator"
     },
     {
@@ -25,9 +25,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16701,
-      "forks": 1919,
-      "delta_stars": 7782,
+      "stars": 16958,
+      "forks": 1941,
+      "delta_stars": 8026,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 90253,
-      "forks": 15561,
-      "delta_stars": 44283,
+      "stars": 91112,
+      "forks": 15690,
+      "delta_stars": 43200,
       "url": "https://github.com/pingdotgg/t3code"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 30829,
-      "forks": 4388,
-      "delta_stars": 18877,
+      "stars": 31014,
+      "forks": 4412,
+      "delta_stars": 18546,
       "url": "https://github.com/milind-soni/OpenMausBot"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14573,
-      "forks": 1406,
-      "delta_stars": 8864,
+      "stars": 14798,
+      "forks": 1424,
+      "delta_stars": 8860,
       "url": "https://github.com/nightly-labs/openbot"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 217224,
-      "forks": 11643,
-      "delta_stars": 19059,
+      "stars": 217572,
+      "forks": 11654,
+      "delta_stars": 19055,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -90,9 +90,9 @@
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 86454,
-      "forks": 16402,
-      "delta_stars": 2817,
+      "stars": 86472,
+      "forks": 16406,
+      "delta_stars": 2667,
       "url": "https://github.com/lobehub/lobehub"
     },
     {
@@ -103,9 +103,9 @@
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 25108,
-      "forks": 2263,
-      "delta_stars": 8057,
+      "stars": 25371,
+      "forks": 2282,
+      "delta_stars": 7955,
       "url": "https://github.com/Vincentwei1021/video-shotcraft"
     },
     {
@@ -116,49 +116,49 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 42478,
-      "forks": 3793,
-      "delta_stars": 4391,
+      "stars": 42571,
+      "forks": 3799,
+      "delta_stars": 4364,
       "url": "https://github.com/vercel-labs/skills"
     },
     {
       "rank": 10,
-      "owner": "tashfeenahmed",
-      "name": "freellmapi",
-      "full_name": "tashfeenahmed/freellmapi",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 62608,
-      "forks": 9215,
-      "delta_stars": 15143,
-      "url": "https://github.com/tashfeenahmed/freellmapi"
-    },
-    {
-      "rank": 11,
       "owner": "ag-ui-protocol",
       "name": "ag-ui",
       "full_name": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 22660,
+      "stars": 22691,
       "forks": 2063,
-      "delta_stars": 5677,
+      "delta_stars": 5701,
       "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "owner": "microsoft",
       "name": "playwright",
       "full_name": "microsoft/playwright",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 101886,
-      "forks": 7085,
-      "delta_stars": 2678,
+      "stars": 101965,
+      "forks": 7096,
+      "delta_stars": 2663,
       "url": "https://github.com/microsoft/playwright"
+    },
+    {
+      "rank": 12,
+      "owner": "tashfeenahmed",
+      "name": "freellmapi",
+      "full_name": "tashfeenahmed/freellmapi",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 62961,
+      "forks": 9270,
+      "delta_stars": 15047,
+      "url": "https://github.com/tashfeenahmed/freellmapi"
     },
     {
       "rank": 13,
@@ -168,9 +168,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 21882,
-      "forks": 2755,
-      "delta_stars": 6360,
+      "stars": 22102,
+      "forks": 2778,
+      "delta_stars": 6468,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -181,9 +181,9 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 14743,
-      "forks": 1875,
-      "delta_stars": 4688,
+      "stars": 14797,
+      "forks": 1880,
+      "delta_stars": 4622,
       "url": "https://github.com/CopilotKit/OpenBot"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 19382,
-      "forks": 1547,
-      "delta_stars": 2400,
+      "stars": 19424,
+      "forks": 1552,
+      "delta_stars": 2432,
       "url": "https://github.com/a2ui-project/a2ui"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 158178,
-      "forks": 10193,
-      "delta_stars": 41734,
+      "stars": 160077,
+      "forks": 10317,
+      "delta_stars": 42246,
       "url": "https://github.com/stablyai/orca"
     },
     {
@@ -220,9 +220,9 @@
       "description": "An open-source AI coding agent that lives in your terminal.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 31137,
-      "forks": 3612,
-      "delta_stars": 2261,
+      "stars": 31165,
+      "forks": 3616,
+      "delta_stars": 2257,
       "url": "https://github.com/QwenLM/qwen-code"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 33948,
-      "forks": 5089,
-      "delta_stars": 2481,
+      "stars": 33993,
+      "forks": 5091,
+      "delta_stars": 2501,
       "url": "https://github.com/garrytan/gbrain"
     },
     {
@@ -246,23 +246,23 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 11109,
-      "forks": 1967,
-      "delta_stars": 4101,
+      "stars": 11205,
+      "forks": 1980,
+      "delta_stars": 4036,
       "url": "https://github.com/elie222/rakazo"
     },
     {
       "rank": 20,
-      "owner": "getpaseo",
-      "name": "paseo",
-      "full_name": "getpaseo/paseo",
-      "description": "Orchestrate multiple coding agents from desktop and mobile",
+      "owner": "vitejs",
+      "name": "vite",
+      "full_name": "vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 27190,
-      "forks": 3343,
-      "delta_stars": 4232,
-      "url": "https://github.com/getpaseo/paseo"
+      "stars": 84472,
+      "forks": 9690,
+      "delta_stars": 1141,
+      "url": "https://github.com/vitejs/vite"
     }
   ]
 }
