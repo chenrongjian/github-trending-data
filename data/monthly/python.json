@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T22:50:41.084Z",
+  "generated_at": "2026-12-08T05:14:43.204Z",
   "since": "monthly",
   "language": "python",
-  "count": 20,
+  "count": 21,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 35872,
-      "forks": 3544,
-      "delta_stars": 30565,
+      "stars": 36440,
+      "forks": 3450,
+      "delta_stars": 31033,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 205122,
-      "forks": 24040,
-      "delta_stars": 17641,
+      "stars": 205606,
+      "forks": 24090,
+      "delta_stars": 17676,
       "url": "https://github.com/anthropics/skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 81430,
-      "forks": 7574,
-      "delta_stars": 14560,
+      "stars": 82027,
+      "forks": 7490,
+      "delta_stars": 15187,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -51,9 +51,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 71467,
-      "forks": 6744,
-      "delta_stars": 13168,
+      "stars": 71812,
+      "forks": 6642,
+      "delta_stars": 13558,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 46005,
-      "forks": 8925,
-      "delta_stars": 6332,
+      "stars": 46302,
+      "forks": 9156,
+      "delta_stars": 6560,
       "url": "https://github.com/p-e-w/heretic"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 14726,
-      "forks": 1142,
-      "delta_stars": 9887,
+      "stars": 15045,
+      "forks": 1157,
+      "delta_stars": 10248,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10059,
-      "forks": 1553,
-      "delta_stars": 6238,
+      "stars": 10201,
+      "forks": 1554,
+      "delta_stars": 6495,
       "url": "https://github.com/tradermonty/claude-trading-skills"
     },
     {
@@ -103,23 +103,23 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 76404,
-      "forks": 59624,
-      "delta_stars": 8847,
+      "stars": 76695,
+      "forks": 59726,
+      "delta_stars": 9253,
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
     },
     {
       "rank": 9,
-      "owner": "sherlock-project",
-      "name": "sherlock",
-      "full_name": "sherlock-project/sherlock",
-      "description": "Hunt down social media accounts by username across social networks",
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "full_name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 121605,
-      "forks": 13762,
-      "delta_stars": 25862,
-      "url": "https://github.com/sherlock-project/sherlock"
+      "stars": 75993,
+      "forks": 9976,
+      "delta_stars": 11195,
+      "url": "https://github.com/jingyaogong/minimind"
     },
     {
       "rank": 10,
@@ -129,9 +129,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 159903,
-      "forks": 16828,
-      "delta_stars": 14215,
+      "stars": 160702,
+      "forks": 16895,
+      "delta_stars": 14411,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
@@ -142,23 +142,23 @@
       "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 19467,
-      "forks": 1779,
-      "delta_stars": 13148,
+      "stars": 19600,
+      "forks": 1804,
+      "delta_stars": 10038,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     {
       "rank": 12,
-      "owner": "jingyaogong",
-      "name": "minimind",
-      "full_name": "jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "owner": "sherlock-project",
+      "name": "sherlock",
+      "full_name": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 75792,
-      "forks": 10072,
-      "delta_stars": 11039,
-      "url": "https://github.com/jingyaogong/minimind"
+      "stars": 121906,
+      "forks": 13804,
+      "delta_stars": 22614,
+      "url": "https://github.com/sherlock-project/sherlock"
     },
     {
       "rank": 13,
@@ -168,9 +168,9 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 77701,
-      "forks": 6136,
-      "delta_stars": 12419,
+      "stars": 78113,
+      "forks": 6168,
+      "delta_stars": 12354,
       "url": "https://github.com/blader/humanizer"
     },
     {
@@ -181,62 +181,62 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 12404,
-      "forks": 1929,
-      "delta_stars": 7299,
+      "stars": 12594,
+      "forks": 1964,
+      "delta_stars": 7307,
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
       "rank": 15,
+      "owner": "Jakeschincariol",
+      "name": "founder-skill",
+      "full_name": "Jakeschincariol/founder-skill",
+      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 6210,
+      "forks": 799,
+      "delta_stars": 3554,
+      "url": "https://github.com/Jakeschincariol/founder-skill"
+    },
+    {
+      "rank": 16,
       "owner": "anthropics",
       "name": "claude-quickstarts",
       "full_name": "anthropics/claude-quickstarts",
       "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 22136,
-      "forks": 3628,
-      "delta_stars": 3033,
+      "stars": 22193,
+      "forks": 3640,
+      "delta_stars": 3094,
       "url": "https://github.com/anthropics/claude-quickstarts"
     },
     {
-      "rank": 16,
-      "owner": "ahujasid",
-      "name": "mcp-for-blender",
-      "full_name": "ahujasid/mcp-for-blender",
-      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 37600,
-      "forks": 3468,
-      "delta_stars": 4122,
-      "url": "https://github.com/ahujasid/mcp-for-blender"
-    },
-    {
       "rank": 17,
-      "owner": "google",
-      "name": "elephant-goldfish-model",
-      "full_name": "google/elephant-goldfish-model",
-      "description": "Open-source plugin for designing and reviewing software with agents",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 25497,
-      "forks": 1892,
-      "delta_stars": 13183,
-      "url": "https://github.com/google/elephant-goldfish-model"
-    },
-    {
-      "rank": 18,
       "owner": "ethanplusai",
       "name": "sellbird",
       "full_name": "ethanplusai/sellbird",
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 8760,
-      "forks": 1847,
-      "delta_stars": 4073,
+      "stars": 9010,
+      "forks": 1899,
+      "delta_stars": 4212,
       "url": "https://github.com/ethanplusai/sellbird"
+    },
+    {
+      "rank": 18,
+      "owner": "ahujasid",
+      "name": "mcp-for-blender",
+      "full_name": "ahujasid/mcp-for-blender",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 37795,
+      "forks": 3492,
+      "delta_stars": 4321,
+      "url": "https://github.com/ahujasid/mcp-for-blender"
     },
     {
       "rank": 19,
@@ -246,9 +246,9 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 22940,
-      "forks": 2505,
-      "delta_stars": 2965,
+      "stars": 23050,
+      "forks": 2522,
+      "delta_stars": 2969,
       "url": "https://github.com/bradautomates/claude-video"
     },
     {
@@ -259,10 +259,23 @@
       "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 41404,
-      "forks": 3783,
-      "delta_stars": 818,
+      "stars": 41430,
+      "forks": 3787,
+      "delta_stars": 823,
       "url": "https://github.com/PostHog/posthog"
+    },
+    {
+      "rank": 21,
+      "owner": "homeassistant-ai",
+      "name": "ha-mcp",
+      "full_name": "homeassistant-ai/ha-mcp",
+      "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 8347,
+      "forks": 489,
+      "delta_stars": 2894,
+      "url": "https://github.com/homeassistant-ai/ha-mcp"
     }
   ]
 }

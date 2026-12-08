@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T22:50:41.084Z",
+  "generated_at": "2026-12-08T05:14:43.204Z",
   "since": "weekly",
   "language": "rust",
-  "count": 5,
+  "count": 7,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 10567,
-      "forks": 784,
-      "delta_stars": 639,
+      "stars": 12040,
+      "forks": 989,
+      "delta_stars": 2079,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 35024,
-      "forks": 3666,
-      "delta_stars": 580,
+      "stars": 35125,
+      "forks": 3675,
+      "delta_stars": 544,
       "url": "https://github.com/lbjlaq/Antigravity-Manager"
     },
     {
@@ -38,35 +38,61 @@
       "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 369,
-      "forks": 59,
-      "delta_stars": 136,
+      "stars": 386,
+      "forks": 63,
+      "delta_stars": 140,
       "url": "https://github.com/LootJunkieAzza/NVForever"
     },
     {
       "rank": 4,
-      "owner": "grapedjuice",
-      "name": "ytm-rs",
-      "full_name": "grapedjuice/ytm-rs",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "owner": "trycua",
+      "name": "cua",
+      "full_name": "trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3385,
-      "forks": 279,
-      "delta_stars": 1536,
-      "url": "https://github.com/grapedjuice/ytm-rs"
+      "stars": 34976,
+      "forks": 2628,
+      "delta_stars": 1532,
+      "url": "https://github.com/trycua/cua"
     },
     {
       "rank": 5,
+      "owner": "macro-inc",
+      "name": "macro",
+      "full_name": "macro-inc/macro",
+      "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 6876,
+      "forks": 675,
+      "delta_stars": 229,
+      "url": "https://github.com/macro-inc/macro"
+    },
+    {
+      "rank": 6,
+      "owner": "aimod-cc",
+      "name": "Agent2API",
+      "full_name": "aimod-cc/Agent2API",
+      "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 3421,
+      "forks": 941,
+      "delta_stars": 451,
+      "url": "https://github.com/aimod-cc/Agent2API"
+    },
+    {
+      "rank": 7,
       "owner": "rustdesk",
       "name": "rustdesk",
       "full_name": "rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 133578,
-      "forks": 21805,
-      "delta_stars": 1519,
+      "stars": 133897,
+      "forks": 21891,
+      "delta_stars": 1673,
       "url": "https://github.com/rustdesk/rustdesk"
     }
   ]
