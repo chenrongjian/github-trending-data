@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T05:14:43.204Z",
+  "generated_at": "2026-12-09T01:57:54.681Z",
   "since": "weekly",
   "language": "javascript",
-  "count": 4,
+  "count": 8,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 105710,
-      "forks": 7302,
-      "delta_stars": 3666,
+      "stars": 106341,
+      "forks": 7371,
+      "delta_stars": 4283,
       "url": "https://github.com/tt-a1i/archify"
     },
     {
@@ -25,36 +25,88 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 65052,
-      "forks": 9656,
-      "delta_stars": 1449,
+      "stars": 65247,
+      "forks": 9700,
+      "delta_stars": 1484,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "rank": 3,
+      "owner": "affaan-m",
+      "name": "ECC",
+      "full_name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 319577,
+      "forks": 46806,
+      "delta_stars": 5277,
+      "url": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "rank": 4,
+      "owner": "eslint",
+      "name": "eslint",
+      "full_name": "eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 27710,
+      "forks": 5229,
+      "delta_stars": 71,
+      "url": "https://github.com/eslint/eslint"
+    },
+    {
+      "rank": 5,
+      "owner": "greensock",
+      "name": "GSAP",
+      "full_name": "greensock/GSAP",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 32042,
+      "forks": 2548,
+      "delta_stars": 420,
+      "url": "https://github.com/greensock/GSAP"
+    },
+    {
+      "rank": 6,
+      "owner": "jackwener",
+      "name": "OpenCLI",
+      "full_name": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 32794,
+      "forks": 3296,
+      "delta_stars": 1143,
+      "url": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "rank": 7,
       "owner": "yuaotian",
       "name": "antigravity-proxy",
       "full_name": "yuaotian/antigravity-proxy",
       "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 6768,
+      "stars": 6805,
       "forks": 419,
-      "delta_stars": 498,
+      "delta_stars": 483,
       "url": "https://github.com/yuaotian/antigravity-proxy"
     },
     {
-      "rank": 4,
-      "owner": "elviscjn-cjn",
-      "name": "antigravity-context-viewer",
-      "full_name": "elviscjn-cjn/antigravity-context-viewer",
-      "description": "Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI",
+      "rank": 8,
+      "owner": "michael-denyer",
+      "name": "pstack-claude",
+      "full_name": "michael-denyer/pstack-claude",
+      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 2733,
-      "forks": 185,
-      "delta_stars": 628,
-      "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer"
+      "stars": 5386,
+      "forks": 524,
+      "delta_stars": 293,
+      "url": "https://github.com/michael-denyer/pstack-claude"
     }
   ]
 }
