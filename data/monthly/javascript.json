@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T08:07:58.270Z",
+  "generated_at": "2026-12-12T08:17:55.683Z",
   "since": "monthly",
   "language": "javascript",
-  "count": 13,
+  "count": 14,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 28119,
-      "forks": 3746,
-      "delta_stars": 13554,
+      "stars": 28612,
+      "forks": 3806,
+      "delta_stars": 13685,
       "url": "https://github.com/lemomo-ai/lemo-opuscar"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 65698,
-      "forks": 9778,
-      "delta_stars": 6235,
+      "stars": 65862,
+      "forks": 9807,
+      "delta_stars": 6251,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 120862,
-      "forks": 37224,
-      "delta_stars": 2940,
+      "stars": 120929,
+      "forks": 37241,
+      "delta_stars": 2903,
       "url": "https://github.com/mrdoob/three.js"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 321030,
-      "forks": 47021,
-      "delta_stars": 21342,
+      "stars": 321488,
+      "forks": 47049,
+      "delta_stars": 21280,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 35797,
-      "forks": 3133,
-      "delta_stars": 2037,
+      "stars": 35828,
+      "forks": 3138,
+      "delta_stars": 2023,
       "url": "https://github.com/vercel-labs/agent-skills"
     },
     {
@@ -77,23 +77,23 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 34292,
-      "forks": 2595,
-      "delta_stars": 2187,
+      "stars": 34342,
+      "forks": 2598,
+      "delta_stars": 2201,
       "url": "https://github.com/zarazhangrui/frontend-slides"
     },
     {
       "rank": 7,
-      "owner": "citrolabs",
-      "name": "ego-lite",
-      "full_name": "citrolabs/ego-lite",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "owner": "jackwener",
+      "name": "OpenCLI",
+      "full_name": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 27396,
-      "forks": 1542,
-      "delta_stars": 4961,
-      "url": "https://github.com/citrolabs/ego-lite"
+      "stars": 33205,
+      "forks": 3331,
+      "delta_stars": 2231,
+      "url": "https://github.com/jackwener/OpenCLI"
     },
     {
       "rank": 8,
@@ -103,23 +103,23 @@
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 95409,
-      "forks": 8937,
-      "delta_stars": 2154,
+      "stars": 95449,
+      "forks": 8941,
+      "delta_stars": 2128,
       "url": "https://github.com/louislam/uptime-kuma"
     },
     {
       "rank": 9,
-      "owner": "jackwener",
-      "name": "OpenCLI",
-      "full_name": "jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "owner": "DeanChensj",
+      "name": "jiangshan-map",
+      "full_name": "DeanChensj/jiangshan-map",
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 33107,
-      "forks": 3324,
-      "delta_stars": 2177,
-      "url": "https://github.com/jackwener/OpenCLI"
+      "stars": 10433,
+      "forks": 1257,
+      "delta_stars": 5064,
+      "url": "https://github.com/DeanChensj/jiangshan-map"
     },
     {
       "rank": 10,
@@ -129,23 +129,23 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 128101,
-      "forks": 8705,
-      "delta_stars": 15544,
+      "stars": 128466,
+      "forks": 8708,
+      "delta_stars": 15342,
       "url": "https://github.com/Leonxlnx/taste-skill"
     },
     {
       "rank": 11,
-      "owner": "DeanChensj",
-      "name": "jiangshan-map",
-      "full_name": "DeanChensj/jiangshan-map",
-      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "owner": "greensock",
+      "name": "GSAP",
+      "full_name": "greensock/GSAP",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 10364,
-      "forks": 1245,
-      "delta_stars": 5149,
-      "url": "https://github.com/DeanChensj/jiangshan-map"
+      "stars": 32155,
+      "forks": 2560,
+      "delta_stars": 1740,
+      "url": "https://github.com/greensock/GSAP"
     },
     {
       "rank": 12,
@@ -155,23 +155,36 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 38550,
-      "forks": 7384,
-      "delta_stars": 4784,
+      "stars": 38635,
+      "forks": 7414,
+      "delta_stars": 4649,
       "url": "https://github.com/Anil-matcha/Open-Generative-AI"
     },
     {
       "rank": 13,
-      "owner": "greensock",
-      "name": "GSAP",
-      "full_name": "greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "owner": "serhii-londar",
+      "name": "open-source-mac-os-apps",
+      "full_name": "serhii-londar/open-source-mac-os-apps",
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 32126,
-      "forks": 2558,
-      "delta_stars": 1765,
-      "url": "https://github.com/greensock/GSAP"
+      "stars": 52262,
+      "forks": 3709,
+      "delta_stars": 1016,
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps"
+    },
+    {
+      "rank": 14,
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 8640,
+      "forks": 1135,
+      "delta_stars": 795,
+      "url": "https://github.com/openai/plugins"
     }
   ]
 }
