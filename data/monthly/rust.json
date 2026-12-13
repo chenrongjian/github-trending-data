@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T08:17:55.683Z",
+  "generated_at": "2026-12-13T06:31:03.563Z",
   "since": "monthly",
   "language": "rust",
-  "count": 8,
+  "count": 10,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 71434,
-      "forks": 3458,
-      "delta_stars": 4614,
+      "stars": 71521,
+      "forks": 3467,
+      "delta_stars": 4695,
       "url": "https://github.com/LadybirdBrowser/ladybird"
     },
     {
@@ -25,9 +25,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 134753,
-      "forks": 22143,
-      "delta_stars": 5962,
+      "stars": 134989,
+      "forks": 22175,
+      "delta_stars": 6041,
       "url": "https://github.com/rustdesk/rustdesk"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 10418,
-      "forks": 783,
-      "delta_stars": 4090,
+      "stars": 10490,
+      "forks": 792,
+      "delta_stars": 4066,
       "url": "https://github.com/anomalyco/hex"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 56141,
-      "forks": 3915,
-      "delta_stars": 6636,
+      "stars": 56194,
+      "forks": 3922,
+      "delta_stars": 6126,
       "url": "https://github.com/vercel-labs/agent-browser"
     },
     {
@@ -64,23 +64,23 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 17815,
-      "forks": 1533,
-      "delta_stars": 9613,
+      "stars": 18536,
+      "forks": 1548,
+      "delta_stars": 10488,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
       "rank": 6,
-      "owner": "lbjlaq",
-      "name": "Antigravity-Manager",
-      "full_name": "lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "owner": "Ray-lea",
+      "name": "Argus",
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 35450,
-      "forks": 3696,
-      "delta_stars": 2625,
-      "url": "https://github.com/lbjlaq/Antigravity-Manager"
+      "stars": 16530,
+      "forks": 548,
+      "delta_stars": 14493,
+      "url": "https://github.com/Ray-lea/Argus"
     },
     {
       "rank": 7,
@@ -90,22 +90,48 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 4021,
-      "forks": 351,
-      "delta_stars": 2147,
+      "stars": 4201,
+      "forks": 313,
+      "delta_stars": 2243,
       "url": "https://github.com/flectar/mail"
     },
     {
       "rank": 8,
+      "owner": "ViceVerse-cz",
+      "name": "Serein",
+      "full_name": "ViceVerse-cz/Serein",
+      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 2316,
+      "forks": 272,
+      "delta_stars": 1071,
+      "url": "https://github.com/ViceVerse-cz/Serein"
+    },
+    {
+      "rank": 9,
+      "owner": "lbjlaq",
+      "name": "Antigravity-Manager",
+      "full_name": "lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 35480,
+      "forks": 3698,
+      "delta_stars": 2630,
+      "url": "https://github.com/lbjlaq/Antigravity-Manager"
+    },
+    {
+      "rank": 10,
       "owner": "aimod-cc",
       "name": "Agent2API",
       "full_name": "aimod-cc/Agent2API",
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3642,
-      "forks": 994,
-      "delta_stars": 1544,
+      "stars": 3673,
+      "forks": 1003,
+      "delta_stars": 1538,
       "url": "https://github.com/aimod-cc/Agent2API"
     }
   ]
