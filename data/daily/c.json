@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "c",
   "count": 11,
@@ -12,9 +12,9 @@
       "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2620,
-      "forks": 588,
-      "delta_stars": 45,
+      "stars": 2640,
+      "forks": 589,
+      "delta_stars": 41,
       "url": "https://github.com/espressif/esp-drone"
     },
     {
@@ -25,9 +25,9 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "language_color": "#555555",
-      "stars": 14671,
-      "forks": 1323,
-      "delta_stars": 175,
+      "stars": 14697,
+      "forks": 1324,
+      "delta_stars": 62,
       "url": "https://github.com/daijro/camoucat"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2406,
-      "forks": 212,
-      "delta_stars": 165,
+      "stars": 2441,
+      "forks": 214,
+      "delta_stars": 77,
       "url": "https://github.com/Gamer92000/echo-dot-assist"
     },
     {
@@ -51,9 +51,9 @@
       "description": "eBPF-based security platform",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2873,
-      "forks": 330,
-      "delta_stars": 31,
+      "stars": 2884,
+      "forks": 331,
+      "delta_stars": 27,
       "url": "https://github.com/shirudo-dev/shirudo"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "language_color": "#555555",
-      "stars": 158137,
-      "forks": 14533,
-      "delta_stars": 715,
+      "stars": 158239,
+      "forks": 14549,
+      "delta_stars": 592,
       "url": "https://github.com/Genymobile/scrcpy"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "language_color": "#555555",
-      "stars": 28502,
-      "forks": 2767,
-      "delta_stars": 10,
+      "stars": 28507,
+      "forks": 2771,
+      "delta_stars": 6,
       "url": "https://github.com/meta/zstd"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 3199,
-      "forks": 266,
-      "delta_stars": 94,
+      "stars": 3239,
+      "forks": 270,
+      "delta_stars": 86,
       "url": "https://github.com/PureDarwin/PureDarwin"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "language": "C",
       "language_color": "#555555",
-      "stars": 283,
-      "forks": 23,
-      "delta_stars": 11,
+      "stars": 304,
+      "forks": 25,
+      "delta_stars": 12,
       "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5"
     },
     {
@@ -116,7 +116,7 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1717,
+      "stars": 1727,
       "forks": 429,
       "delta_stars": 16,
       "url": "https://github.com/tr4m0ryp/tr4mpass"
@@ -129,9 +129,9 @@
       "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7127,
-      "forks": 3055,
-      "delta_stars": 2,
+      "stars": 7128,
+      "forks": 3057,
+      "delta_stars": 4,
       "url": "https://github.com/Mbed-TLS/mbedtls"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 14851,
-      "forks": 2419,
-      "delta_stars": 12,
+      "stars": 14855,
+      "forks": 2424,
+      "delta_stars": 11,
       "url": "https://github.com/libretro/RetroArch"
     }
   ]

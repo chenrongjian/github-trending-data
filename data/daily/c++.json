@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "c++",
   "count": 10,
@@ -12,9 +12,9 @@
       "description": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 9022,
-      "forks": 2513,
-      "delta_stars": 4,
+      "stars": 9029,
+      "forks": 2515,
+      "delta_stars": 5,
       "url": "https://github.com/project-chip/connectedhomeip"
     },
     {
@@ -25,9 +25,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 51530,
-      "forks": 9450,
-      "delta_stars": 39,
+      "stars": 51548,
+      "forks": 9452,
+      "delta_stars": 38,
       "url": "https://github.com/ClickHouse/ClickHouse"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Visual Pinball - An open source pinball table editor and simulator.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 1144,
-      "forks": 208,
-      "delta_stars": 22,
+      "stars": 1160,
+      "forks": 209,
+      "delta_stars": 19,
       "url": "https://github.com/vpinball/vpinball"
     },
     {
@@ -51,9 +51,9 @@
       "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 8768,
-      "forks": 2273,
-      "delta_stars": 4,
+      "stars": 8777,
+      "forks": 2277,
+      "delta_stars": 5,
       "url": "https://github.com/MariaDB/server"
     },
     {
@@ -61,12 +61,12 @@
       "owner": "mw00",
       "name": "project-maya",
       "full_name": "mw00/project-maya",
-      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
+      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 4035,
-      "forks": 602,
-      "delta_stars": 64,
+      "stars": 4077,
+      "forks": 609,
+      "delta_stars": 60,
       "url": "https://github.com/mw00/project-maya"
     },
     {
@@ -77,9 +77,9 @@
       "description": "WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 8704,
+      "stars": 8710,
       "forks": 987,
-      "delta_stars": 14,
+      "delta_stars": 12,
       "url": "https://github.com/microsoft/microsoft-ui-xaml"
     },
     {
@@ -90,7 +90,7 @@
       "description": "Super Repository for Coding Interview Preperation",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 5418,
+      "stars": 5426,
       "forks": 2185,
       "delta_stars": 7,
       "url": "https://github.com/MAZHARMIK/Interview_DS_Algo"
@@ -103,9 +103,9 @@
       "description": "Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 2885,
+      "stars": 2893,
       "forks": 353,
-      "delta_stars": 9,
+      "delta_stars": 8,
       "url": "https://github.com/DanielSWolf/rhubarb-lip-sync"
     },
     {
@@ -116,9 +116,9 @@
       "description": "A machine learning compiler for GPUs, CPUs, and ML accelerators",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 4718,
-      "forks": 1063,
-      "delta_stars": 4,
+      "stars": 4724,
+      "forks": 1067,
+      "delta_stars": 6,
       "url": "https://github.com/openxla/xla"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Fast C++ logging library.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 29924,
-      "forks": 5305,
-      "delta_stars": 10,
+      "stars": 29928,
+      "forks": 5306,
+      "delta_stars": 6,
       "url": "https://github.com/gabime/spdlog"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "all",
   "count": 11,
@@ -12,9 +12,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 14761,
-      "forks": 2675,
-      "delta_stars": 1689,
+      "stars": 16784,
+      "forks": 2965,
+      "delta_stars": 1685,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 105857,
-      "forks": 10027,
-      "delta_stars": 3188,
+      "stars": 107411,
+      "forks": 10130,
+      "delta_stars": 3193,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 272634,
-      "forks": 62503,
-      "delta_stars": 671,
+      "stars": 273226,
+      "forks": 62607,
+      "delta_stars": 672,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 13509,
-      "forks": 2532,
-      "delta_stars": 1215,
+      "stars": 14285,
+      "forks": 2570,
+      "delta_stars": 1216,
       "url": "https://github.com/horizon-rust/horizon"
     },
     {
@@ -64,9 +64,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16661,
-      "forks": 1948,
-      "delta_stars": 2655,
+      "stars": 17918,
+      "forks": 2082,
+      "delta_stars": 2654,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
@@ -77,9 +77,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 338168,
-      "forks": 30193,
-      "delta_stars": 589,
+      "stars": 338777,
+      "forks": 30218,
+      "delta_stars": 588,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 40826,
-      "forks": 2697,
-      "delta_stars": 970,
+      "stars": 41420,
+      "forks": 2739,
+      "delta_stars": 968,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 49312,
-      "forks": 8266,
-      "delta_stars": 321,
+      "stars": 49573,
+      "forks": 8286,
+      "delta_stars": 76,
       "url": "https://github.com/shiyu-coder/Kronos"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 347736,
-      "forks": 29540,
-      "delta_stars": 904,
+      "stars": 348711,
+      "forks": 29614,
+      "delta_stars": 953,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 1470,
-      "forks": 178,
-      "delta_stars": 616,
+      "stars": 2081,
+      "forks": 230,
+      "delta_stars": 621,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
     {
@@ -142,9 +142,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 8899,
-      "forks": 1173,
-      "delta_stars": 62,
+      "stars": 9379,
+      "forks": 1202,
+      "delta_stars": 106,
       "url": "https://github.com/openai/plugins"
     }
   ]

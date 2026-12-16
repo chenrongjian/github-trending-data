@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "monthly",
   "language": "rust",
   "count": 12,
@@ -12,9 +12,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 71790,
-      "forks": 3469,
-      "delta_stars": 4881,
+      "stars": 71908,
+      "forks": 3470,
+      "delta_stars": 4997,
       "url": "https://github.com/LadybirdBrowser/ladybird"
     },
     {
@@ -25,9 +25,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 135518,
-      "forks": 22297,
-      "delta_stars": 6227,
+      "stars": 135672,
+      "forks": 22337,
+      "delta_stars": 6349,
       "url": "https://github.com/rustdesk/rustdesk"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 10714,
-      "forks": 826,
-      "delta_stars": 4011,
+      "stars": 10803,
+      "forks": 833,
+      "delta_stars": 3985,
       "url": "https://github.com/anomalyco/hex"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 20121,
-      "forks": 1662,
-      "delta_stars": 11632,
+      "stars": 20750,
+      "forks": 1719,
+      "delta_stars": 12537,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
@@ -64,9 +64,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 20689,
-      "forks": 700,
-      "delta_stars": 17644,
+      "stars": 21990,
+      "forks": 743,
+      "delta_stars": 19406,
       "url": "https://github.com/Ray-lea/Argus"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 4720,
-      "forks": 286,
-      "delta_stars": 3798,
+      "stars": 4902,
+      "forks": 291,
+      "delta_stars": 3861,
       "url": "https://github.com/FortoGraphy/prism-download-manager"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 35615,
-      "forks": 3702,
-      "delta_stars": 2653,
+      "stars": 35637,
+      "forks": 3703,
+      "delta_stars": 2672,
       "url": "https://github.com/lbjlaq/Antigravity-Manager"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 4630,
-      "forks": 393,
-      "delta_stars": 1771,
+      "stars": 4712,
+      "forks": 402,
+      "delta_stars": 1832,
       "url": "https://github.com/longbridge/nsh"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3763,
-      "forks": 1027,
-      "delta_stars": 1489,
+      "stars": 3794,
+      "forks": 1036,
+      "delta_stars": 1464,
       "url": "https://github.com/aimod-cc/Agent2API"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 6673,
+      "stars": 6704,
       "forks": 276,
-      "delta_stars": 886,
+      "delta_stars": 893,
       "url": "https://github.com/malisper/pgrust"
     },
     {
@@ -142,9 +142,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 7145,
-      "forks": 262,
-      "delta_stars": 4294,
+      "stars": 7171,
+      "forks": 265,
+      "delta_stars": 4298,
       "url": "https://github.com/dmtrKovalenko/fframes"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Serialization framework for Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 11134,
-      "forks": 1159,
-      "delta_stars": 294,
+      "stars": 11150,
+      "forks": 1163,
+      "delta_stars": 301,
       "url": "https://github.com/serde-rs/serde"
     }
   ]

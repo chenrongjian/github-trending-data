@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "monthly",
   "language": "javascript",
   "count": 14,
@@ -12,9 +12,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 40826,
-      "forks": 2697,
-      "delta_stars": 6182,
+      "stars": 41420,
+      "forks": 2739,
+      "delta_stars": 7104,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 66445,
-      "forks": 9923,
-      "delta_stars": 6200,
+      "stars": 66615,
+      "forks": 9950,
+      "delta_stars": 6184,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 8899,
-      "forks": 1173,
-      "delta_stars": 884,
+      "stars": 9379,
+      "forks": 1202,
+      "delta_stars": 1138,
       "url": "https://github.com/openai/plugins"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 213555,
-      "forks": 12663,
-      "delta_stars": 23104,
+      "stars": 214175,
+      "forks": 12721,
+      "delta_stars": 23289,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 323168,
-      "forks": 47276,
-      "delta_stars": 21289,
+      "stars": 323656,
+      "forks": 47332,
+      "delta_stars": 20889,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
@@ -77,9 +77,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 121250,
-      "forks": 37298,
-      "delta_stars": 2956,
+      "stars": 121335,
+      "forks": 37310,
+      "delta_stars": 2953,
       "url": "https://github.com/mrdoob/three.js"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 35969,
-      "forks": 3155,
-      "delta_stars": 1971,
+      "stars": 35985,
+      "forks": 3159,
+      "delta_stars": 1970,
       "url": "https://github.com/vercel-labs/agent-skills"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 34533,
-      "forks": 2613,
-      "delta_stars": 2249,
+      "stars": 34579,
+      "forks": 2614,
+      "delta_stars": 2287,
       "url": "https://github.com/zarazhangrui/frontend-slides"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 28014,
-      "forks": 1571,
-      "delta_stars": 5155,
+      "stars": 28139,
+      "forks": 1588,
+      "delta_stars": 5235,
       "url": "https://github.com/citrolabs/ego-lite"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 33480,
-      "forks": 3268,
-      "delta_stars": 2479,
+      "stars": 33518,
+      "forks": 3272,
+      "delta_stars": 2516,
       "url": "https://github.com/jackwener/OpenCLI"
     },
     {
@@ -142,9 +142,9 @@
       "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 6921,
-      "forks": 424,
-      "delta_stars": 2126,
+      "stars": 6927,
+      "forks": 423,
+      "delta_stars": 2111,
       "url": "https://github.com/yuaotian/antigravity-proxy"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 42146,
-      "forks": 5582,
-      "delta_stars": 1114,
+      "stars": 42169,
+      "forks": 5588,
+      "delta_stars": 1128,
       "url": "https://github.com/github/awesome-copilot"
     },
     {
@@ -168,9 +168,9 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 52348,
-      "forks": 3757,
-      "delta_stars": 1046,
+      "stars": 52369,
+      "forks": 3776,
+      "delta_stars": 1064,
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps"
     },
     {
@@ -181,9 +181,9 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 32294,
-      "forks": 2599,
-      "delta_stars": 1690,
+      "stars": 32355,
+      "forks": 2601,
+      "delta_stars": 1694,
       "url": "https://github.com/greensock/GSAP"
     }
   ]

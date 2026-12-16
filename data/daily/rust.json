@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "rust",
   "count": 9,
@@ -12,9 +12,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 13509,
-      "forks": 2532,
-      "delta_stars": 1215,
+      "stars": 14285,
+      "forks": 2570,
+      "delta_stars": 1216,
       "url": "https://github.com/horizon-rust/horizon"
     },
     {
@@ -25,9 +25,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 1470,
-      "forks": 178,
-      "delta_stars": 616,
+      "stars": 2081,
+      "forks": 230,
+      "delta_stars": 621,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 41041,
-      "forks": 2953,
-      "delta_stars": 529,
+      "stars": 41190,
+      "forks": 2960,
+      "delta_stars": 486,
       "url": "https://github.com/AlexsJones/llmfit"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 6673,
+      "stars": 6704,
       "forks": 276,
-      "delta_stars": 49,
+      "delta_stars": 35,
       "url": "https://github.com/malisper/pgrust"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 22902,
+      "stars": 23021,
       "forks": 1444,
-      "delta_stars": 490,
+      "delta_stars": 467,
       "url": "https://github.com/longbridge/gpui-kit"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 42664,
-      "forks": 4076,
-      "delta_stars": 162,
+      "stars": 42786,
+      "forks": 4088,
+      "delta_stars": 159,
       "url": "https://github.com/cjpais/Handy"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 138592,
-      "forks": 21943,
-      "delta_stars": 263,
+      "stars": 138728,
+      "forks": 21959,
+      "delta_stars": 193,
       "url": "https://github.com/openai/codex"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 121488,
-      "forks": 16533,
-      "delta_stars": 67,
+      "stars": 121556,
+      "forks": 16549,
+      "delta_stars": 68,
       "url": "https://github.com/rust-lang/rust"
     },
     {
@@ -116,9 +116,9 @@
       "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 617,
-      "forks": 128,
-      "delta_stars": 25,
+      "stars": 634,
+      "forks": 135,
+      "delta_stars": 31,
       "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch"
     }
   ]

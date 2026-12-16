@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "php",
   "count": 24,
@@ -12,9 +12,9 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 26070,
-      "forks": 2659,
-      "delta_stars": 104,
+      "stars": 26069,
+      "forks": 2656,
+      "delta_stars": 112,
       "url": "https://github.com/monicahq/monica"
     },
     {
@@ -25,9 +25,9 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 6107,
+      "stars": 6117,
       "forks": 1171,
-      "delta_stars": 94,
+      "delta_stars": 89,
       "url": "https://github.com/lizhipay/acg-faka"
     },
     {
@@ -38,8 +38,8 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 75340,
-      "forks": 25208,
+      "stars": 75349,
+      "forks": 25207,
       "delta_stars": 164,
       "url": "https://github.com/danielmiessler/SecLists"
     },
@@ -51,9 +51,9 @@
       "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 9668,
-      "forks": 2763,
-      "delta_stars": 88,
+      "stars": 9671,
+      "forks": 2762,
+      "delta_stars": 97,
       "url": "https://github.com/pterodactyl/panel"
     },
     {
@@ -64,8 +64,8 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 32727,
-      "forks": 4270,
+      "stars": 32734,
+      "forks": 4269,
       "delta_stars": 70,
       "url": "https://github.com/filamentphp/filament"
     },
@@ -77,9 +77,9 @@
       "description": "Firefly III: a personal finances manager",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 25498,
-      "forks": 2430,
-      "delta_stars": 89,
+      "stars": 25507,
+      "forks": 2429,
+      "delta_stars": 85,
       "url": "https://github.com/firefly-iii/firefly-iii"
     },
     {
@@ -90,9 +90,9 @@
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10713,
-      "forks": 2845,
-      "delta_stars": 58,
+      "stars": 10721,
+      "forks": 2844,
+      "delta_stars": 65,
       "url": "https://github.com/invoiceninja/invoiceninja"
     },
     {
@@ -103,9 +103,9 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 6783,
-      "forks": 1709,
-      "delta_stars": 27,
+      "stars": 6786,
+      "forks": 1710,
+      "delta_stars": 29,
       "url": "https://github.com/MISP/MISP"
     },
     {
@@ -117,8 +117,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 3580,
-      "forks": 950,
-      "delta_stars": 8,
+      "forks": 951,
+      "delta_stars": 7,
       "url": "https://github.com/danog/MadelineProto"
     },
     {
@@ -129,9 +129,9 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 37858,
-      "forks": 5476,
-      "delta_stars": 135,
+      "stars": 37870,
+      "forks": 5483,
+      "delta_stars": 129,
       "url": "https://github.com/nextcloud/server"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 1861,
-      "forks": 924,
-      "delta_stars": 0,
+      "stars": 1862,
+      "forks": 925,
+      "delta_stars": 1,
       "url": "https://github.com/Automattic/jetpack"
     },
     {
@@ -169,8 +169,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 413,
-      "forks": 246,
-      "delta_stars": 7,
+      "forks": 247,
+      "delta_stars": 6,
       "url": "https://github.com/WordPress/ai"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 12226,
-      "forks": 1207,
-      "delta_stars": 29,
+      "stars": 12231,
+      "forks": 1206,
+      "delta_stars": 28,
       "url": "https://github.com/Leantime/leantime"
     },
     {
@@ -194,8 +194,8 @@
       "description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 3531,
-      "forks": 3828,
+      "stars": 3532,
+      "forks": 3829,
       "delta_stars": 8,
       "url": "https://github.com/WordPress/wordpress-develop"
     },
@@ -207,9 +207,9 @@
       "description": "The most popular open source electronic health records and medical practice management solution.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5698,
-      "forks": 3176,
-      "delta_stars": 21,
+      "stars": 5700,
+      "forks": 3177,
+      "delta_stars": 23,
       "url": "https://github.com/openemr/openemr"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 12447,
+      "stars": 12456,
       "forks": 662,
-      "delta_stars": 69,
+      "delta_stars": 67,
       "url": "https://github.com/aureuserp/aureuserp"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 1019,
-      "forks": 672,
-      "delta_stars": 7,
+      "stars": 1020,
+      "forks": 676,
+      "delta_stars": 6,
       "url": "https://github.com/ChurchCRM/CRM"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 28546,
-      "forks": 3428,
-      "delta_stars": 60,
+      "stars": 28551,
+      "forks": 3431,
+      "delta_stars": 59,
       "url": "https://github.com/bagisto/bagisto"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 22099,
-      "forks": 2952,
-      "delta_stars": 19,
+      "stars": 22100,
+      "forks": 2951,
+      "delta_stars": 18,
       "url": "https://github.com/matomo-org/matomo"
     },
     {
@@ -272,9 +272,9 @@
       "description": "FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 4715,
-      "forks": 777,
-      "delta_stars": 20,
+      "stars": 4718,
+      "forks": 780,
+      "delta_stars": 22,
       "url": "https://github.com/freescout-help-desk/freescout"
     },
     {
@@ -285,9 +285,9 @@
       "description": "A tool to automatically fix PHP Coding Standards issues",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 13583,
-      "forks": 1669,
-      "delta_stars": 8,
+      "stars": 13584,
+      "forks": 1670,
+      "delta_stars": 10,
       "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer"
     },
     {
@@ -311,9 +311,9 @@
       "description": "Dependency Manager for PHP",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 29596,
-      "forks": 4884,
-      "delta_stars": 13,
+      "stars": 29597,
+      "forks": 4886,
+      "delta_stars": 12,
       "url": "https://github.com/composer/composer"
     }
   ]

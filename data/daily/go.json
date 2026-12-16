@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "go",
   "count": 21,
@@ -12,9 +12,9 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 5266,
-      "forks": 715,
-      "delta_stars": 702,
+      "stars": 5331,
+      "forks": 719,
+      "delta_stars": 563,
       "url": "https://github.com/abhinavxd/libredesk"
     },
     {
@@ -25,9 +25,9 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40433,
-      "forks": 2276,
-      "delta_stars": 28,
+      "stars": 40450,
+      "forks": 2279,
+      "delta_stars": 27,
       "url": "https://github.com/gofiber/fiber"
     },
     {
@@ -38,8 +38,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40246,
-      "forks": 1041,
+      "stars": 40284,
+      "forks": 1049,
       "delta_stars": 48,
       "url": "https://github.com/aquasecurity/trivy"
     },
@@ -51,9 +51,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 42272,
-      "forks": 15211,
-      "delta_stars": 1261,
+      "stars": 43229,
+      "forks": 15552,
+      "delta_stars": 1303,
       "url": "https://github.com/BaaRai/ARTEX"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 6506,
-      "forks": 4667,
-      "delta_stars": 56,
+      "stars": 6537,
+      "forks": 4678,
+      "delta_stars": 48,
       "url": "https://github.com/jiwoochris/artex-global"
     },
     {
@@ -77,9 +77,9 @@
       "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 26187,
-      "forks": 813,
-      "delta_stars": 38,
+      "stars": 26219,
+      "forks": 815,
+      "delta_stars": 19,
       "url": "https://github.com/d2lang/d2"
     },
     {
@@ -90,9 +90,9 @@
       "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 560,
-      "forks": 57,
-      "delta_stars": 67,
+      "stars": 575,
+      "forks": 59,
+      "delta_stars": 45,
       "url": "https://github.com/razeencheng/iosbackup"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 1903,
-      "forks": 258,
-      "delta_stars": 38,
+      "stars": 1922,
+      "forks": 269,
+      "delta_stars": 44,
       "url": "https://github.com/vshulcz/deja-vu"
     },
     {
@@ -116,8 +116,8 @@
       "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 16461,
-      "forks": 1822,
+      "stars": 16467,
+      "forks": 1809,
       "delta_stars": 15,
       "url": "https://github.com/mikefarah/yq"
     },
@@ -129,9 +129,9 @@
       "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 16481,
-      "forks": 921,
-      "delta_stars": 106,
+      "stars": 16543,
+      "forks": 922,
+      "delta_stars": 103,
       "url": "https://github.com/gotify/server"
     },
     {
@@ -142,7 +142,7 @@
       "description": "🏔 Love Freedom - ❌ Block Mass Surveillance",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 14453,
+      "stars": 14469,
       "forks": 646,
       "delta_stars": 66,
       "url": "https://github.com/safing/portmaster"
@@ -155,9 +155,9 @@
       "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 15340,
-      "forks": 862,
-      "delta_stars": 25,
+      "stars": 15349,
+      "forks": 864,
+      "delta_stars": 18,
       "url": "https://github.com/google/ax"
     },
     {
@@ -168,8 +168,8 @@
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 47500,
-      "forks": 10347,
+      "stars": 47564,
+      "forks": 10362,
       "delta_stars": 79,
       "url": "https://github.com/Wei-Shaw/sub2api"
     },
@@ -181,9 +181,9 @@
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 36254,
-      "forks": 5971,
-      "delta_stars": 72,
+      "stars": 36294,
+      "forks": 5992,
+      "delta_stars": 64,
       "url": "https://github.com/vxcontrol/pentagi"
     },
     {
@@ -194,9 +194,9 @@
       "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 2956,
-      "forks": 832,
-      "delta_stars": 26,
+      "stars": 2963,
+      "forks": 837,
+      "delta_stars": 29,
       "url": "https://github.com/Autumn-27/ScopeSentry"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Fast, secure, efficient backup program",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 37879,
-      "forks": 2049,
-      "delta_stars": 33,
+      "stars": 37892,
+      "forks": 2052,
+      "delta_stars": 30,
       "url": "https://github.com/restic/restic"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 973,
-      "forks": 210,
-      "delta_stars": 16,
+      "stars": 985,
+      "forks": 215,
+      "delta_stars": 18,
       "url": "https://github.com/rasonyang/ai-native-callcenter"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 9063,
-      "forks": 1034,
-      "delta_stars": 33,
+      "stars": 9080,
+      "forks": 1035,
+      "delta_stars": 27,
       "url": "https://github.com/agent-substrate/substrate"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 20235,
-      "forks": 2512,
-      "delta_stars": 22,
+      "stars": 20250,
+      "forks": 2513,
+      "delta_stars": 16,
       "url": "https://github.com/keploy/keploy"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 46876,
-      "forks": 4375,
-      "delta_stars": 12,
+      "stars": 46887,
+      "forks": 4376,
+      "delta_stars": 9,
       "url": "https://github.com/milvus-io/milvus"
     },
     {
@@ -272,9 +272,9 @@
       "description": "simple terminal UI for git commands",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 84443,
-      "forks": 3264,
-      "delta_stars": 28,
+      "stars": 84464,
+      "forks": 3268,
+      "delta_stars": 24,
       "url": "https://github.com/jesseduffield/lazygit"
     }
   ]

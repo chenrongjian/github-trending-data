@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "monthly",
   "language": "ai",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 42272,
-      "forks": 15211,
-      "delta_stars": 38397,
+      "stars": 43229,
+      "forks": 15552,
+      "delta_stars": 39085,
       "url": "https://github.com/BaaRai/ARTEX"
     },
     {
@@ -22,12 +22,12 @@
       "owner": "elementalsouls",
       "name": "Claude-BugHunter",
       "full_name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 38545,
-      "forks": 3595,
-      "delta_stars": 32907,
+      "stars": 38799,
+      "forks": 3619,
+      "delta_stars": 33071,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -38,9 +38,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 18156,
-      "forks": 1816,
-      "delta_stars": 9400,
+      "stars": 18229,
+      "forks": 1822,
+      "delta_stars": 9279,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 84638,
-      "forks": 7671,
-      "delta_stars": 17116,
+      "stars": 84880,
+      "forks": 7698,
+      "delta_stars": 17325,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -64,9 +64,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 73744,
-      "forks": 6791,
-      "delta_stars": 15006,
+      "stars": 73989,
+      "forks": 6814,
+      "delta_stars": 15288,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 6225,
-      "forks": 573,
-      "delta_stars": 4891,
+      "stars": 6408,
+      "forks": 579,
+      "delta_stars": 5051,
       "url": "https://github.com/EL4CTEO/blender-skills"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 101304,
-      "forks": 17052,
-      "delta_stars": 40791,
+      "stars": 102179,
+      "forks": 17187,
+      "delta_stars": 41116,
       "url": "https://github.com/pingdotgg/t3code"
     },
     {
@@ -103,9 +103,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 77047,
-      "forks": 10049,
-      "delta_stars": 11989,
+      "stars": 77142,
+      "forks": 10060,
+      "delta_stars": 12099,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 208277,
-      "forks": 24396,
-      "delta_stars": 14166,
+      "stars": 208538,
+      "forks": 24420,
+      "delta_stars": 13920,
       "url": "https://github.com/anthropics/skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 16878,
-      "forks": 1289,
-      "delta_stars": 11181,
+      "stars": 17077,
+      "forks": 1299,
+      "delta_stars": 11193,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 184886,
-      "forks": 11890,
-      "delta_stars": 58260,
+      "stars": 187098,
+      "forks": 12050,
+      "delta_stars": 60391,
       "url": "https://github.com/stablyai/orca"
     },
     {
@@ -155,9 +155,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
       "language_color": null,
-      "stars": 140741,
-      "forks": 15254,
-      "delta_stars": 13525,
+      "stars": 141167,
+      "forks": 15282,
+      "delta_stars": 13667,
       "url": "https://github.com/VoltAgent/awesome-design-md"
     },
     {
@@ -168,9 +168,9 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 7982,
-      "forks": 674,
-      "delta_stars": 4896,
+      "stars": 8214,
+      "forks": 687,
+      "delta_stars": 4544,
       "url": "https://github.com/arjun988/blender-skills"
     }
   ]

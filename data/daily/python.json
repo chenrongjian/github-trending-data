@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "python",
   "count": 15,
@@ -12,9 +12,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 14761,
-      "forks": 2675,
-      "delta_stars": 1689,
+      "stars": 16784,
+      "forks": 2965,
+      "delta_stars": 1685,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 272634,
-      "forks": 62503,
-      "delta_stars": 671,
+      "stars": 273226,
+      "forks": 62607,
+      "delta_stars": 672,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 49312,
-      "forks": 8266,
-      "delta_stars": 321,
+      "stars": 49573,
+      "forks": 8286,
+      "delta_stars": 76,
       "url": "https://github.com/shiyu-coder/Kronos"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 202013,
-      "forks": 15479,
-      "delta_stars": 299,
+      "stars": 202187,
+      "forks": 15495,
+      "delta_stars": 274,
       "url": "https://github.com/microsoft/markitdown"
     },
     {
@@ -64,9 +64,9 @@
       "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 27957,
-      "forks": 2160,
-      "delta_stars": 137,
+      "stars": 28013,
+      "forks": 2162,
+      "delta_stars": 105,
       "url": "https://github.com/Anjok07/ultimatevocalremovergui"
     },
     {
@@ -77,9 +77,9 @@
       "description": "",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 28951,
-      "forks": 2898,
-      "delta_stars": 310,
+      "stars": 29058,
+      "forks": 2917,
+      "delta_stars": 246,
       "url": "https://github.com/google-research/harness2"
     },
     {
@@ -90,9 +90,9 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 128257,
-      "forks": 14433,
-      "delta_stars": 826,
+      "stars": 128628,
+      "forks": 14466,
+      "delta_stars": 726,
       "url": "https://github.com/debpalash/VoiceStudio"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 80343,
-      "forks": 12470,
-      "delta_stars": 761,
+      "stars": 80516,
+      "forks": 12506,
+      "delta_stars": 651,
       "url": "https://github.com/Alishahryar1/free-claude-code"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10487,
-      "forks": 1890,
-      "delta_stars": 271,
+      "stars": 10506,
+      "forks": 1891,
+      "delta_stars": 23,
       "url": "https://github.com/MervinPraison/PraisonAI"
     },
     {
@@ -129,9 +129,9 @@
       "description": "An OSINT tool to search for accounts by username and email in social networks.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 11237,
+      "stars": 11263,
       "forks": 1734,
-      "delta_stars": 87,
+      "delta_stars": 80,
       "url": "https://github.com/antoniaci/blackbird"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 49916,
-      "forks": 5307,
-      "delta_stars": 76,
+      "stars": 49975,
+      "forks": 5313,
+      "delta_stars": 70,
       "url": "https://github.com/anthropics/claude-plugins-official"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 30136,
-      "forks": 2245,
-      "delta_stars": 509,
+      "stars": 30300,
+      "forks": 2252,
+      "delta_stars": 460,
       "url": "https://github.com/openai/skills"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 8984,
-      "forks": 991,
-      "delta_stars": 175,
+      "stars": 9019,
+      "forks": 999,
+      "delta_stars": 153,
       "url": "https://github.com/beenuar/AiSOC"
     },
     {
@@ -181,9 +181,9 @@
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 32258,
-      "forks": 2232,
-      "delta_stars": 40,
+      "stars": 32288,
+      "forks": 2233,
+      "delta_stars": 36,
       "url": "https://github.com/oraios/serena"
     },
     {
@@ -194,9 +194,9 @@
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 41320,
-      "forks": 3544,
-      "delta_stars": 77,
+      "stars": 41339,
+      "forks": 3548,
+      "delta_stars": 47,
       "url": "https://github.com/VectifyAI/PageIndex"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "typescript",
   "count": 14,
@@ -12,9 +12,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 105857,
-      "forks": 10027,
-      "delta_stars": 3188,
+      "stars": 107412,
+      "forks": 10130,
+      "delta_stars": 3193,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -25,9 +25,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16661,
-      "forks": 1948,
-      "delta_stars": 2655,
+      "stars": 17918,
+      "forks": 2082,
+      "delta_stars": 2654,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 122062,
-      "forks": 20404,
-      "delta_stars": 391,
+      "stars": 122262,
+      "forks": 20429,
+      "delta_stars": 265,
       "url": "https://github.com/paperclipai/paperclip"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 54366,
-      "forks": 6656,
-      "delta_stars": 608,
+      "stars": 54495,
+      "forks": 6665,
+      "delta_stars": 489,
       "url": "https://github.com/KeygraphHQ/shannon"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 25140,
-      "forks": 2913,
-      "delta_stars": 780,
+      "stars": 25432,
+      "forks": 2948,
+      "delta_stars": 594,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -77,9 +77,9 @@
       "description": "🇨🇭 A React renderer for Three.js",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 34402,
-      "forks": 2196,
-      "delta_stars": 44,
+      "stars": 34429,
+      "forks": 2198,
+      "delta_stars": 38,
       "url": "https://github.com/pmndrs/react-three-fiber"
     },
     {
@@ -90,9 +90,9 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 36612,
-      "forks": 1732,
-      "delta_stars": 157,
+      "stars": 36709,
+      "forks": 1743,
+      "delta_stars": 128,
       "url": "https://github.com/motiondivision/motion"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15223,
-      "forks": 1115,
-      "delta_stars": 64,
+      "stars": 15268,
+      "forks": 1119,
+      "delta_stars": 43,
       "url": "https://github.com/konvajs/konva"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Visualize Your Ideas With Code",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 21080,
-      "forks": 1058,
-      "delta_stars": 88,
+      "stars": 21164,
+      "forks": 1066,
+      "delta_stars": 77,
       "url": "https://github.com/motion-canvas/motion-canvas"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Scrypted is a high performance video integration and automation platform",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 6268,
-      "forks": 466,
-      "delta_stars": 127,
+      "stars": 6293,
+      "forks": 468,
+      "delta_stars": 50,
       "url": "https://github.com/koush/scrypted"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Brotli compression format",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15237,
-      "forks": 1434,
-      "delta_stars": 11,
+      "stars": 15244,
+      "forks": 1435,
+      "delta_stars": 5,
       "url": "https://github.com/google/brotli"
     },
     {
@@ -155,9 +155,9 @@
       "description": "OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 6058,
-      "forks": 408,
-      "delta_stars": 136,
+      "stars": 6091,
+      "forks": 411,
+      "delta_stars": 89,
       "url": "https://github.com/ocsjs/ocsjs"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 4540,
-      "forks": 554,
-      "delta_stars": 182,
+      "stars": 4617,
+      "forks": 575,
+      "delta_stars": 172,
       "url": "https://github.com/AgnesAI-Labs/agnes-harness"
     },
     {
@@ -181,9 +181,9 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 396207,
-      "forks": 83198,
-      "delta_stars": 128,
+      "stars": 396278,
+      "forks": 83215,
+      "delta_stars": 143,
       "url": "https://github.com/openclaw/openclaw"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "java",
   "count": 16,
@@ -12,9 +12,9 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12894,
-      "forks": 3579,
-      "delta_stars": 39,
+      "stars": 12899,
+      "forks": 3580,
+      "delta_stars": 44,
       "url": "https://github.com/PaperMC/Paper"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 79515,
-      "forks": 26142,
-      "delta_stars": 650,
+      "stars": 79532,
+      "forks": 26148,
+      "delta_stars": 613,
       "url": "https://github.com/elastic/elasticsearch"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 521,
-      "forks": 98,
-      "delta_stars": 107,
+      "stars": 528,
+      "forks": 99,
+      "delta_stars": 111,
       "url": "https://github.com/ghorbelhamdi/buddy-android"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 67093,
-      "forks": 8719,
-      "delta_stars": 567,
+      "stars": 67162,
+      "forks": 8733,
+      "delta_stars": 586,
       "url": "https://github.com/termux/termux-app"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 805,
-      "forks": 248,
-      "delta_stars": 32,
+      "stars": 808,
+      "forks": 251,
+      "delta_stars": 35,
       "url": "https://github.com/LiteLDev/LeviLauncher-Android"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 34660,
-      "forks": 8749,
-      "delta_stars": 54,
+      "stars": 34659,
+      "forks": 8750,
+      "delta_stars": 52,
       "url": "https://github.com/SeleniumHQ/selenium"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 15761,
-      "forks": 3455,
-      "delta_stars": 120,
+      "stars": 15770,
+      "forks": 3458,
+      "delta_stars": 129,
       "url": "https://github.com/microg/GmsCore"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Apache Iceberg",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 9502,
-      "forks": 3764,
-      "delta_stars": 32,
+      "stars": 9503,
+      "forks": 3767,
+      "delta_stars": 34,
       "url": "https://github.com/apache/iceberg"
     },
     {
@@ -117,8 +117,8 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 32588,
-      "forks": 1114,
-      "delta_stars": 71,
+      "forks": 1115,
+      "delta_stars": 62,
       "url": "https://github.com/conductor-oss/conductor"
     },
     {
@@ -129,9 +129,9 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 598,
-      "forks": 36,
-      "delta_stars": 60,
+      "stars": 656,
+      "forks": 40,
+      "delta_stars": 73,
       "url": "https://github.com/hxreborn/morphe-patches"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 40695,
-      "forks": 10309,
-      "delta_stars": 170,
+      "stars": 40701,
+      "forks": 10307,
+      "delta_stars": 154,
       "url": "https://github.com/halo-dev/halo"
     },
     {
@@ -155,7 +155,7 @@
       "description": "Agentic Orchestration Platform",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4384,
+      "stars": 4386,
       "forks": 925,
       "delta_stars": 11,
       "url": "https://github.com/camunda/camunda"
@@ -168,9 +168,9 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 23629,
-      "forks": 2043,
-      "delta_stars": 57,
+      "stars": 23639,
+      "forks": 2045,
+      "delta_stars": 55,
       "url": "https://github.com/comet-ml/opik"
     },
     {
@@ -181,9 +181,9 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 30459,
+      "stars": 30465,
       "forks": 2903,
-      "delta_stars": 60,
+      "delta_stars": 48,
       "url": "https://github.com/opendataloader-project/opendataloader-pdf"
     },
     {
@@ -194,9 +194,9 @@
       "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 24281,
+      "stars": 24284,
       "forks": 13633,
-      "delta_stars": 39,
+      "delta_stars": 38,
       "url": "https://github.com/kunal-kushwaha/DSA-Bootcamp-Java"
     },
     {
@@ -207,9 +207,9 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 13823,
-      "forks": 644,
-      "delta_stars": 99,
+      "stars": 13827,
+      "forks": 646,
+      "delta_stars": 90,
       "url": "https://github.com/beemdevelopment/Aegis"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "java",
   "count": 19,
@@ -12,9 +12,9 @@
       "description": "Open source IaC Automation and Collaboration Software.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1075,
-      "forks": 167,
-      "delta_stars": 18,
+      "stars": 1084,
+      "forks": 171,
+      "delta_stars": 19,
       "url": "https://github.com/terrakube-io/terrakube"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 10785,
-      "forks": 1560,
-      "delta_stars": 7,
+      "stars": 10789,
+      "forks": 1563,
+      "delta_stars": 5,
       "url": "https://github.com/microsoft/copilot-sdk"
     },
     {
@@ -38,8 +38,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 81906,
-      "forks": 42388,
+      "stars": 81925,
+      "forks": 42391,
       "delta_stars": 16,
       "url": "https://github.com/spring-projects/spring-boot"
     },
@@ -51,7 +51,7 @@
       "description": "Agentic Orchestration Platform",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4384,
+      "stars": 4386,
       "forks": 925,
       "delta_stars": 2,
       "url": "https://github.com/camunda/camunda"
@@ -64,8 +64,8 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12349,
-      "forks": 2724,
+      "stars": 12350,
+      "forks": 2725,
       "delta_stars": 3,
       "url": "https://github.com/StarRocks/starrocks"
     },
@@ -77,9 +77,9 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 23629,
-      "forks": 2043,
-      "delta_stars": 10,
+      "stars": 23639,
+      "forks": 2045,
+      "delta_stars": 8,
       "url": "https://github.com/comet-ml/opik"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Morphe Patches",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5631,
-      "forks": 502,
-      "delta_stars": 29,
+      "stars": 5643,
+      "forks": 507,
+      "delta_stars": 20,
       "url": "https://github.com/MorpheApp/morphe-patches"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 16319,
-      "forks": 4061,
-      "delta_stars": 6,
+      "stars": 16320,
+      "forks": 4062,
+      "delta_stars": 5,
       "url": "https://github.com/apache/doris"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 52708,
-      "forks": 4499,
-      "delta_stars": 15,
+      "stars": 52717,
+      "forks": 4504,
+      "delta_stars": 11,
       "url": "https://github.com/dbeaver/dbeaver"
     },
     {
@@ -129,8 +129,8 @@
       "description": "Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 18193,
-      "forks": 3806,
+      "stars": 18194,
+      "forks": 3807,
       "delta_stars": 3,
       "url": "https://github.com/ashishps1/awesome-leetcode-resources"
     },
@@ -142,9 +142,9 @@
       "description": "Spring Framework",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 60361,
-      "forks": 39817,
-      "delta_stars": 4,
+      "stars": 60360,
+      "forks": 39821,
+      "delta_stars": 6,
       "url": "https://github.com/spring-projects/spring-framework"
     },
     {
@@ -155,7 +155,7 @@
       "description": "Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 665,
+      "stars": 668,
       "forks": 35,
       "delta_stars": 2,
       "url": "https://github.com/SysAdminDoc/HushFacebook"
@@ -168,9 +168,9 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 521,
-      "forks": 98,
-      "delta_stars": 47,
+      "stars": 528,
+      "forks": 99,
+      "delta_stars": 20,
       "url": "https://github.com/ghorbelhamdi/buddy-android"
     },
     {
@@ -181,7 +181,7 @@
       "description": "Desktop Bitcoin Wallet focused on security and privacy. Free and open source.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 2224,
+      "stars": 2225,
       "forks": 361,
       "delta_stars": 4,
       "url": "https://github.com/sparrowwallet/sparrow"
@@ -194,9 +194,9 @@
       "description": "The ZAP by Checkmarx Core project",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 16477,
-      "forks": 2767,
-      "delta_stars": 35,
+      "stars": 16485,
+      "forks": 2768,
+      "delta_stars": 36,
       "url": "https://github.com/zaproxy/zaproxy"
     },
     {
@@ -207,7 +207,7 @@
       "description": "Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 13435,
+      "stars": 13438,
       "forks": 3159,
       "delta_stars": 0,
       "url": "https://github.com/debezium/debezium"
@@ -221,7 +221,7 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 8964,
-      "forks": 3136,
+      "forks": 3137,
       "delta_stars": 0,
       "url": "https://github.com/apache/shenyu"
     },
@@ -233,8 +233,8 @@
       "description": "World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 3481,
-      "forks": 1026,
+      "stars": 3484,
+      "forks": 1027,
       "delta_stars": 3,
       "url": "https://github.com/apache/gravitino"
     },
@@ -246,9 +246,9 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 8335,
-      "forks": 3553,
-      "delta_stars": 9,
+      "stars": 8344,
+      "forks": 3556,
+      "delta_stars": 11,
       "url": "https://github.com/traccar/traccar"
     }
   ]

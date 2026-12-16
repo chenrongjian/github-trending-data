@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "shell",
   "count": 11,
@@ -12,9 +12,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 338168,
-      "forks": 30193,
-      "delta_stars": 589,
+      "stars": 338777,
+      "forks": 30218,
+      "delta_stars": 588,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 347736,
-      "forks": 29540,
-      "delta_stars": 904,
+      "stars": 348711,
+      "forks": 29614,
+      "delta_stars": 953,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 96352,
-      "forks": 10699,
-      "delta_stars": 21,
+      "stars": 96364,
+      "forks": 10698,
+      "delta_stars": 24,
       "url": "https://github.com/nvm-sh/nvm"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 175651,
-      "forks": 28716,
-      "delta_stars": 466,
+      "stars": 176230,
+      "forks": 28819,
+      "delta_stars": 386,
       "url": "https://github.com/msitarzewski/agency-agents"
     },
     {
@@ -65,7 +65,7 @@
       "language": "Shell",
       "language_color": "#89e051",
       "stars": 337,
-      "forks": 2474,
+      "forks": 2479,
       "delta_stars": 0,
       "url": "https://github.com/openshift/release"
     },
@@ -77,9 +77,9 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 28591,
-      "forks": 2361,
-      "delta_stars": 26,
+      "stars": 28607,
+      "forks": 2363,
+      "delta_stars": 22,
       "url": "https://github.com/OthmanAdi/planning-with-files"
     },
     {
@@ -90,9 +90,9 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 334,
-      "forks": 79,
-      "delta_stars": 3,
+      "stars": 336,
+      "forks": 80,
+      "delta_stars": 2,
       "url": "https://github.com/linuxkid473/gbos-x86"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 5014,
-      "forks": 470,
-      "delta_stars": 15,
+      "stars": 5029,
+      "forks": 472,
+      "delta_stars": 11,
       "url": "https://github.com/0xNyk/council-of-high-intelligence"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open-source firmware for Ingenic SoC IP cameras",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2436,
-      "forks": 416,
-      "delta_stars": 5,
+      "stars": 2439,
+      "forks": 417,
+      "delta_stars": 1,
       "url": "https://github.com/themactep/thingino-firmware"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 4579,
-      "forks": 424,
-      "delta_stars": 8,
+      "stars": 4580,
+      "forks": 423,
+      "delta_stars": 6,
       "url": "https://github.com/nyldn/claude-octopus"
     },
     {
@@ -142,8 +142,8 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2556,
-      "forks": 1452,
+      "stars": 2560,
+      "forks": 1451,
       "delta_stars": 9,
       "url": "https://github.com/aditya-shri/VPN"
     }

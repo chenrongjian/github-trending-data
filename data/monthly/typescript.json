@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "monthly",
   "language": "typescript",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 18156,
-      "forks": 1816,
-      "delta_stars": 9400,
+      "stars": 18229,
+      "forks": 1822,
+      "delta_stars": 9279,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 101304,
-      "forks": 17052,
-      "delta_stars": 40791,
+      "stars": 102179,
+      "forks": 17188,
+      "delta_stars": 41116,
       "url": "https://github.com/pingdotgg/t3code"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 25140,
-      "forks": 2913,
-      "delta_stars": 8361,
+      "stars": 25432,
+      "forks": 2948,
+      "delta_stars": 8931,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 184886,
-      "forks": 11890,
-      "delta_stars": 58260,
+      "stars": 187098,
+      "forks": 12050,
+      "delta_stars": 60391,
       "url": "https://github.com/stablyai/orca"
     },
     {
@@ -64,9 +64,9 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 7982,
-      "forks": 674,
-      "delta_stars": 4896,
+      "stars": 8214,
+      "forks": 687,
+      "delta_stars": 4544,
       "url": "https://github.com/arjun988/blender-skills"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 220583,
-      "forks": 11623,
-      "delta_stars": 19419,
+      "stars": 220855,
+      "forks": 11635,
+      "delta_stars": 19557,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 17406,
+      "stars": 17443,
       "forks": 1414,
-      "delta_stars": 6691,
+      "delta_stars": 5754,
       "url": "https://github.com/backnotprop/plannotator"
     },
     {
@@ -103,9 +103,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 23848,
-      "forks": 1639,
-      "delta_stars": 8524,
+      "stars": 24019,
+      "forks": 1659,
+      "delta_stars": 8799,
       "url": "https://github.com/thesysdev/openui"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 105858,
-      "forks": 10027,
-      "delta_stars": 19514,
+      "stars": 107414,
+      "forks": 10130,
+      "delta_stars": 22354,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 102558,
-      "forks": 7192,
-      "delta_stars": 2552,
+      "stars": 102619,
+      "forks": 7198,
+      "delta_stars": 2549,
       "url": "https://github.com/microsoft/playwright"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 34141,
-      "forks": 2802,
-      "delta_stars": 3698,
+      "stars": 34187,
+      "forks": 2808,
+      "delta_stars": 3741,
       "url": "https://github.com/Infisical/infisical"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 47446,
-      "forks": 7266,
-      "delta_stars": 3889,
+      "stars": 47545,
+      "forks": 7296,
+      "delta_stars": 4001,
       "url": "https://github.com/THU-MAIC/OpenMAIC"
     },
     {
@@ -168,9 +168,9 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 43760,
-      "forks": 3928,
-      "delta_stars": 4461,
+      "stars": 43859,
+      "forks": 3937,
+      "delta_stars": 4445,
       "url": "https://github.com/vercel-labs/skills"
     },
     {
@@ -181,9 +181,9 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 65728,
-      "forks": 9866,
-      "delta_stars": 13720,
+      "stars": 65952,
+      "forks": 9909,
+      "delta_stars": 13412,
       "url": "https://github.com/tashfeenahmed/freellmapi"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 214209,
-      "forks": 61874,
-      "delta_stars": 5010,
+      "stars": 214287,
+      "forks": 61877,
+      "delta_stars": 5006,
       "url": "https://github.com/n8n-io/n8n"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 94898,
-      "forks": 14762,
-      "delta_stars": 4308,
+      "stars": 95086,
+      "forks": 14781,
+      "delta_stars": 4533,
       "url": "https://github.com/koala73/worldmonitor"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 28120,
-      "forks": 3498,
-      "delta_stars": 4208,
+      "stars": 28193,
+      "forks": 3507,
+      "delta_stars": 4235,
       "url": "https://github.com/getpaseo/paseo"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16635,
-      "forks": 2062,
-      "delta_stars": 971,
+      "stars": 16645,
+      "forks": 2063,
+      "delta_stars": 973,
       "url": "https://github.com/yc-software/qm"
     }
   ]

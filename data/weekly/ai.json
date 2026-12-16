@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "ai",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 40826,
-      "forks": 2697,
-      "delta_stars": 4998,
+      "stars": 41420,
+      "forks": 2739,
+      "delta_stars": 5826,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 14761,
-      "forks": 2675,
-      "delta_stars": 4770,
+      "stars": 16785,
+      "forks": 2965,
+      "delta_stars": 5745,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
@@ -35,12 +35,12 @@
       "owner": "langbot-app",
       "name": "LangBot",
       "full_name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 24946,
-      "forks": 2342,
-      "delta_stars": 5089,
+      "stars": 25143,
+      "forks": 2360,
+      "delta_stars": 5036,
       "url": "https://github.com/langbot-app/LangBot"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 9212,
-      "forks": 1189,
-      "delta_stars": 3737,
+      "stars": 9450,
+      "forks": 1211,
+      "delta_stars": 3996,
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 12574,
-      "forks": 1063,
-      "delta_stars": 4326,
+      "stars": 12841,
+      "forks": 1082,
+      "delta_stars": 3050,
       "url": "https://github.com/RinDig/icm-architect"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 184886,
-      "forks": 11890,
-      "delta_stars": 20076,
+      "stars": 187097,
+      "forks": 12050,
+      "delta_stars": 19879,
       "url": "https://github.com/stablyai/orca"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 73515,
-      "forks": 9130,
-      "delta_stars": 8313,
+      "stars": 73817,
+      "forks": 9150,
+      "delta_stars": 8856,
       "url": "https://github.com/hindsightai/hindsight"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 84125,
-      "forks": 7935,
-      "delta_stars": 2133,
+      "stars": 84276,
+      "forks": 7950,
+      "delta_stars": 1846,
       "url": "https://github.com/unslothai/unsloth"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 1656,
-      "forks": 472,
-      "delta_stars": 412,
+      "stars": 1684,
+      "forks": 474,
+      "delta_stars": 446,
       "url": "https://github.com/forcedotcom/sf-skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 272634,
-      "forks": 62503,
-      "delta_stars": 3465,
+      "stars": 273226,
+      "forks": 62607,
+      "delta_stars": 3788,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 213555,
-      "forks": 12663,
-      "delta_stars": 6790,
+      "stars": 214174,
+      "forks": 12721,
+      "delta_stars": 6805,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 63941,
-      "forks": 7151,
-      "delta_stars": 7858,
+      "stars": 64459,
+      "forks": 7201,
+      "delta_stars": 6857,
       "url": "https://github.com/Niko1221/Strata"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 110682,
-      "forks": 7598,
-      "delta_stars": 5274,
+      "stars": 111146,
+      "forks": 7632,
+      "delta_stars": 4680,
       "url": "https://github.com/tt-a1i/archify"
     }
   ]

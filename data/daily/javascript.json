@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "daily",
   "language": "javascript",
   "count": 11,
@@ -12,9 +12,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 40826,
-      "forks": 2697,
-      "delta_stars": 970,
+      "stars": 41420,
+      "forks": 2739,
+      "delta_stars": 968,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -25,9 +25,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 8899,
-      "forks": 1173,
-      "delta_stars": 62,
+      "stars": 9379,
+      "forks": 1202,
+      "delta_stars": 106,
       "url": "https://github.com/openai/plugins"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 1874,
-      "forks": 226,
-      "delta_stars": 60,
+      "stars": 1893,
+      "forks": 225,
+      "delta_stars": 57,
       "url": "https://github.com/HaD0Yun/CozyClay"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 213555,
-      "forks": 12663,
-      "delta_stars": 1526,
+      "stars": 214173,
+      "forks": 12721,
+      "delta_stars": 769,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
@@ -64,9 +64,9 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 10699,
-      "forks": 1285,
-      "delta_stars": 107,
+      "stars": 10758,
+      "forks": 1291,
+      "delta_stars": 99,
       "url": "https://github.com/DeanChensj/jiangshan-map"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 33004,
-      "forks": 3037,
-      "delta_stars": 75,
+      "stars": 33043,
+      "forks": 3042,
+      "delta_stars": 46,
       "url": "https://github.com/airbnb/lottie-web"
     },
     {
@@ -90,9 +90,9 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 75869,
-      "forks": 5179,
-      "delta_stars": 110,
+      "stars": 75924,
+      "forks": 5184,
+      "delta_stars": 69,
       "url": "https://github.com/juliangarnier/anime"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 6358,
+      "stars": 6372,
       "forks": 250,
-      "delta_stars": 80,
+      "delta_stars": 41,
       "url": "https://github.com/T-Auto/dsh-ops"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 2800,
-      "forks": 273,
-      "delta_stars": 37,
+      "stars": 2809,
+      "forks": 272,
+      "delta_stars": 26,
       "url": "https://github.com/amElnagdy/delegate-skills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "LuCI - OpenWrt Configuration Interface",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 8069,
-      "forks": 3092,
-      "delta_stars": 25,
+      "stars": 8072,
+      "forks": 3093,
+      "delta_stars": 3,
       "url": "https://github.com/openwrt/luci"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 532,
-      "forks": 11,
-      "delta_stars": 109,
+      "stars": 556,
+      "forks": 12,
+      "delta_stars": 42,
       "url": "https://github.com/S4YN3X/F_ckCensor"
     }
   ]

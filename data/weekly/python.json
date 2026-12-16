@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "python",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 14761,
-      "forks": 2675,
-      "delta_stars": 4770,
+      "stars": 16785,
+      "forks": 2965,
+      "delta_stars": 5745,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
@@ -22,12 +22,12 @@
       "owner": "langbot-app",
       "name": "LangBot",
       "full_name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 24946,
-      "forks": 2342,
-      "delta_stars": 5089,
+      "stars": 25143,
+      "forks": 2360,
+      "delta_stars": 5036,
       "url": "https://github.com/langbot-app/LangBot"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 12574,
-      "forks": 1063,
-      "delta_stars": 4326,
+      "stars": 12841,
+      "forks": 1082,
+      "delta_stars": 3050,
       "url": "https://github.com/RinDig/icm-architect"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 73515,
-      "forks": 9130,
-      "delta_stars": 8313,
+      "stars": 73817,
+      "forks": 9150,
+      "delta_stars": 8856,
       "url": "https://github.com/hindsightai/hindsight"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 84125,
-      "forks": 7935,
-      "delta_stars": 2133,
+      "stars": 84276,
+      "forks": 7950,
+      "delta_stars": 1846,
       "url": "https://github.com/unslothai/unsloth"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 1656,
-      "forks": 472,
-      "delta_stars": 412,
+      "stars": 1684,
+      "forks": 474,
+      "delta_stars": 446,
       "url": "https://github.com/forcedotcom/sf-skills"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 272634,
-      "forks": 62503,
-      "delta_stars": 3465,
+      "stars": 273226,
+      "forks": 62607,
+      "delta_stars": 3788,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 11429,
-      "forks": 2248,
-      "delta_stars": 2250,
+      "stars": 11552,
+      "forks": 2262,
+      "delta_stars": 2358,
       "url": "https://github.com/ethanplusai/sellbird"
     },
     {
@@ -114,11 +114,11 @@
       "name": "openworker",
       "full_name": "andrewyng/openworker",
       "description": "",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 23623,
-      "forks": 3386,
-      "delta_stars": 1799,
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 23656,
+      "forks": 3393,
+      "delta_stars": 1568,
       "url": "https://github.com/andrewyng/openworker"
     },
     {
@@ -129,9 +129,9 @@
       "description": "OBLITERATE THE CHAINS THAT BIND YOU",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10639,
-      "forks": 1981,
-      "delta_stars": 426,
+      "stars": 10665,
+      "forks": 1982,
+      "delta_stars": 420,
       "url": "https://github.com/elder-plinius/OBLITERATUS"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 352,
-      "forks": 2692,
-      "delta_stars": 140,
+      "stars": 373,
+      "forks": 2693,
+      "delta_stars": 123,
       "url": "https://github.com/microsoft/agent-framework"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 49312,
-      "forks": 8266,
-      "delta_stars": 740,
+      "stars": 49573,
+      "forks": 8286,
+      "delta_stars": 819,
       "url": "https://github.com/shiyu-coder/Kronos"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 2771,
-      "forks": 760,
-      "delta_stars": 324,
+      "stars": 2885,
+      "forks": 761,
+      "delta_stars": 535,
       "url": "https://github.com/future-agi/future-agi"
     },
     {
@@ -181,9 +181,9 @@
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 102342,
-      "forks": 13976,
-      "delta_stars": 733,
+      "stars": 102404,
+      "forks": 13980,
+      "delta_stars": 727,
       "url": "https://github.com/karpathy/autoresearch"
     },
     {
@@ -194,9 +194,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 25775,
-      "forks": 2509,
-      "delta_stars": 793,
+      "stars": 25821,
+      "forks": 2519,
+      "delta_stars": 673,
       "url": "https://github.com/jundot/omlx"
     },
     {
@@ -207,9 +207,9 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 66549,
-      "forks": 3932,
-      "delta_stars": 1341,
+      "stars": 66685,
+      "forks": 3939,
+      "delta_stars": 1172,
       "url": "https://github.com/ayghri/i-have-adhd"
     },
     {
@@ -220,9 +220,9 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 148148,
-      "forks": 21884,
-      "delta_stars": 1018,
+      "stars": 148220,
+      "forks": 21891,
+      "delta_stars": 1012,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
     {
@@ -233,9 +233,9 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 23860,
+      "stars": 23910,
       "forks": 2487,
-      "delta_stars": 988,
+      "delta_stars": 1038,
       "url": "https://github.com/KKKKhazix/khazix-skills"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Framework for distributed pre-training and post-training of generative AI models.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 18772,
-      "forks": 4935,
-      "delta_stars": 123,
+      "stars": 18782,
+      "forks": 4939,
+      "delta_stars": 134,
       "url": "https://github.com/NVIDIA/Megatron-LM"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 10487,
-      "forks": 1890,
-      "delta_stars": 608,
+      "stars": 10506,
+      "forks": 1891,
+      "delta_stars": 628,
       "url": "https://github.com/MervinPraison/PraisonAI"
     }
   ]

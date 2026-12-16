@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "javascript",
   "count": 14,
@@ -12,9 +12,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 40826,
-      "forks": 2697,
-      "delta_stars": 4998,
+      "stars": 41420,
+      "forks": 2739,
+      "delta_stars": 5826,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 213555,
-      "forks": 12663,
-      "delta_stars": 6790,
+      "stars": 214174,
+      "forks": 12721,
+      "delta_stars": 6805,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 110682,
-      "forks": 7598,
-      "delta_stars": 5274,
+      "stars": 111146,
+      "forks": 7632,
+      "delta_stars": 4680,
       "url": "https://github.com/tt-a1i/archify"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 33480,
-      "forks": 3268,
-      "delta_stars": 1321,
+      "stars": 33518,
+      "forks": 3272,
+      "delta_stars": 803,
       "url": "https://github.com/jackwener/OpenCLI"
     },
     {
@@ -64,9 +64,9 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 52348,
-      "forks": 3757,
-      "delta_stars": 645,
+      "stars": 52369,
+      "forks": 3776,
+      "delta_stars": 660,
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 87845,
-      "forks": 6229,
-      "delta_stars": 4705,
+      "stars": 88096,
+      "forks": 6248,
+      "delta_stars": 4728,
       "url": "https://github.com/cloudflare/security-audit-skill"
     },
     {
@@ -90,8 +90,8 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 28014,
-      "forks": 1571,
+      "stars": 28139,
+      "forks": 1588,
       "delta_stars": 1273,
       "url": "https://github.com/citrolabs/ego-lite"
     },
@@ -103,9 +103,9 @@
       "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 13564,
+      "stars": 13571,
       "forks": 3851,
-      "delta_stars": 73,
+      "delta_stars": 79,
       "url": "https://github.com/projectdiscovery/nuclei-templates"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 66445,
-      "forks": 9923,
-      "delta_stars": 1371,
+      "stars": 66615,
+      "forks": 9950,
+      "delta_stars": 1367,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 323168,
-      "forks": 47276,
-      "delta_stars": 4746,
+      "stars": 323656,
+      "forks": 47332,
+      "delta_stars": 4280,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
@@ -142,9 +142,9 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 6479,
-      "forks": 561,
-      "delta_stars": 521,
+      "stars": 6547,
+      "forks": 577,
+      "delta_stars": 527,
       "url": "https://github.com/InukaAsith/TwinDesk"
     },
     {
@@ -155,9 +155,9 @@
       "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 97335,
-      "forks": 16250,
-      "delta_stars": 130,
+      "stars": 97342,
+      "forks": 16258,
+      "delta_stars": 120,
       "url": "https://github.com/microsoft/Web-Dev-For-Beginners"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 12149,
-      "forks": 38541,
-      "delta_stars": 149,
+      "stars": 12156,
+      "forks": 38634,
+      "delta_stars": 151,
       "url": "https://github.com/is-a-dev/register"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 13446,
-      "forks": 1779,
-      "delta_stars": 679,
+      "stars": 13513,
+      "forks": 1788,
+      "delta_stars": 676,
       "url": "https://github.com/OpenWhispr/openwhispr"
     }
   ]

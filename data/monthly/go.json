@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "monthly",
   "language": "go",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 42272,
-      "forks": 15211,
-      "delta_stars": 38397,
+      "stars": 43229,
+      "forks": 15552,
+      "delta_stars": 39085,
       "url": "https://github.com/BaaRai/ARTEX"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 60540,
-      "forks": 7951,
-      "delta_stars": 4550,
+      "stars": 60621,
+      "forks": 7964,
+      "delta_stars": 4587,
       "url": "https://github.com/multica-ai/multica"
     },
     {
@@ -38,9 +38,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 47557,
-      "forks": 9514,
-      "delta_stars": 866,
+      "stars": 47573,
+      "forks": 9525,
+      "delta_stars": 881,
       "url": "https://github.com/cli/cli"
     },
     {
@@ -51,9 +51,9 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 78554,
-      "forks": 15090,
-      "delta_stars": 1022,
+      "stars": 78567,
+      "forks": 15096,
+      "delta_stars": 1019,
       "url": "https://github.com/grafana/grafana"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 6506,
-      "forks": 4667,
-      "delta_stars": 3218,
+      "stars": 6537,
+      "forks": 4678,
+      "delta_stars": 3120,
       "url": "https://github.com/jiwoochris/artex-global"
     },
     {
@@ -77,9 +77,9 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 126847,
-      "forks": 7423,
-      "delta_stars": 7412,
+      "stars": 126961,
+      "forks": 7432,
+      "delta_stars": 7079,
       "url": "https://github.com/JuliusBrussee/caveman"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 6690,
+      "stars": 6720,
       "forks": 960,
-      "delta_stars": 6680,
+      "delta_stars": 6191,
       "url": "https://github.com/Tencent/LoopForge"
     },
     {
@@ -103,9 +103,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 40822,
-      "forks": 3653,
-      "delta_stars": 1974,
+      "stars": 40887,
+      "forks": 3662,
+      "delta_stars": 1986,
       "url": "https://github.com/tailscale/tailscale"
     },
     {
@@ -116,9 +116,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 5186,
-      "forks": 366,
-      "delta_stars": 4699,
+      "stars": 5197,
+      "forks": 367,
+      "delta_stars": 4720,
       "url": "https://github.com/google-gemini/gemini-api-cli"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 9063,
-      "forks": 1034,
-      "delta_stars": 2445,
+      "stars": 9080,
+      "forks": 1035,
+      "delta_stars": 2335,
       "url": "https://github.com/agent-substrate/substrate"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 29972,
-      "forks": 1972,
-      "delta_stars": 2360,
+      "stars": 30012,
+      "forks": 1975,
+      "delta_stars": 2383,
       "url": "https://github.com/GopeedLab/gopeed"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 59441,
-      "forks": 4704,
-      "delta_stars": 8574,
+      "stars": 59491,
+      "forks": 4706,
+      "delta_stars": 7990,
       "url": "https://github.com/alibaba/open-code-review"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 11052,
-      "forks": 533,
-      "delta_stars": 2740,
+      "stars": 11065,
+      "forks": 534,
+      "delta_stars": 2726,
       "url": "https://github.com/getarcaneapp/arcane"
     },
     {
@@ -181,9 +181,9 @@
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 17255,
-      "forks": 1860,
-      "delta_stars": 424,
+      "stars": 17266,
+      "forks": 1862,
+      "delta_stars": 426,
       "url": "https://github.com/googleapis/mcp-toolbox"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 39238,
-      "forks": 6007,
-      "delta_stars": 1699,
+      "stars": 39268,
+      "forks": 6011,
+      "delta_stars": 1707,
       "url": "https://github.com/docker/compose"
     },
     {
@@ -207,7 +207,7 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 81916,
+      "stars": 81927,
       "forks": 6772,
       "delta_stars": 619,
       "url": "https://github.com/netdata/netdata"
@@ -220,9 +220,9 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 12492,
+      "stars": 12516,
       "forks": 601,
-      "delta_stars": 2786,
+      "delta_stars": 2644,
       "url": "https://github.com/tailscale/tailcat"
     },
     {
@@ -233,8 +233,8 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18453,
-      "forks": 1836,
+      "stars": 18464,
+      "forks": 1840,
       "delta_stars": 1184,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
@@ -246,9 +246,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 199689,
-      "forks": 13872,
-      "delta_stars": 6219,
+      "stars": 199837,
+      "forks": 13871,
+      "delta_stars": 6225,
       "url": "https://github.com/avelino/awesome-go"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18239,
-      "forks": 1156,
-      "delta_stars": 345,
+      "stars": 18241,
+      "forks": 1157,
+      "delta_stars": 348,
       "url": "https://github.com/tinygo-org/tinygo"
     }
   ]

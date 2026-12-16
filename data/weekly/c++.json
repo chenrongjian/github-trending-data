@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "c++",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 7266,
-      "forks": 1200,
-      "delta_stars": 3262,
+      "stars": 7495,
+      "forks": 1240,
+      "delta_stars": 2937,
       "url": "https://github.com/jesdga95/basalt"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 63941,
-      "forks": 7151,
-      "delta_stars": 7858,
+      "stars": 64459,
+      "forks": 7201,
+      "delta_stars": 6857,
       "url": "https://github.com/Niko1221/Strata"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 9514,
-      "forks": 794,
-      "delta_stars": 306,
+      "stars": 9525,
+      "forks": 796,
+      "delta_stars": 268,
       "url": "https://github.com/zeux/meshoptimizer"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 4256,
-      "forks": 421,
-      "delta_stars": 683,
+      "stars": 4288,
+      "forks": 427,
+      "delta_stars": 639,
       "url": "https://github.com/incoai/splash"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 13153,
-      "forks": 1138,
-      "delta_stars": 331,
+      "stars": 13181,
+      "forks": 1146,
+      "delta_stars": 317,
       "url": "https://github.com/jrouwe/JoltPhysics"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 15279,
-      "forks": 2967,
-      "delta_stars": 204,
+      "stars": 15299,
+      "forks": 2971,
+      "delta_stars": 215,
       "url": "https://github.com/hrydgard/ppsspp"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 23836,
-      "forks": 765,
-      "delta_stars": 390,
+      "stars": 23871,
+      "forks": 768,
+      "delta_stars": 410,
       "url": "https://github.com/imputnet/helium"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 5299,
-      "forks": 455,
-      "delta_stars": 231,
+      "stars": 5326,
+      "forks": 459,
+      "delta_stars": 218,
       "url": "https://github.com/TokisanGames/Terrain3D"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 374,
-      "forks": 33,
-      "delta_stars": 64,
+      "stars": 383,
+      "forks": 34,
+      "delta_stars": 65,
       "url": "https://github.com/phforner0/Xendroid-Plus"
     },
     {
@@ -129,9 +129,9 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 3587,
-      "forks": 563,
-      "delta_stars": 100,
+      "stars": 3599,
+      "forks": 564,
+      "delta_stars": 106,
       "url": "https://github.com/ikawrakow/ik_llama.cpp"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 776,
-      "forks": 70,
-      "delta_stars": 119,
+      "stars": 780,
+      "forks": 71,
+      "delta_stars": 110,
       "url": "https://github.com/nyosegawa/speech.cpp"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 7284,
-      "forks": 1656,
-      "delta_stars": 68,
+      "stars": 7290,
+      "forks": 1665,
+      "delta_stars": 65,
       "url": "https://github.com/kvcache-ai/Mooncake"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 24866,
+      "stars": 24878,
       "forks": 1391,
-      "delta_stars": 191,
+      "delta_stars": 185,
       "url": "https://github.com/simdjson/simdjson"
     },
     {
@@ -181,9 +181,9 @@
       "description": "为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 2895,
-      "forks": 222,
-      "delta_stars": 408,
+      "stars": 2925,
+      "forks": 223,
+      "delta_stars": 411,
       "url": "https://github.com/jimmgreen/pulse"
     },
     {
@@ -194,9 +194,9 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 17781,
-      "forks": 3257,
-      "delta_stars": 124,
+      "stars": 17797,
+      "forks": 3263,
+      "delta_stars": 125,
       "url": "https://github.com/official-stockfish/Stockfish"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 8743,
-      "forks": 1928,
-      "delta_stars": 226,
+      "stars": 8765,
+      "forks": 1931,
+      "delta_stars": 218,
       "url": "https://github.com/recastnavigation/recastnavigation"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 92438,
-      "forks": 39698,
-      "delta_stars": 424,
+      "stars": 92452,
+      "forks": 39704,
+      "delta_stars": 275,
       "url": "https://github.com/bitcoin/bitcoin"
     },
     {
@@ -233,9 +233,9 @@
       "description": "A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 2412,
-      "forks": 201,
-      "delta_stars": 274,
+      "stars": 2432,
+      "forks": 202,
+      "delta_stars": 263,
       "url": "https://github.com/noctalia-dev/umbriel"
     }
   ]

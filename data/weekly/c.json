@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:26.662Z",
+  "generated_at": "2026-12-16T07:43:52.162Z",
   "since": "weekly",
   "language": "c",
   "count": 14,
@@ -12,9 +12,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2406,
-      "forks": 212,
-      "delta_stars": 575,
+      "stars": 2441,
+      "forks": 214,
+      "delta_stars": 569,
       "url": "https://github.com/Gamer92000/echo-dot-assist"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "language_color": "#555555",
-      "stars": 158137,
-      "forks": 14533,
-      "delta_stars": 1030,
+      "stars": 158239,
+      "forks": 14549,
+      "delta_stars": 1378,
       "url": "https://github.com/Genymobile/scrcpy"
     },
     {
@@ -38,9 +38,9 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "language_color": "#555555",
-      "stars": 22359,
-      "forks": 9118,
-      "delta_stars": 97,
+      "stars": 22362,
+      "forks": 9119,
+      "delta_stars": 77,
       "url": "https://github.com/micropython/micropython"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "language_color": "#555555",
-      "stars": 3222,
-      "forks": 785,
-      "delta_stars": 168,
+      "stars": 3251,
+      "forks": 791,
+      "delta_stars": 160,
       "url": "https://github.com/facebookincubator/muse-gadget-sdk"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "language_color": "#555555",
-      "stars": 691,
-      "forks": 105,
-      "delta_stars": 106,
+      "stars": 700,
+      "forks": 107,
+      "delta_stars": 94,
       "url": "https://github.com/luka-dev/mib2q-carplay-rgi"
     },
     {
@@ -77,9 +77,9 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 29670,
-      "forks": 13693,
-      "delta_stars": 151,
+      "stars": 29680,
+      "forks": 13696,
+      "delta_stars": 143,
       "url": "https://github.com/openwrt/openwrt"
     },
     {
@@ -90,9 +90,9 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7396,
-      "forks": 2949,
-      "delta_stars": 51,
+      "stars": 7403,
+      "forks": 2950,
+      "delta_stars": 53,
       "url": "https://github.com/madler/zlib"
     },
     {
@@ -103,9 +103,9 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "language_color": "#555555",
-      "stars": 14671,
-      "forks": 1323,
-      "delta_stars": 391,
+      "stars": 14697,
+      "forks": 1324,
+      "delta_stars": 395,
       "url": "https://github.com/daijro/camoucat"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2810,
+      "stars": 2817,
       "forks": 427,
-      "delta_stars": 428,
+      "delta_stars": 436,
       "url": "https://github.com/stackia/rtp2httpd"
     },
     {
@@ -129,9 +129,9 @@
       "description": "",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2670,
-      "forks": 423,
-      "delta_stars": 253,
+      "stars": 2686,
+      "forks": 428,
+      "delta_stars": 248,
       "url": "https://github.com/effekseer/Effekseer"
     },
     {
@@ -142,7 +142,7 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "language_color": "#555555",
-      "stars": 30489,
+      "stars": 30522,
       "forks": 817,
       "delta_stars": 416,
       "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ"
@@ -155,9 +155,9 @@
       "description": "Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1134,
-      "forks": 182,
-      "delta_stars": 111,
+      "stars": 1137,
+      "forks": 183,
+      "delta_stars": 109,
       "url": "https://github.com/dikeckaan/mu300-linux"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
       "language": "C",
       "language_color": "#555555",
-      "stars": 309,
-      "forks": 29,
-      "delta_stars": 55,
+      "stars": 312,
+      "forks": 30,
+      "delta_stars": 56,
       "url": "https://github.com/bmdhacks/malisx2"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Streamline Integration Framework",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1609,
+      "stars": 1612,
       "forks": 197,
-      "delta_stars": 89,
+      "delta_stars": 85,
       "url": "https://github.com/NVIDIA-RTX/Streamline"
     }
   ]
