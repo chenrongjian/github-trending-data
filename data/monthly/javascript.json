@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:39:39.542Z",
+  "generated_at": "2026-12-19T19:54:32.867Z",
   "since": "monthly",
   "language": "javascript",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 11940,
-      "forks": 1400,
-      "delta_stars": 2840,
+      "stars": 12252,
+      "forks": 1440,
+      "delta_stars": 3939,
       "url": "https://github.com/openai/plugins"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 42469,
-      "forks": 2794,
-      "delta_stars": 8015,
+      "stars": 42828,
+      "forks": 2824,
+      "delta_stars": 8378,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 67059,
-      "forks": 10034,
-      "delta_stars": 6087,
+      "stars": 67229,
+      "forks": 10059,
+      "delta_stars": 6037,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
@@ -51,9 +51,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 121607,
-      "forks": 37359,
-      "delta_stars": 2924,
+      "stars": 121705,
+      "forks": 37377,
+      "delta_stars": 2949,
       "url": "https://github.com/mrdoob/three.js"
     },
     {
@@ -64,23 +64,23 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 215968,
-      "forks": 12686,
-      "delta_stars": 23259,
+      "stars": 216534,
+      "forks": 12741,
+      "delta_stars": 22879,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "rank": 6,
-      "owner": "affaan-m",
-      "name": "ECC",
-      "full_name": "affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "owner": "citrolabs",
+      "name": "ego-lite",
+      "full_name": "citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 324685,
-      "forks": 47467,
-      "delta_stars": 20236,
-      "url": "https://github.com/affaan-m/ECC"
+      "stars": 28698,
+      "forks": 1613,
+      "delta_stars": 5137,
+      "url": "https://github.com/citrolabs/ego-lite"
     },
     {
       "rank": 7,
@@ -90,23 +90,23 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 112129,
-      "forks": 7684,
-      "delta_stars": 14820,
+      "stars": 112356,
+      "forks": 7707,
+      "delta_stars": 14824,
       "url": "https://github.com/tt-a1i/archify"
     },
     {
       "rank": 8,
-      "owner": "citrolabs",
-      "name": "ego-lite",
-      "full_name": "citrolabs/ego-lite",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "full_name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 28563,
-      "forks": 1607,
-      "delta_stars": 5132,
-      "url": "https://github.com/citrolabs/ego-lite"
+      "stars": 325059,
+      "forks": 47532,
+      "delta_stars": 19648,
+      "url": "https://github.com/affaan-m/ECC"
     },
     {
       "rank": 9,
@@ -116,9 +116,9 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 33611,
-      "forks": 3266,
-      "delta_stars": 2549,
+      "stars": 33627,
+      "forks": 3270,
+      "delta_stars": 2558,
       "url": "https://github.com/jackwener/OpenCLI"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 34735,
+      "stars": 34773,
       "forks": 2618,
-      "delta_stars": 2303,
+      "delta_stars": 2286,
       "url": "https://github.com/zarazhangrui/frontend-slides"
     },
     {
@@ -142,36 +142,36 @@
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 74871,
-      "forks": 12210,
-      "delta_stars": 3405,
+      "stars": 74915,
+      "forks": 12212,
+      "delta_stars": 3396,
       "url": "https://github.com/asgeirtj/system_prompts_leaks"
     },
     {
       "rank": 12,
-      "owner": "vercel-labs",
-      "name": "agent-skills",
-      "full_name": "vercel-labs/agent-skills",
-      "description": "Vercel's official collection of agent skills",
+      "owner": "yuaotian",
+      "name": "antigravity-proxy",
+      "full_name": "yuaotian/antigravity-proxy",
+      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 36085,
-      "forks": 3167,
-      "delta_stars": 1821,
-      "url": "https://github.com/vercel-labs/agent-skills"
+      "stars": 6957,
+      "forks": 428,
+      "delta_stars": 1997,
+      "url": "https://github.com/yuaotian/antigravity-proxy"
     },
     {
       "rank": 13,
-      "owner": "serhii-londar",
-      "name": "open-source-mac-os-apps",
-      "full_name": "serhii-londar/open-source-mac-os-apps",
-      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "owner": "github",
+      "name": "awesome-copilot",
+      "full_name": "github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 52412,
-      "forks": 3819,
-      "delta_stars": 1050,
-      "url": "https://github.com/serhii-londar/open-source-mac-os-apps"
+      "stars": 42274,
+      "forks": 5606,
+      "delta_stars": 1065,
+      "url": "https://github.com/github/awesome-copilot"
     }
   ]
 }
