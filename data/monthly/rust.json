@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T19:54:32.867Z",
+  "generated_at": "2026-12-20T20:12:00.732Z",
   "since": "monthly",
   "language": "rust",
-  "count": 16,
+  "count": 15,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 72333,
-      "forks": 3496,
-      "delta_stars": 5331,
+      "stars": 72457,
+      "forks": 3498,
+      "delta_stars": 5425,
       "url": "https://github.com/LadybirdBrowser/ladybird"
     },
     {
@@ -25,9 +25,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 136396,
-      "forks": 22521,
-      "delta_stars": 6558,
+      "stars": 136572,
+      "forks": 22552,
+      "delta_stars": 6523,
       "url": "https://github.com/rustdesk/rustdesk"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5192,
-      "forks": 445,
-      "delta_stars": 2032,
+      "stars": 5284,
+      "forks": 452,
+      "delta_stars": 2125,
       "url": "https://github.com/longbridge/nsh"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 11183,
-      "forks": 866,
-      "delta_stars": 3711,
+      "stars": 11269,
+      "forks": 881,
+      "delta_stars": 3696,
       "url": "https://github.com/anomalyco/hex"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 22854,
-      "forks": 1900,
-      "delta_stars": 14331,
+      "stars": 23317,
+      "forks": 1962,
+      "delta_stars": 14947,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
@@ -77,9 +77,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 27485,
-      "forks": 924,
-      "delta_stars": 23631,
+      "stars": 28978,
+      "forks": 965,
+      "delta_stars": 25144,
       "url": "https://github.com/Ray-lea/Argus"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5856,
-      "forks": 327,
-      "delta_stars": 4691,
+      "stars": 6046,
+      "forks": 332,
+      "delta_stars": 4906,
       "url": "https://github.com/FortoGraphy/prism-download-manager"
     },
     {
@@ -103,9 +103,9 @@
       "description": "",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 23980,
-      "forks": 3392,
-      "delta_stars": 4559,
+      "stars": 24030,
+      "forks": 3402,
+      "delta_stars": 4608,
       "url": "https://github.com/andrewyng/openworker"
     },
     {
@@ -116,9 +116,9 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 1307,
-      "forks": 395,
-      "delta_stars": 492,
+      "stars": 1332,
+      "forks": 398,
+      "delta_stars": 499,
       "url": "https://github.com/herdrdev/herdr-core"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 35762,
-      "forks": 3713,
-      "delta_stars": 2619,
+      "stars": 35769,
+      "forks": 3715,
+      "delta_stars": 2565,
       "url": "https://github.com/lbjlaq/Antigravity-Manager"
     },
     {
@@ -142,36 +142,36 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 26816,
-      "forks": 2674,
-      "delta_stars": 1603,
+      "stars": 26874,
+      "forks": 2684,
+      "delta_stars": 1585,
       "url": "https://github.com/CapSoftware/Cap"
     },
     {
       "rank": 12,
-      "owner": "dmtrKovalenko",
-      "name": "fframes",
-      "full_name": "dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 7330,
-      "forks": 283,
-      "delta_stars": 4421,
-      "url": "https://github.com/dmtrKovalenko/fframes"
-    },
-    {
-      "rank": 13,
       "owner": "bevyengine",
       "name": "bevy",
       "full_name": "bevyengine/bevy",
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 50613,
-      "forks": 5212,
-      "delta_stars": 856,
+      "stars": 50643,
+      "forks": 5216,
+      "delta_stars": 854,
       "url": "https://github.com/bevyengine/bevy"
+    },
+    {
+      "rank": 13,
+      "owner": "ardia-browser",
+      "name": "ardia",
+      "full_name": "ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 5085,
+      "forks": 663,
+      "delta_stars": 2377,
+      "url": "https://github.com/ardia-browser/ardia"
     },
     {
       "rank": 14,
@@ -181,36 +181,23 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 28552,
-      "forks": 3488,
-      "delta_stars": 9931,
+      "stars": 28721,
+      "forks": 3511,
+      "delta_stars": 9838,
       "url": "https://github.com/jub0t/Concat"
     },
     {
       "rank": 15,
-      "owner": "vectordotdev",
-      "name": "vector",
-      "full_name": "vectordotdev/vector",
-      "description": "A high-performance observability data pipeline.",
+      "owner": "dmtrKovalenko",
+      "name": "fframes",
+      "full_name": "dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 23141,
-      "forks": 2475,
-      "delta_stars": 376,
-      "url": "https://github.com/vectordotdev/vector"
-    },
-    {
-      "rank": 16,
-      "owner": "biomejs",
-      "name": "biome",
-      "full_name": "biomejs/biome",
-      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 26414,
-      "forks": 1480,
-      "delta_stars": 457,
-      "url": "https://github.com/biomejs/biome"
+      "stars": 7373,
+      "forks": 284,
+      "delta_stars": 4439,
+      "url": "https://github.com/dmtrKovalenko/fframes"
     }
   ]
 }
