@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "monthly",
   "language": "python",
   "count": 19,
@@ -12,9 +12,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 40373,
-      "forks": 3512,
-      "delta_stars": 25257,
+      "stars": 40581,
+      "forks": 3522,
+      "delta_stars": 23986,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 49611,
-      "forks": 11196,
-      "delta_stars": 7051,
+      "stars": 49728,
+      "forks": 11266,
+      "delta_stars": 7277,
       "url": "https://github.com/p-e-w/heretic"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 86772,
-      "forks": 7732,
-      "delta_stars": 15040,
+      "stars": 87077,
+      "forks": 7753,
+      "delta_stars": 14720,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
@@ -51,9 +51,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 75344,
-      "forks": 6806,
-      "delta_stars": 13616,
+      "stars": 75556,
+      "forks": 6826,
+      "delta_stars": 13189,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 210884,
-      "forks": 24612,
-      "delta_stars": 12731,
+      "stars": 211276,
+      "forks": 24659,
+      "delta_stars": 12610,
       "url": "https://github.com/anthropics/skills"
     },
     {
@@ -77,9 +77,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 26137,
-      "forks": 2516,
-      "delta_stars": 2386,
+      "stars": 26187,
+      "forks": 2526,
+      "delta_stars": 2395,
       "url": "https://github.com/jundot/omlx"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 18513,
-      "forks": 1401,
-      "delta_stars": 9265,
+      "stars": 18612,
+      "forks": 1413,
+      "delta_stars": 9010,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 30715,
-      "forks": 2207,
-      "delta_stars": 1900,
+      "stars": 30733,
+      "forks": 2209,
+      "delta_stars": 1936,
       "url": "https://github.com/openai/skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 77705,
-      "forks": 9998,
-      "delta_stars": 9911,
+      "stars": 77757,
+      "forks": 10008,
+      "delta_stars": 9475,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 84954,
-      "forks": 7961,
-      "delta_stars": 5220,
+      "stars": 85046,
+      "forks": 7974,
+      "delta_stars": 5211,
       "url": "https://github.com/unslothai/unsloth"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 1792,
-      "forks": 482,
-      "delta_stars": 618,
+      "stars": 1796,
+      "forks": 484,
+      "delta_stars": 621,
       "url": "https://github.com/forcedotcom/sf-skills"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 40739,
-      "forks": 3846,
-      "delta_stars": 5378,
+      "stars": 40958,
+      "forks": 3872,
+      "delta_stars": 5499,
       "url": "https://github.com/ahujasid/mcp-for-blender"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 12205,
-      "forks": 2422,
-      "delta_stars": 5297,
+      "stars": 12411,
+      "forks": 2452,
+      "delta_stars": 5326,
       "url": "https://github.com/ethanplusai/sellbird"
     },
     {
@@ -181,9 +181,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 275477,
-      "forks": 63040,
-      "delta_stars": 11315,
+      "stars": 275728,
+      "forks": 63162,
+      "delta_stars": 11421,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 24164,
-      "forks": 2690,
-      "delta_stars": 2714,
+      "stars": 24233,
+      "forks": 2698,
+      "delta_stars": 2705,
       "url": "https://github.com/bradautomates/claude-video"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 83554,
-      "forks": 6664,
-      "delta_stars": 11626,
+      "stars": 83881,
+      "forks": 6693,
+      "delta_stars": 11603,
       "url": "https://github.com/blader/humanizer"
     },
     {
@@ -220,9 +220,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 167190,
-      "forks": 17495,
-      "delta_stars": 14549,
+      "stars": 168420,
+      "forks": 17596,
+      "delta_stars": 14790,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
@@ -233,9 +233,9 @@
       "description": "A CLI for interacting with Google Colab runtimes",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 4928,
-      "forks": 566,
-      "delta_stars": 2153,
+      "stars": 4960,
+      "forks": 574,
+      "delta_stars": 2097,
       "url": "https://github.com/googlecolab/google-colab-cli"
     },
     {
@@ -246,9 +246,9 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 67455,
-      "forks": 3979,
-      "delta_stars": 5693,
+      "stars": 67580,
+      "forks": 3992,
+      "delta_stars": 5734,
       "url": "https://github.com/ayghri/i-have-adhd"
     }
   ]

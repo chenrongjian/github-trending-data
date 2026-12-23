@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "weekly",
   "language": "java",
   "count": 22,
@@ -12,9 +12,9 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 852,
+      "stars": 873,
       "forks": 48,
-      "delta_stars": 230,
+      "delta_stars": 241,
       "url": "https://github.com/hxreborn/morphe-patches"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 38533,
-      "forks": 9401,
-      "delta_stars": 135,
+      "stars": 38559,
+      "forks": 9412,
+      "delta_stars": 163,
       "url": "https://github.com/keycloak/keycloak"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 2520,
-      "forks": 376,
-      "delta_stars": 195,
+      "stars": 2529,
+      "forks": 378,
+      "delta_stars": 162,
       "url": "https://github.com/zalexdev/strykerapp"
     },
     {
@@ -51,9 +51,9 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 30750,
-      "forks": 2933,
-      "delta_stars": 305,
+      "stars": 30766,
+      "forks": 2935,
+      "delta_stars": 311,
       "url": "https://github.com/opendataloader-project/opendataloader-pdf"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 40823,
-      "forks": 10309,
-      "delta_stars": 131,
+      "stars": 40836,
+      "forks": 10308,
+      "delta_stars": 144,
       "url": "https://github.com/halo-dev/halo"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4382,
-      "forks": 806,
-      "delta_stars": 755,
+      "stars": 4409,
+      "forks": 808,
+      "delta_stars": 780,
       "url": "https://github.com/unitycatalog/unitycatalog"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 16152,
-      "forks": 2593,
-      "delta_stars": 118,
+      "stars": 16165,
+      "forks": 2597,
+      "delta_stars": 124,
       "url": "https://github.com/open-metadata/OpenMetadata"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 23694,
-      "forks": 2080,
-      "delta_stars": 75,
+      "stars": 23697,
+      "forks": 2082,
+      "delta_stars": 77,
       "url": "https://github.com/comet-ml/opik"
     },
     {
@@ -116,9 +116,9 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 67636,
-      "forks": 21591,
-      "delta_stars": 163,
+      "stars": 67639,
+      "forks": 21592,
+      "delta_stars": 171,
       "url": "https://github.com/TheAlgorithms/Java"
     },
     {
@@ -129,9 +129,9 @@
       "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 11276,
-      "forks": 1315,
-      "delta_stars": 77,
+      "stars": 11284,
+      "forks": 1316,
+      "delta_stars": 79,
       "url": "https://github.com/HMCL-dev/HMCL"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 6022,
+      "stars": 6024,
       "forks": 1006,
-      "delta_stars": 16,
+      "delta_stars": 13,
       "url": "https://github.com/GeyserMC/Geyser"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 95000,
-      "forks": 27274,
-      "delta_stars": 118,
+      "stars": 95002,
+      "forks": 27273,
+      "delta_stars": 127,
       "url": "https://github.com/iluwatar/java-design-patterns"
     },
     {
@@ -168,9 +168,9 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 26926,
-      "forks": 7818,
-      "delta_stars": 33,
+      "stars": 26928,
+      "forks": 7823,
+      "delta_stars": 31,
       "url": "https://github.com/OpenAPITools/openapi-generator"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1151,
-      "forks": 156,
-      "delta_stars": 228,
+      "stars": 1167,
+      "forks": 160,
+      "delta_stars": 274,
       "url": "https://github.com/AbdurazaaqMohammed/MP-Manager"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 82046,
-      "forks": 41982,
-      "delta_stars": 151,
+      "stars": 82060,
+      "forks": 41984,
+      "delta_stars": 162,
       "url": "https://github.com/spring-projects/spring-boot"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 52784,
-      "forks": 4521,
-      "delta_stars": 109,
+      "stars": 52795,
+      "forks": 4523,
+      "delta_stars": 111,
       "url": "https://github.com/dbeaver/dbeaver"
     },
     {
@@ -220,9 +220,9 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5870,
-      "forks": 5204,
-      "delta_stars": 111,
+      "stars": 5878,
+      "forks": 5211,
+      "delta_stars": 121,
       "url": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     {
@@ -233,9 +233,9 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 3502,
+      "stars": 3512,
       "forks": 312,
-      "delta_stars": 86,
+      "delta_stars": 90,
       "url": "https://github.com/tlaplus/tlaplus"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 15886,
-      "forks": 3484,
-      "delta_stars": 116,
+      "stars": 15909,
+      "forks": 3488,
+      "delta_stars": 132,
       "url": "https://github.com/microg/GmsCore"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 67658,
-      "forks": 8815,
-      "delta_stars": 595,
+      "stars": 67731,
+      "forks": 8830,
+      "delta_stars": 574,
       "url": "https://github.com/termux/termux-app"
     },
     {
@@ -272,9 +272,9 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12916,
+      "stars": 12910,
       "forks": 3579,
-      "delta_stars": 27,
+      "delta_stars": 25,
       "url": "https://github.com/PaperMC/Paper"
     },
     {
@@ -285,8 +285,8 @@
       "description": "An API/Schema registry - stores APIs and Schemas.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 976,
-      "forks": 710,
+      "stars": 977,
+      "forks": 713,
       "delta_stars": 2,
       "url": "https://github.com/Apicurio/apicurio-registry"
     }

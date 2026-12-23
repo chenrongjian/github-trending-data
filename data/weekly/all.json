@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "weekly",
   "language": "all",
   "count": 15,
@@ -12,9 +12,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 10328,
-      "forks": 642,
-      "delta_stars": 6203,
+      "stars": 11489,
+      "forks": 714,
+      "delta_stars": 8028,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
@@ -25,9 +25,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 12777,
-      "forks": 1494,
-      "delta_stars": 3891,
+      "stars": 12925,
+      "forks": 1507,
+      "delta_stars": 3920,
       "url": "https://github.com/openai/plugins"
     },
     {
@@ -38,9 +38,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "language_color": "#e34c26",
-      "stars": 75155,
-      "forks": 7272,
-      "delta_stars": 4857,
+      "stars": 75415,
+      "forks": 7297,
+      "delta_stars": 5211,
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 22564,
-      "forks": 3818,
-      "delta_stars": 8514,
+      "stars": 23127,
+      "forks": 3923,
+      "delta_stars": 7614,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 12079,
-      "forks": 1291,
-      "delta_stars": 830,
+      "stars": 12515,
+      "forks": 1313,
+      "delta_stars": 1383,
       "url": "https://github.com/deepseek-ai/3FS"
     },
     {
@@ -77,9 +77,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3758,
-      "forks": 409,
-      "delta_stars": 2750,
+      "stars": 3845,
+      "forks": 419,
+      "delta_stars": 2253,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
     {
@@ -90,9 +90,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 32773,
-      "forks": 1087,
-      "delta_stars": 11237,
+      "stars": 34496,
+      "forks": 1126,
+      "delta_stars": 11708,
       "url": "https://github.com/Ray-lea/Argus"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 7740,
-      "forks": 768,
-      "delta_stars": 2247,
+      "stars": 7874,
+      "forks": 777,
+      "delta_stars": 2379,
       "url": "https://github.com/google-gemini/gemini-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 24341,
-      "forks": 2369,
-      "delta_stars": 9060,
+      "stars": 24875,
+      "forks": 2413,
+      "delta_stars": 7768,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 13186,
-      "forks": 1002,
-      "delta_stars": 2079,
+      "stars": 13773,
+      "forks": 1030,
+      "delta_stars": 2823,
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 355386,
-      "forks": 30091,
-      "delta_stars": 7815,
+      "stars": 356159,
+      "forks": 30159,
+      "delta_stars": 7707,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -155,9 +155,9 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 66557,
-      "forks": 11687,
-      "delta_stars": 2104,
+      "stars": 66649,
+      "forks": 11698,
+      "delta_stars": 2160,
       "url": "https://github.com/commaai/openpilot"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 15741,
-      "forks": 2629,
-      "delta_stars": 3261,
+      "stars": 15955,
+      "forks": 2650,
+      "delta_stars": 2217,
       "url": "https://github.com/horizon-rust/horizon"
     },
     {
@@ -181,9 +181,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 16411,
-      "forks": 3356,
-      "delta_stars": 1794,
+      "stars": 16545,
+      "forks": 3372,
+      "delta_stars": 1867,
       "url": "https://github.com/0x4m4/hexstrike-ai"
     },
     {
@@ -194,9 +194,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 42345,
-      "forks": 6744,
-      "delta_stars": 1452,
+      "stars": 43094,
+      "forks": 6794,
+      "delta_stars": 2103,
       "url": "https://github.com/HKUDS/Vibe-Trading"
     }
   ]

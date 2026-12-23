@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "weekly",
   "language": "shell",
   "count": 12,
@@ -12,9 +12,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 355386,
-      "forks": 30091,
-      "delta_stars": 7815,
+      "stars": 356159,
+      "forks": 30159,
+      "delta_stars": 7707,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 3747,
-      "forks": 371,
-      "delta_stars": 234,
+      "stars": 3779,
+      "forks": 375,
+      "delta_stars": 258,
       "url": "https://github.com/wondelai/skills"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 13097,
+      "stars": 13120,
       "forks": 433,
-      "delta_stars": 1385,
+      "delta_stars": 1218,
       "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 30409,
+      "stars": 30416,
       "forks": 3002,
-      "delta_stars": 96,
+      "delta_stars": 93,
       "url": "https://github.com/community-scripts/ProxmoxVE"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 27469,
-      "forks": 3153,
-      "delta_stars": 214,
+      "stars": 27484,
+      "forks": 3152,
+      "delta_stars": 191,
       "url": "https://github.com/VoltAgent/awesome-claude-code-subagents"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 3540,
-      "forks": 672,
-      "delta_stars": 81,
+      "stars": 3544,
+      "forks": 673,
+      "delta_stars": 83,
       "url": "https://github.com/ophub/fnnas"
     },
     {
@@ -90,9 +90,9 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 177356,
-      "forks": 29012,
-      "delta_stars": 1823,
+      "stars": 177529,
+      "forks": 29048,
+      "delta_stars": 1579,
       "url": "https://github.com/msitarzewski/agency-agents"
     },
     {
@@ -103,9 +103,9 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 7538,
+      "stars": 7542,
       "forks": 291,
-      "delta_stars": 75,
+      "delta_stars": 84,
       "url": "https://github.com/InfinityLoop1308/PipePipe"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2612,
-      "forks": 1455,
-      "delta_stars": 68,
+      "stars": 2621,
+      "forks": 1454,
+      "delta_stars": 62,
       "url": "https://github.com/aditya-shri/VPN"
     },
     {
@@ -129,9 +129,9 @@
       "description": "ClickBench: a Benchmark For Analytical Databases",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 1191,
-      "forks": 361,
-      "delta_stars": 8,
+      "stars": 1196,
+      "forks": 362,
+      "delta_stars": 9,
       "url": "https://github.com/ClickHouse/ClickBench"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Claude Code skill to support Android app's reverse engineering",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 8970,
+      "stars": 8971,
       "forks": 1025,
-      "delta_stars": 72,
+      "delta_stars": 73,
       "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 96535,
-      "forks": 10719,
-      "delta_stars": 193,
+      "stars": 96568,
+      "forks": 10718,
+      "delta_stars": 209,
       "url": "https://github.com/nvm-sh/nvm"
     }
   ]

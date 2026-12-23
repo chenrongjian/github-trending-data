@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "daily",
   "language": "php",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 15425,
+      "stars": 15422,
       "forks": 4142,
-      "delta_stars": 2,
+      "delta_stars": 3,
       "url": "https://github.com/grokability/snipe-it"
     },
     {
@@ -25,9 +25,9 @@
       "description": "📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10986,
+      "stars": 10989,
       "forks": 1146,
-      "delta_stars": 10,
+      "delta_stars": 6,
       "url": "https://github.com/nextcloud/all-in-one"
     },
     {
@@ -38,9 +38,9 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 68587,
-      "forks": 6332,
-      "delta_stars": 42,
+      "stars": 68611,
+      "forks": 6334,
+      "delta_stars": 38,
       "url": "https://github.com/coollabsio/coolify"
     },
     {
@@ -51,9 +51,9 @@
       "description": "High-performance panel based on V2board secondary development supporting new protocols and new features",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 4994,
+      "stars": 5002,
       "forks": 1402,
-      "delta_stars": 8,
+      "delta_stars": 10,
       "url": "https://github.com/cedar2025/Xboard"
     },
     {
@@ -65,7 +65,7 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 8385,
-      "forks": 1300,
+      "forks": 1303,
       "delta_stars": 0,
       "url": "https://github.com/twigphp/Twig"
     },
@@ -77,9 +77,9 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 37996,
-      "forks": 5533,
-      "delta_stars": 28,
+      "stars": 38007,
+      "forks": 5539,
+      "delta_stars": 16,
       "url": "https://github.com/nextcloud/server"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 28602,
-      "forks": 3440,
-      "delta_stars": 14,
+      "stars": 28610,
+      "forks": 3443,
+      "delta_stars": 12,
       "url": "https://github.com/bagisto/bagisto"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 9044,
-      "forks": 498,
-      "delta_stars": 7,
+      "stars": 9048,
+      "forks": 500,
+      "delta_stars": 9,
       "url": "https://github.com/ellite/Wallos"
     },
     {
@@ -116,9 +116,9 @@
       "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 14684,
-      "forks": 857,
-      "delta_stars": 14,
+      "stars": 14694,
+      "forks": 858,
+      "delta_stars": 9,
       "url": "https://github.com/Qloapps/QloApps"
     },
     {
@@ -130,8 +130,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 3538,
-      "forks": 3840,
-      "delta_stars": 1,
+      "forks": 3844,
+      "delta_stars": 0,
       "url": "https://github.com/WordPress/wordpress-develop"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Online Accounting Software",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10405,
-      "forks": 3041,
-      "delta_stars": 7,
+      "stars": 10407,
+      "forks": 3043,
+      "delta_stars": 2,
       "url": "https://github.com/akaunting/akaunting"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 5226,
+      "stars": 5229,
       "forks": 908,
-      "delta_stars": 0,
+      "delta_stars": 1,
       "url": "https://github.com/kimai/kimai"
     },
     {
@@ -168,9 +168,9 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 6162,
-      "forks": 1177,
-      "delta_stars": 8,
+      "stars": 6174,
+      "forks": 1179,
+      "delta_stars": 14,
       "url": "https://github.com/lizhipay/acg-faka"
     },
     {
@@ -181,9 +181,9 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 75475,
+      "stars": 75502,
       "forks": 25210,
-      "delta_stars": 22,
+      "delta_stars": 27,
       "url": "https://github.com/danielmiessler/SecLists"
     },
     {
@@ -194,7 +194,7 @@
       "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 10643,
+      "stars": 10644,
       "forks": 10673,
       "delta_stars": 1,
       "url": "https://github.com/woocommerce/woocommerce"
@@ -207,9 +207,9 @@
       "description": "The macOS & iOS file archiver",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 7817,
+      "stars": 7829,
       "forks": 311,
-      "delta_stars": 3,
+      "delta_stars": 10,
       "url": "https://github.com/aonez/Keka"
     },
     {
@@ -220,9 +220,9 @@
       "description": "The osTicket open source ticketing system official project repository, for versions 1.8 and later",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 4036,
-      "forks": 1866,
-      "delta_stars": 1,
+      "stars": 4038,
+      "forks": 1867,
+      "delta_stars": 0,
       "url": "https://github.com/osTicket/osTicket"
     },
     {
@@ -234,8 +234,8 @@
       "language": "PHP",
       "language_color": "#4F5D95",
       "stars": 6820,
-      "forks": 1715,
-      "delta_stars": 6,
+      "forks": 1716,
+      "delta_stars": 4,
       "url": "https://github.com/MISP/MISP"
     },
     {
@@ -248,7 +248,7 @@
       "language_color": "#4F5D95",
       "stars": 1852,
       "forks": 488,
-      "delta_stars": 1,
+      "delta_stars": 0,
       "url": "https://github.com/MiczFlor/RPi-Jukebox-RFID"
     },
     {
@@ -259,7 +259,7 @@
       "description": "Silverstripe Framework, the MVC framework that powers Silverstripe CMS",
       "language": "PHP",
       "language_color": "#4F5D95",
-      "stars": 728,
+      "stars": 729,
       "forks": 811,
       "delta_stars": 0,
       "url": "https://github.com/silverstripe/silverstripe-framework"

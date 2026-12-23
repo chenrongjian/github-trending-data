@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "daily",
   "language": "c++",
   "count": 13,
@@ -12,9 +12,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 12079,
-      "forks": 1291,
-      "delta_stars": 568,
+      "stars": 12515,
+      "forks": 1313,
+      "delta_stars": 494,
       "url": "https://github.com/deepseek-ai/3FS"
     },
     {
@@ -25,9 +25,9 @@
       "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 898,
-      "forks": 97,
-      "delta_stars": 188,
+      "stars": 988,
+      "forks": 111,
+      "delta_stars": 87,
       "url": "https://github.com/IPADS-SAI/Mobiinfer-Android"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 78045,
-      "forks": 10970,
-      "delta_stars": 21,
+      "stars": 78055,
+      "forks": 10969,
+      "delta_stars": 18,
       "url": "https://github.com/tesseract-ocr/tesseract"
     },
     {
@@ -51,9 +51,9 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 140259,
-      "forks": 27637,
-      "delta_stars": 165,
+      "stars": 140407,
+      "forks": 27715,
+      "delta_stars": 173,
       "url": "https://github.com/ggml-org/llama.cpp"
     },
     {
@@ -64,9 +64,9 @@
       "description": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 10866,
-      "forks": 2238,
-      "delta_stars": 6,
+      "stars": 10869,
+      "forks": 2240,
+      "delta_stars": 8,
       "url": "https://github.com/NVIDIA/cutlass"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Protocol Buffers - Google's data interchange format",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 72259,
-      "forks": 16402,
-      "delta_stars": 7,
+      "stars": 72261,
+      "forks": 16405,
+      "delta_stars": 8,
       "url": "https://github.com/protocolbuffers/protobuf"
     },
     {
@@ -90,8 +90,8 @@
       "description": "Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 17469,
-      "forks": 4577,
+      "stars": 17472,
+      "forks": 4581,
       "delta_stars": 7,
       "url": "https://github.com/apache/arrow"
     },
@@ -103,9 +103,9 @@
       "description": "GoogleTest - Google Testing and Mocking Framework",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 39916,
-      "forks": 11051,
-      "delta_stars": 11,
+      "stars": 39927,
+      "forks": 11050,
+      "delta_stars": 14,
       "url": "https://github.com/google/googletest"
     },
     {
@@ -116,9 +116,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 4754,
-      "forks": 508,
-      "delta_stars": 72,
+      "stars": 4838,
+      "forks": 525,
+      "delta_stars": 91,
       "url": "https://github.com/incoai/splash"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 6983,
+      "stars": 6994,
       "forks": 989,
-      "delta_stars": 6,
+      "delta_stars": 8,
       "url": "https://github.com/google/perfetto"
     },
     {
@@ -142,9 +142,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 51704,
-      "forks": 9517,
-      "delta_stars": 52,
+      "stars": 51733,
+      "forks": 9526,
+      "delta_stars": 32,
       "url": "https://github.com/ClickHouse/ClickHouse"
     },
     {
@@ -155,9 +155,9 @@
       "description": "MLX: An array framework for Apple silicon",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 29591,
-      "forks": 2572,
-      "delta_stars": 11,
+      "stars": 29605,
+      "forks": 2574,
+      "delta_stars": 12,
       "url": "https://github.com/ml-explore/mlx"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 3036,
+      "stars": 3047,
       "forks": 302,
-      "delta_stars": 18,
+      "delta_stars": 16,
       "url": "https://github.com/harry7557558/spirula-studio"
     }
   ]

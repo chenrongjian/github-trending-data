@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "weekly",
   "language": "typescript",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 10328,
-      "forks": 642,
-      "delta_stars": 6203,
+      "stars": 11490,
+      "forks": 714,
+      "delta_stars": 8028,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
@@ -25,9 +25,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 24341,
-      "forks": 2369,
-      "delta_stars": 9060,
+      "stars": 24875,
+      "forks": 2413,
+      "delta_stars": 7768,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 204709,
-      "forks": 13282,
-      "delta_stars": 19593,
+      "stars": 207615,
+      "forks": 13478,
+      "delta_stars": 19518,
       "url": "https://github.com/stablyai/orca"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 145420,
-      "forks": 21498,
-      "delta_stars": 1345,
+      "stars": 145547,
+      "forks": 21508,
+      "delta_stars": 1340,
       "url": "https://github.com/garrytan/gstack"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Let's use AI to Earn!",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 30896,
-      "forks": 5286,
-      "delta_stars": 1651,
+      "stars": 30983,
+      "forks": 5308,
+      "delta_stars": 1713,
       "url": "https://github.com/yikart/AiToEarn"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 54717,
-      "forks": 5432,
-      "delta_stars": 314,
+      "stars": 54746,
+      "forks": 5439,
+      "delta_stars": 319,
       "url": "https://github.com/CherryHQ/cherry-studio"
     },
     {
@@ -90,9 +90,9 @@
       "description": "BookOrbit: Your Reading Space",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 8818,
-      "forks": 675,
-      "delta_stars": 726,
+      "stars": 8885,
+      "forks": 679,
+      "delta_stars": 743,
       "url": "https://github.com/bookorbit/bookorbit"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 112126,
-      "forks": 10526,
-      "delta_stars": 7969,
+      "stars": 112833,
+      "forks": 10619,
+      "delta_stars": 6148,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 12161,
-      "forks": 1535,
-      "delta_stars": 173,
+      "stars": 12198,
+      "forks": 1541,
+      "delta_stars": 171,
       "url": "https://github.com/cloudflare/cloudflare-os"
     },
     {
@@ -129,9 +129,9 @@
       "description": "An open-source database of AI models.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 8048,
-      "forks": 2456,
-      "delta_stars": 114,
+      "stars": 8073,
+      "forks": 2472,
+      "delta_stars": 113,
       "url": "https://github.com/anomalyco/models.dev"
     },
     {
@@ -142,9 +142,9 @@
       "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 7522,
-      "forks": 1632,
-      "delta_stars": 242,
+      "stars": 7540,
+      "forks": 1640,
+      "delta_stars": 257,
       "url": "https://github.com/elder-plinius/T3MP3ST"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15057,
-      "forks": 1654,
-      "delta_stars": 321,
+      "stars": 15089,
+      "forks": 1656,
+      "delta_stars": 331,
       "url": "https://github.com/CodebuffAI/freebuff"
     },
     {
@@ -168,9 +168,9 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16392,
-      "forks": 1626,
-      "delta_stars": 1487,
+      "stars": 16714,
+      "forks": 1657,
+      "delta_stars": 1497,
       "url": "https://github.com/l0ng-ai/openidea"
     },
     {
@@ -181,9 +181,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 123595,
-      "forks": 8042,
-      "delta_stars": 2024,
+      "stars": 123747,
+      "forks": 8058,
+      "delta_stars": 2114,
       "url": "https://github.com/immich-app/immich"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 15455,
-      "forks": 1143,
-      "delta_stars": 246,
+      "stars": 15489,
+      "forks": 1147,
+      "delta_stars": 230,
       "url": "https://github.com/konvajs/konva"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 72300,
-      "forks": 8212,
-      "delta_stars": 225,
+      "stars": 72316,
+      "forks": 8221,
+      "delta_stars": 228,
       "url": "https://github.com/cline/cline"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 6078,
-      "forks": 834,
-      "delta_stars": 486,
+      "stars": 6056,
+      "forks": 844,
+      "delta_stars": 406,
       "url": "https://github.com/monid-ai/monid"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 2900,
-      "forks": 434,
-      "delta_stars": 342,
+      "stars": 2914,
+      "forks": 436,
+      "delta_stars": 334,
       "url": "https://github.com/davidondrej/cloudroom"
     }
   ]

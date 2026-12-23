@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "monthly",
   "language": "java",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 38533,
-      "forks": 9401,
-      "delta_stars": 561,
+      "stars": 38559,
+      "forks": 9412,
+      "delta_stars": 602,
       "url": "https://github.com/keycloak/keycloak"
     },
     {
@@ -22,12 +22,12 @@
       "owner": "yashoncode",
       "name": "meetube",
       "full_name": "yashoncode/meetube",
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
+      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 771,
-      "forks": 79,
-      "delta_stars": 468,
+      "stars": 787,
+      "forks": 81,
+      "delta_stars": 471,
       "url": "https://github.com/yashoncode/meetube"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 34554,
-      "forks": 15786,
-      "delta_stars": 449,
+      "stars": 34440,
+      "forks": 15789,
+      "delta_stars": 487,
       "url": "https://github.com/apache/kafka"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 30768,
-      "forks": 11154,
-      "delta_stars": 462,
+      "stars": 30776,
+      "forks": 11170,
+      "delta_stars": 457,
       "url": "https://github.com/TelegramMessenger/Telegram-Android"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 67658,
-      "forks": 8815,
-      "delta_stars": 2397,
+      "stars": 67731,
+      "forks": 8830,
+      "delta_stars": 2371,
       "url": "https://github.com/termux/termux-app"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Morphe Patches",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5783,
-      "forks": 541,
-      "delta_stars": 739,
+      "stars": 5802,
+      "forks": 545,
+      "delta_stars": 742,
       "url": "https://github.com/MorpheApp/morphe-patches"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1151,
-      "forks": 156,
-      "delta_stars": 492,
+      "stars": 1167,
+      "forks": 160,
+      "delta_stars": 499,
       "url": "https://github.com/AbdurazaaqMohammed/MP-Manager"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 40823,
-      "forks": 10309,
-      "delta_stars": 510,
+      "stars": 40836,
+      "forks": 10308,
+      "delta_stars": 531,
       "url": "https://github.com/halo-dev/halo"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 834,
-      "forks": 256,
-      "delta_stars": 105,
+      "stars": 837,
+      "forks": 257,
+      "delta_stars": 110,
       "url": "https://github.com/LiteLDev/LeviLauncher-Android"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 2983,
-      "forks": 1430,
-      "delta_stars": 184,
+      "stars": 2992,
+      "forks": 1432,
+      "delta_stars": 179,
       "url": "https://github.com/RikkaApps/Shizuku-API"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 4912,
-      "forks": 1086,
-      "delta_stars": 228,
+      "stars": 4916,
+      "forks": 1087,
+      "delta_stars": 229,
       "url": "https://github.com/termux/termux-api"
     },
     {
@@ -157,7 +157,7 @@
       "language_color": "#b07219",
       "stars": 6374,
       "forks": 1273,
-      "delta_stars": 161,
+      "delta_stars": 164,
       "url": "https://github.com/TGX-Android/Telegram-X"
     },
     {
@@ -168,9 +168,9 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 41559,
-      "forks": 4137,
-      "delta_stars": 790,
+      "stars": 41582,
+      "forks": 4138,
+      "delta_stars": 789,
       "url": "https://github.com/TeamNewPipe/NewPipe"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 15886,
-      "forks": 3484,
-      "delta_stars": 501,
+      "stars": 15909,
+      "forks": 3488,
+      "delta_stars": 523,
       "url": "https://github.com/microg/GmsCore"
     },
     {
@@ -194,8 +194,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 2520,
-      "forks": 376,
+      "stars": 2529,
+      "forks": 378,
       "delta_stars": 401,
       "url": "https://github.com/zalexdev/strykerapp"
     },
@@ -207,9 +207,9 @@
       "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 10802,
-      "forks": 1564,
-      "delta_stars": 150,
+      "stars": 10803,
+      "forks": 1566,
+      "delta_stars": 151,
       "url": "https://github.com/microsoft/copilot-sdk"
     },
     {
@@ -220,9 +220,9 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5870,
-      "forks": 5204,
-      "delta_stars": 246,
+      "stars": 5878,
+      "forks": 5211,
+      "delta_stars": 256,
       "url": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     {
@@ -233,9 +233,9 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 852,
+      "stars": 873,
       "forks": 48,
-      "delta_stars": 402,
+      "delta_stars": 428,
       "url": "https://github.com/hxreborn/morphe-patches"
     },
     {
@@ -246,9 +246,9 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 13896,
-      "forks": 653,
-      "delta_stars": 325,
+      "stars": 13908,
+      "forks": 654,
+      "delta_stars": 326,
       "url": "https://github.com/beemdevelopment/Aegis"
     },
     {
@@ -260,8 +260,8 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 16059,
-      "forks": 3458,
-      "delta_stars": 83,
+      "forks": 3460,
+      "delta_stars": 100,
       "url": "https://github.com/quarkusio/quarkus"
     }
   ]

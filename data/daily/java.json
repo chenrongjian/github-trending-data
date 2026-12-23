@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "daily",
   "language": "java",
   "count": 18,
@@ -12,9 +12,9 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1151,
-      "forks": 156,
-      "delta_stars": 52,
+      "stars": 1167,
+      "forks": 160,
+      "delta_stars": 18,
       "url": "https://github.com/AbdurazaaqMohammed/MP-Manager"
     },
     {
@@ -25,9 +25,9 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5870,
-      "forks": 5204,
-      "delta_stars": 82,
+      "stars": 5878,
+      "forks": 5211,
+      "delta_stars": 7,
       "url": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 34554,
-      "forks": 15786,
-      "delta_stars": 8,
+      "stars": 34440,
+      "forks": 15789,
+      "delta_stars": 11,
       "url": "https://github.com/apache/kafka"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 103745,
-      "forks": 11928,
-      "delta_stars": 102,
+      "stars": 103846,
+      "forks": 11951,
+      "delta_stars": 110,
       "url": "https://github.com/NationalSecurityAgency/ghidra"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 79659,
-      "forks": 26156,
-      "delta_stars": 32,
+      "stars": 79564,
+      "forks": 26155,
+      "delta_stars": 17,
       "url": "https://github.com/elastic/elasticsearch"
     },
     {
@@ -74,12 +74,12 @@
       "owner": "yashoncode",
       "name": "meetube",
       "full_name": "yashoncode/meetube",
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
+      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 771,
-      "forks": 79,
-      "delta_stars": 32,
+      "stars": 787,
+      "forks": 81,
+      "delta_stars": 20,
       "url": "https://github.com/yashoncode/meetube"
     },
     {
@@ -90,9 +90,9 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 12368,
-      "forks": 2737,
-      "delta_stars": 8,
+      "stars": 12372,
+      "forks": 2740,
+      "delta_stars": 4,
       "url": "https://github.com/StarRocks/starrocks"
     },
     {
@@ -103,8 +103,8 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 1296,
-      "forks": 101,
+      "stars": 1302,
+      "forks": 105,
       "delta_stars": 9,
       "url": "https://github.com/aleixrodriala/newtube"
     },
@@ -118,7 +118,7 @@
       "language_color": "#b07219",
       "stars": 1830,
       "forks": 479,
-      "delta_stars": 3,
+      "delta_stars": 2,
       "url": "https://github.com/google/adk-java"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker or Kubernetes.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 5606,
-      "forks": 787,
-      "delta_stars": 13,
+      "stars": 5611,
+      "forks": 788,
+      "delta_stars": 6,
       "url": "https://github.com/iflytek/skillhub"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 38533,
-      "forks": 9401,
-      "delta_stars": 39,
+      "stars": 38559,
+      "forks": 9412,
+      "delta_stars": 24,
       "url": "https://github.com/keycloak/keycloak"
     },
     {
@@ -155,9 +155,9 @@
       "description": "IntelliJ IDEA plugin Fast Request",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 608,
-      "forks": 231,
-      "delta_stars": 32,
+      "stars": 636,
+      "forks": 258,
+      "delta_stars": 29,
       "url": "https://github.com/dromara/fast-request"
     },
     {
@@ -168,9 +168,9 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 30750,
-      "forks": 2933,
-      "delta_stars": 14,
+      "stars": 30766,
+      "forks": 2935,
+      "delta_stars": 15,
       "url": "https://github.com/opendataloader-project/opendataloader-pdf"
     },
     {
@@ -181,8 +181,8 @@
       "description": "Open source real-time translation app for Android that runs locally",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 10837,
-      "forks": 986,
+      "stars": 10844,
+      "forks": 988,
       "delta_stars": 5,
       "url": "https://github.com/niedev/RTranslator"
     },
@@ -195,7 +195,7 @@
       "language": "Java",
       "language_color": "#b07219",
       "stars": 471,
-      "forks": 611,
+      "forks": 613,
       "delta_stars": 0,
       "url": "https://github.com/apache/maven-surefire"
     },
@@ -207,9 +207,9 @@
       "description": "A rewrite of Tachiyomi for the Desktop",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 8234,
+      "stars": 8239,
       "forks": 530,
-      "delta_stars": 7,
+      "delta_stars": 5,
       "url": "https://github.com/Suwayomi/Suwayomi-Server"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Build distributed, production-grade, long-running agents.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 6716,
-      "forks": 1750,
-      "delta_stars": 5,
+      "stars": 6720,
+      "forks": 1757,
+      "delta_stars": 4,
       "url": "https://github.com/agentscope-ai/agentscope-java"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "language_color": "#b07219",
-      "stars": 44050,
-      "forks": 9029,
-      "delta_stars": 12,
+      "stars": 44068,
+      "forks": 9030,
+      "delta_stars": 20,
       "url": "https://github.com/ashishps1/awesome-system-design-resources"
     }
   ]

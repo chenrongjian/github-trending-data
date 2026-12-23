@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "weekly",
   "language": "rust",
   "count": 14,
@@ -12,9 +12,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3758,
-      "forks": 409,
-      "delta_stars": 2750,
+      "stars": 3845,
+      "forks": 419,
+      "delta_stars": 2253,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
     {
@@ -25,9 +25,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 32773,
-      "forks": 1087,
-      "delta_stars": 11237,
+      "stars": 34496,
+      "forks": 1126,
+      "delta_stars": 11708,
       "url": "https://github.com/Ray-lea/Argus"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 13186,
-      "forks": 1002,
-      "delta_stars": 2079,
+      "stars": 13773,
+      "forks": 1030,
+      "delta_stars": 2823,
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 15741,
-      "forks": 2629,
-      "delta_stars": 3261,
+      "stars": 15955,
+      "forks": 2650,
+      "delta_stars": 2217,
       "url": "https://github.com/horizon-rust/horizon"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 13995,
-      "forks": 621,
-      "delta_stars": 3009,
+      "stars": 14231,
+      "forks": 642,
+      "delta_stars": 3217,
       "url": "https://github.com/anomalyco/rune"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 24342,
-      "forks": 2053,
-      "delta_stars": 4335,
+      "stars": 24689,
+      "forks": 2082,
+      "delta_stars": 4045,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
@@ -90,9 +90,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 23709,
-      "forks": 2778,
-      "delta_stars": 760,
+      "stars": 23943,
+      "forks": 2789,
+      "delta_stars": 1094,
       "url": "https://github.com/1jehuang/jcode"
     },
     {
@@ -103,9 +103,9 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 7862,
-      "forks": 679,
-      "delta_stars": 245,
+      "stars": 7918,
+      "forks": 686,
+      "delta_stars": 259,
       "url": "https://github.com/ZSeven-W/op-studio"
     },
     {
@@ -116,9 +116,9 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 21759,
-      "forks": 2268,
-      "delta_stars": 354,
+      "stars": 21770,
+      "forks": 2271,
+      "delta_stars": 359,
       "url": "https://github.com/cube-js/cube"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 3539,
-      "forks": 400,
-      "delta_stars": 269,
+      "stars": 3563,
+      "forks": 403,
+      "delta_stars": 290,
       "url": "https://github.com/fabio-rovai/open-ontologies"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 166766,
-      "forks": 11914,
-      "delta_stars": 2193,
+      "stars": 167026,
+      "forks": 11925,
+      "delta_stars": 2126,
       "url": "https://github.com/clash-verge-rev/clash-verge-rev"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 36805,
-      "forks": 2793,
-      "delta_stars": 970,
+      "stars": 36923,
+      "forks": 2799,
+      "delta_stars": 959,
       "url": "https://github.com/trycua/cua"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5438,
-      "forks": 466,
-      "delta_stars": 836,
+      "stars": 5492,
+      "forks": 477,
+      "delta_stars": 797,
       "url": "https://github.com/longbridge/nsh"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5610,
-      "forks": 692,
-      "delta_stars": 1115,
+      "stars": 5808,
+      "forks": 719,
+      "delta_stars": 1313,
       "url": "https://github.com/ardia-browser/ardia"
     }
   ]

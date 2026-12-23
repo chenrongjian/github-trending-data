@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "daily",
   "language": "typescript",
   "count": 21,
@@ -12,9 +12,9 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 4868,
-      "forks": 762,
-      "delta_stars": 1088,
+      "stars": 5703,
+      "forks": 849,
+      "delta_stars": 821,
       "url": "https://github.com/openhackai/OpenHack"
     },
     {
@@ -25,9 +25,9 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 128484,
-      "forks": 16706,
-      "delta_stars": 310,
+      "stars": 128930,
+      "forks": 16757,
+      "delta_stars": 534,
       "url": "https://github.com/earendil-works/pi"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 84748,
-      "forks": 9337,
-      "delta_stars": 32,
+      "stars": 85018,
+      "forks": 9352,
+      "delta_stars": 291,
       "url": "https://github.com/vitejs/vite"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 10328,
-      "forks": 642,
-      "delta_stars": 1932,
+      "stars": 11489,
+      "forks": 714,
+      "delta_stars": 1287,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
@@ -64,9 +64,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 24341,
-      "forks": 2369,
-      "delta_stars": 1503,
+      "stars": 24875,
+      "forks": 2413,
+      "delta_stars": 601,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
@@ -77,9 +77,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 123595,
-      "forks": 8042,
-      "delta_stars": 213,
+      "stars": 123747,
+      "forks": 8058,
+      "delta_stars": 151,
       "url": "https://github.com/immich-app/immich"
     },
     {
@@ -90,9 +90,9 @@
       "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 4603,
-      "forks": 2450,
-      "delta_stars": 50,
+      "stars": 4621,
+      "forks": 2463,
+      "delta_stars": 20,
       "url": "https://github.com/tianma-if/edgeever"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 12409,
-      "forks": 2219,
-      "delta_stars": 102,
+      "stars": 12475,
+      "forks": 2233,
+      "delta_stars": 84,
       "url": "https://github.com/elie222/rakazo"
     },
     {
@@ -116,9 +116,9 @@
       "description": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 18605,
+      "stars": 18625,
       "forks": 3464,
-      "delta_stars": 28,
+      "delta_stars": 27,
       "url": "https://github.com/chatfire-AI/huobao-drama"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 44700,
-      "forks": 4050,
-      "delta_stars": 117,
+      "stars": 44830,
+      "forks": 4062,
+      "delta_stars": 140,
       "url": "https://github.com/vercel-labs/skills"
     },
     {
@@ -142,9 +142,9 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16392,
-      "forks": 1626,
-      "delta_stars": 227,
+      "stars": 16714,
+      "forks": 1657,
+      "delta_stars": 326,
       "url": "https://github.com/l0ng-ai/openidea"
     },
     {
@@ -155,9 +155,9 @@
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 64658,
-      "forks": 25009,
-      "delta_stars": 53,
+      "stars": 64718,
+      "forks": 25004,
+      "delta_stars": 54,
       "url": "https://github.com/sansan0/TrendRadar"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 26714,
-      "forks": 3341,
-      "delta_stars": 97,
+      "stars": 26798,
+      "forks": 3355,
+      "delta_stars": 100,
       "url": "https://github.com/pascalorg/editor"
     },
     {
@@ -181,9 +181,9 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 48728,
-      "forks": 7457,
-      "delta_stars": 302,
+      "stars": 48921,
+      "forks": 7488,
+      "delta_stars": 222,
       "url": "https://github.com/THU-MAIC/OpenMAIC"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 160130,
-      "forks": 24841,
-      "delta_stars": 136,
+      "stars": 160241,
+      "forks": 24859,
+      "delta_stars": 138,
       "url": "https://github.com/anthropics/claude-code"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 27627,
-      "forks": 2086,
-      "delta_stars": 53,
+      "stars": 27677,
+      "forks": 2093,
+      "delta_stars": 54,
       "url": "https://github.com/readest/readest"
     },
     {
@@ -220,9 +220,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 23763,
-      "forks": 2011,
-      "delta_stars": 106,
+      "stars": 23854,
+      "forks": 2018,
+      "delta_stars": 98,
       "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Design real interfaces with your own AI agents",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 788,
-      "forks": 94,
-      "delta_stars": 81,
+      "stars": 830,
+      "forks": 104,
+      "delta_stars": 43,
       "url": "https://github.com/brijr/gui"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 80856,
-      "forks": 5394,
-      "delta_stars": 200,
+      "stars": 80968,
+      "forks": 5405,
+      "delta_stars": 123,
       "url": "https://github.com/colbymchenry/codegraph"
     },
     {
@@ -259,9 +259,9 @@
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 41805,
-      "forks": 5008,
-      "delta_stars": 136,
+      "stars": 41870,
+      "forks": 5019,
+      "delta_stars": 82,
       "url": "https://github.com/can1357/oh-my-pi"
     },
     {
@@ -272,9 +272,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 204709,
-      "forks": 13282,
-      "delta_stars": 2978,
+      "stars": 207615,
+      "forks": 13478,
+      "delta_stars": 3012,
       "url": "https://github.com/stablyai/orca"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "monthly",
   "language": "c",
   "count": 15,
@@ -12,9 +12,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "language_color": "#555555",
-      "stars": 158867,
-      "forks": 14518,
-      "delta_stars": 3693,
+      "stars": 158949,
+      "forks": 14522,
+      "delta_stars": 3737,
       "url": "https://github.com/Genymobile/scrcpy"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "language_color": "#555555",
-      "stars": 28543,
-      "forks": 2783,
-      "delta_stars": 385,
+      "stars": 28552,
+      "forks": 2788,
+      "delta_stars": 381,
       "url": "https://github.com/meta/zstd"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 34589,
-      "forks": 8451,
-      "delta_stars": 2009,
+      "stars": 34606,
+      "forks": 8453,
+      "delta_stars": 1862,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -51,9 +51,9 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 29824,
-      "forks": 13753,
-      "delta_stars": 546,
+      "stars": 29845,
+      "forks": 13761,
+      "delta_stars": 566,
       "url": "https://github.com/openwrt/openwrt"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "language_color": "#555555",
-      "stars": 142752,
-      "forks": 8799,
-      "delta_stars": 1749,
+      "stars": 142831,
+      "forks": 8802,
+      "delta_stars": 1806,
       "url": "https://github.com/microsoft/PowerToys"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "language_color": "#555555",
-      "stars": 1736,
-      "forks": 406,
-      "delta_stars": 237,
+      "stars": 1749,
+      "forks": 417,
+      "delta_stars": 242,
       "url": "https://github.com/VirtualBox/virtualbox"
     },
     {
@@ -90,9 +90,9 @@
       "description": "",
       "language": "C",
       "language_color": "#555555",
-      "stars": 773,
+      "stars": 776,
       "forks": 255,
-      "delta_stars": 562,
+      "delta_stars": 547,
       "url": "https://github.com/06066060606060/t2can-universal-unlock"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "language_color": "#555555",
-      "stars": 17254,
-      "forks": 3256,
-      "delta_stars": 246,
+      "stars": 17270,
+      "forks": 3260,
+      "delta_stars": 249,
       "url": "https://github.com/libsdl-org/SDL"
     },
     {
@@ -116,9 +116,9 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "language_color": "#555555",
-      "stars": 3149,
-      "forks": 225,
-      "delta_stars": 1365,
+      "stars": 3172,
+      "forks": 230,
+      "delta_stars": 1233,
       "url": "https://github.com/LiberNT/LiberNT"
     },
     {
@@ -129,9 +129,9 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 7454,
-      "forks": 2961,
-      "delta_stars": 216,
+      "stars": 7455,
+      "forks": 2968,
+      "delta_stars": 218,
       "url": "https://github.com/madler/zlib"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 2895,
-      "forks": 256,
-      "delta_stars": 1362,
+      "stars": 3079,
+      "forks": 276,
+      "delta_stars": 1434,
       "url": "https://github.com/Gamer92000/echo-dot-assist"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "language_color": "#555555",
-      "stars": 759,
+      "stars": 765,
       "forks": 109,
-      "delta_stars": 234,
+      "delta_stars": 241,
       "url": "https://github.com/luka-dev/mib2q-carplay-rgi"
     },
     {
@@ -168,9 +168,9 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "language_color": "#555555",
-      "stars": 15027,
-      "forks": 1359,
-      "delta_stars": 1500,
+      "stars": 15069,
+      "forks": 1361,
+      "delta_stars": 1503,
       "url": "https://github.com/daijro/camoucat"
     },
     {
@@ -181,9 +181,9 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "language_color": "#555555",
-      "stars": 28141,
-      "forks": 1603,
-      "delta_stars": 433,
+      "stars": 28151,
+      "forks": 1612,
+      "delta_stars": 456,
       "url": "https://github.com/valkey-io/valkey"
     },
     {
@@ -194,9 +194,9 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "language_color": "#555555",
-      "stars": 25497,
+      "stars": 25520,
       "forks": 1803,
-      "delta_stars": 449,
+      "delta_stars": 463,
       "url": "https://github.com/HandBrake/HandBrake"
     }
   ]

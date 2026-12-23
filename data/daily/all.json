@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "daily",
   "language": "all",
   "count": 20,
@@ -12,9 +12,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 8427,
-      "forks": 761,
-      "delta_stars": 2494,
+      "stars": 10988,
+      "forks": 909,
+      "delta_stars": 2976,
       "url": "https://github.com/NVIDIA/NOCA"
     },
     {
@@ -25,9 +25,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 8126,
-      "forks": 728,
-      "delta_stars": 2300,
+      "stars": 8925,
+      "forks": 795,
+      "delta_stars": 1059,
       "url": "https://github.com/google/GNM"
     },
     {
@@ -38,9 +38,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 12079,
-      "forks": 1291,
-      "delta_stars": 568,
+      "stars": 12515,
+      "forks": 1313,
+      "delta_stars": 494,
       "url": "https://github.com/deepseek-ai/3FS"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 7627,
-      "forks": 775,
-      "delta_stars": 457,
+      "stars": 8452,
+      "forks": 842,
+      "delta_stars": 851,
       "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 26676,
-      "forks": 2229,
-      "delta_stars": 109,
+      "stars": 27127,
+      "forks": 2257,
+      "delta_stars": 430,
       "url": "https://github.com/google/skills"
     },
     {
@@ -77,9 +77,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 42345,
-      "forks": 6744,
-      "delta_stars": 829,
+      "stars": 43094,
+      "forks": 6794,
+      "delta_stars": 744,
       "url": "https://github.com/HKUDS/Vibe-Trading"
     },
     {
@@ -90,9 +90,9 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 12475,
-      "forks": 1874,
-      "delta_stars": 1024,
+      "stars": 12886,
+      "forks": 1899,
+      "delta_stars": 508,
       "url": "https://github.com/NVIDIA/garak"
     },
     {
@@ -103,9 +103,9 @@
       "description": "",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 32298,
-      "forks": 3195,
-      "delta_stars": 516,
+      "stars": 33008,
+      "forks": 3237,
+      "delta_stars": 839,
       "url": "https://github.com/google-research/harness2"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 59944,
-      "forks": 4651,
-      "delta_stars": 55,
+      "stars": 60319,
+      "forks": 4676,
+      "delta_stars": 419,
       "url": "https://github.com/alibaba/open-code-review"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 4867,
-      "forks": 762,
-      "delta_stars": 1088,
+      "stars": 5703,
+      "forks": 849,
+      "delta_stars": 821,
       "url": "https://github.com/openhackai/OpenHack"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "language_color": "#e34c26",
-      "stars": 13094,
-      "forks": 1394,
-      "delta_stars": 918,
+      "stars": 13633,
+      "forks": 1419,
+      "delta_stars": 571,
       "url": "https://github.com/MengTo/Skills"
     },
     {
@@ -155,9 +155,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 23709,
-      "forks": 2778,
-      "delta_stars": 336,
+      "stars": 23943,
+      "forks": 2789,
+      "delta_stars": 269,
       "url": "https://github.com/1jehuang/jcode"
     },
     {
@@ -168,9 +168,9 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 175352,
-      "forks": 78577,
-      "delta_stars": 16,
+      "stars": 175636,
+      "forks": 78595,
+      "delta_stars": 310,
       "url": "https://github.com/twbs/bootstrap"
     },
     {
@@ -181,9 +181,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 167190,
-      "forks": 17495,
-      "delta_stars": 415,
+      "stars": 168420,
+      "forks": 17596,
+      "delta_stars": 1255,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 13186,
-      "forks": 1002,
-      "delta_stars": 803,
+      "stars": 13773,
+      "forks": 1030,
+      "delta_stars": 648,
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
@@ -207,9 +207,9 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 128484,
-      "forks": 16706,
-      "delta_stars": 310,
+      "stars": 128930,
+      "forks": 16757,
+      "delta_stars": 534,
       "url": "https://github.com/earendil-works/pi"
     },
     {
@@ -220,9 +220,9 @@
       "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
       "language": "HTML",
       "language_color": "#e34c26",
-      "stars": 7402,
-      "forks": 354,
-      "delta_stars": 110,
+      "stars": 7873,
+      "forks": 368,
+      "delta_stars": 495,
       "url": "https://github.com/Jakubantalik/transitions.dev"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 84748,
-      "forks": 9337,
-      "delta_stars": 32,
+      "stars": 85018,
+      "forks": 9352,
+      "delta_stars": 291,
       "url": "https://github.com/vitejs/vite"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 10328,
-      "forks": 642,
-      "delta_stars": 1932,
+      "stars": 11489,
+      "forks": 714,
+      "delta_stars": 1287,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
@@ -259,9 +259,9 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "language_color": "#3572A5",
-      "stars": 100584,
-      "forks": 14733,
-      "delta_stars": 412,
+      "stars": 101448,
+      "forks": 14808,
+      "delta_stars": 858,
       "url": "https://github.com/hacksider/Deep-Live-Cam"
     }
   ]

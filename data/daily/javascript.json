@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "daily",
   "language": "javascript",
   "count": 10,
@@ -12,9 +12,9 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 175352,
-      "forks": 78577,
-      "delta_stars": 16,
+      "stars": 175637,
+      "forks": 78595,
+      "delta_stars": 310,
       "url": "https://github.com/twbs/bootstrap"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 326779,
-      "forks": 47693,
-      "delta_stars": 666,
+      "stars": 327440,
+      "forks": 47772,
+      "delta_stars": 701,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 1346,
-      "forks": 379,
-      "delta_stars": 266,
+      "stars": 1376,
+      "forks": 388,
+      "delta_stars": 32,
       "url": "https://github.com/HiveForensics-AI/knolo-core"
     },
     {
@@ -51,8 +51,8 @@
       "description": "Use Codex from Claude Code to review code or delegate tasks.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 36116,
-      "forks": 2511,
+      "stars": 36141,
+      "forks": 2516,
       "delta_stars": 25,
       "url": "https://github.com/openai/codex-plugin-cc"
     },
@@ -64,9 +64,9 @@
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 32641,
-      "forks": 2802,
-      "delta_stars": 299,
+      "stars": 32858,
+      "forks": 2821,
+      "delta_stars": 244,
       "url": "https://github.com/wheresryan22/anatomy"
     },
     {
@@ -77,9 +77,9 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 7543,
-      "forks": 645,
-      "delta_stars": 144,
+      "stars": 7645,
+      "forks": 661,
+      "delta_stars": 116,
       "url": "https://github.com/InukaAsith/TwinDesk"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 816,
-      "forks": 69,
-      "delta_stars": 66,
+      "stars": 862,
+      "forks": 78,
+      "delta_stars": 47,
       "url": "https://github.com/bohr109/cs329z-learning-notes"
     },
     {
@@ -103,9 +103,9 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 90338,
-      "forks": 5467,
-      "delta_stars": 29,
+      "stars": 90239,
+      "forks": 5479,
+      "delta_stars": 18,
       "url": "https://github.com/sveltejs/svelte"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 29308,
-      "forks": 1664,
-      "delta_stars": 233,
+      "stars": 29495,
+      "forks": 1675,
+      "delta_stars": 191,
       "url": "https://github.com/citrolabs/ego-lite"
     },
     {
@@ -129,9 +129,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 122116,
-      "forks": 37438,
-      "delta_stars": 167,
+      "stars": 122251,
+      "forks": 37463,
+      "delta_stars": 149,
       "url": "https://github.com/mrdoob/three.js"
     }
   ]

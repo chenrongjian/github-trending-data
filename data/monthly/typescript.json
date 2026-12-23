@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "monthly",
   "language": "typescript",
   "count": 22,
@@ -12,9 +12,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 204709,
-      "forks": 13282,
-      "delta_stars": 70792,
+      "stars": 207615,
+      "forks": 13478,
+      "delta_stars": 72467,
       "url": "https://github.com/stablyai/orca"
     },
     {
@@ -25,9 +25,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 108713,
-      "forks": 18062,
-      "delta_stars": 39454,
+      "stars": 109771,
+      "forks": 18191,
+      "delta_stars": 38900,
       "url": "https://github.com/pingdotgg/t3code"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 27152,
-      "forks": 2961,
-      "delta_stars": 9011,
+      "stars": 27370,
+      "forks": 2989,
+      "delta_stars": 8970,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -51,9 +51,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 18735,
-      "forks": 1660,
-      "delta_stars": 7539,
+      "stars": 18841,
+      "forks": 1664,
+      "delta_stars": 7174,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 112126,
-      "forks": 10526,
-      "delta_stars": 24240,
+      "stars": 112833,
+      "forks": 10619,
+      "delta_stars": 24312,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 24861,
-      "forks": 1633,
-      "delta_stars": 9464,
+      "stars": 24996,
+      "forks": 1646,
+      "delta_stars": 9512,
       "url": "https://github.com/thesysdev/openui"
     },
     {
@@ -90,9 +90,9 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 83213,
-      "forks": 6026,
-      "delta_stars": 7029,
+      "stars": 83247,
+      "forks": 6035,
+      "delta_stars": 6883,
       "url": "https://github.com/toeverything/AFFiNE"
     },
     {
@@ -103,9 +103,9 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 9074,
-      "forks": 758,
-      "delta_stars": 4414,
+      "stars": 9225,
+      "forks": 765,
+      "delta_stars": 4467,
       "url": "https://github.com/arjun988/blender-skills"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 223085,
-      "forks": 11629,
-      "delta_stars": 17562,
+      "stars": 223443,
+      "forks": 11647,
+      "delta_stars": 17097,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 48728,
-      "forks": 7456,
-      "delta_stars": 4538,
+      "stars": 48921,
+      "forks": 7488,
+      "delta_stars": 4724,
       "url": "https://github.com/THU-MAIC/OpenMAIC"
     },
     {
@@ -142,9 +142,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 96034,
-      "forks": 14700,
-      "delta_stars": 5198,
+      "stars": 96089,
+      "forks": 14711,
+      "delta_stars": 5240,
       "url": "https://github.com/koala73/worldmonitor"
     },
     {
@@ -155,9 +155,9 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 103158,
-      "forks": 7278,
-      "delta_stars": 2547,
+      "stars": 103274,
+      "forks": 7293,
+      "delta_stars": 2561,
       "url": "https://github.com/microsoft/playwright"
     },
     {
@@ -168,9 +168,9 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 28654,
-      "forks": 3593,
-      "delta_stars": 4176,
+      "stars": 28748,
+      "forks": 3601,
+      "delta_stars": 4174,
       "url": "https://github.com/getpaseo/paseo"
     },
     {
@@ -181,9 +181,9 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 44700,
-      "forks": 4050,
-      "delta_stars": 4364,
+      "stars": 44830,
+      "forks": 4062,
+      "delta_stars": 4372,
       "url": "https://github.com/vercel-labs/skills"
     },
     {
@@ -194,9 +194,9 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 37188,
-      "forks": 1804,
-      "delta_stars": 1759,
+      "stars": 37278,
+      "forks": 1807,
+      "delta_stars": 1812,
       "url": "https://github.com/motiondivision/motion"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 55112,
-      "forks": 6485,
-      "delta_stars": 3028,
+      "stars": 55152,
+      "forks": 6493,
+      "delta_stars": 3079,
       "url": "https://github.com/KeygraphHQ/shannon"
     },
     {
@@ -220,9 +220,9 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16392,
-      "forks": 1626,
-      "delta_stars": 6508,
+      "stars": 16714,
+      "forks": 1657,
+      "delta_stars": 6660,
       "url": "https://github.com/l0ng-ai/openidea"
     },
     {
@@ -233,9 +233,9 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 33574,
-      "forks": 1650,
-      "delta_stars": 805,
+      "stars": 33598,
+      "forks": 1654,
+      "delta_stars": 850,
       "url": "https://github.com/honojs/hono"
     },
     {
@@ -246,9 +246,9 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 16696,
-      "forks": 2071,
-      "delta_stars": 979,
+      "stars": 16701,
+      "forks": 2074,
+      "delta_stars": 981,
       "url": "https://github.com/yc-software/qm"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 3340,
-      "forks": 308,
-      "delta_stars": 1413,
+      "stars": 3370,
+      "forks": 309,
+      "delta_stars": 1402,
       "url": "https://github.com/alexgreensh/anidoodle"
     },
     {
@@ -272,9 +272,9 @@
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 66826,
-      "forks": 3425,
-      "delta_stars": 1704,
+      "stars": 66870,
+      "forks": 3422,
+      "delta_stars": 1697,
       "url": "https://github.com/upstash/context7"
     },
     {
@@ -285,9 +285,9 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 54717,
-      "forks": 5432,
-      "delta_stars": 1194,
+      "stars": 54746,
+      "forks": 5439,
+      "delta_stars": 1190,
       "url": "https://github.com/CherryHQ/cherry-studio"
     }
   ]

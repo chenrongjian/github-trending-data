@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "weekly",
   "language": "javascript",
-  "count": 11,
+  "count": 12,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 12777,
-      "forks": 1494,
-      "delta_stars": 3891,
+      "stars": 12925,
+      "forks": 1507,
+      "delta_stars": 3920,
       "url": "https://github.com/openai/plugins"
     },
     {
@@ -25,9 +25,9 @@
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 21088,
-      "forks": 6274,
-      "delta_stars": 2549,
+      "stars": 21405,
+      "forks": 6315,
+      "delta_stars": 2492,
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 43911,
-      "forks": 2888,
-      "delta_stars": 3543,
+      "stars": 44140,
+      "forks": 2908,
+      "delta_stars": 2916,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
@@ -51,9 +51,9 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 76320,
-      "forks": 5214,
-      "delta_stars": 464,
+      "stars": 76413,
+      "forks": 5216,
+      "delta_stars": 455,
       "url": "https://github.com/juliangarnier/anime"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 1346,
-      "forks": 379,
-      "delta_stars": 970,
+      "stars": 1376,
+      "forks": 388,
+      "delta_stars": 1160,
       "url": "https://github.com/HiveForensics-AI/knolo-core"
     },
     {
@@ -77,9 +77,9 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 41983,
-      "forks": 2286,
-      "delta_stars": 1114,
+      "stars": 42131,
+      "forks": 2295,
+      "delta_stars": 1106,
       "url": "https://github.com/maboloshi/github-chinese"
     },
     {
@@ -90,9 +90,9 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 7543,
-      "forks": 645,
-      "delta_stars": 998,
+      "stars": 7645,
+      "forks": 661,
+      "delta_stars": 1057,
       "url": "https://github.com/InukaAsith/TwinDesk"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 4892,
-      "forks": 466,
-      "delta_stars": 499,
+      "stars": 4913,
+      "forks": 469,
+      "delta_stars": 505,
       "url": "https://github.com/Javis603/token-monitor"
     },
     {
@@ -116,9 +116,9 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 29308,
-      "forks": 1664,
-      "delta_stars": 1286,
+      "stars": 29495,
+      "forks": 1675,
+      "delta_stars": 1292,
       "url": "https://github.com/citrolabs/ego-lite"
     },
     {
@@ -129,9 +129,9 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 122682,
-      "forks": 37588,
-      "delta_stars": 260,
+      "stars": 122583,
+      "forks": 37591,
+      "delta_stars": 281,
       "url": "https://github.com/nodejs/node"
     },
     {
@@ -142,10 +142,23 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "language_color": "#f1e05a",
-      "stars": 122116,
-      "forks": 37438,
-      "delta_stars": 836,
+      "stars": 122251,
+      "forks": 37463,
+      "delta_stars": 856,
       "url": "https://github.com/mrdoob/three.js"
+    },
+    {
+      "rank": 12,
+      "owner": "unkwsr",
+      "name": "open-aim",
+      "full_name": "unkwsr/open-aim",
+      "description": "VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "stars": 670,
+      "forks": 147,
+      "delta_stars": 105,
+      "url": "https://github.com/unkwsr/open-aim"
     }
   ]
 }

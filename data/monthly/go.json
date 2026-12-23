@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:36:20.363Z",
+  "generated_at": "2026-12-23T21:25:06.666Z",
   "since": "monthly",
   "language": "go",
   "count": 24,
@@ -12,9 +12,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 49716,
-      "forks": 17926,
-      "delta_stars": 34294,
+      "stars": 50698,
+      "forks": 18283,
+      "delta_stars": 34089,
       "url": "https://github.com/BaaRai/ARTEX"
     },
     {
@@ -25,9 +25,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 5604,
-      "forks": 406,
-      "delta_stars": 5092,
+      "stars": 5647,
+      "forks": 409,
+      "delta_stars": 5117,
       "url": "https://github.com/google-gemini/gemini-api-cli"
     },
     {
@@ -38,9 +38,9 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 78686,
-      "forks": 15134,
-      "delta_stars": 971,
+      "stars": 78595,
+      "forks": 15135,
+      "delta_stars": 1016,
       "url": "https://github.com/grafana/grafana"
     },
     {
@@ -51,9 +51,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 47734,
-      "forks": 9483,
-      "delta_stars": 891,
+      "stars": 47758,
+      "forks": 9488,
+      "delta_stars": 925,
       "url": "https://github.com/cli/cli"
     },
     {
@@ -64,9 +64,9 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 61347,
-      "forks": 8055,
-      "delta_stars": 4370,
+      "stars": 61519,
+      "forks": 8075,
+      "delta_stars": 4414,
       "url": "https://github.com/multica-ai/multica"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 41426,
-      "forks": 3737,
-      "delta_stars": 2216,
+      "stars": 41501,
+      "forks": 3745,
+      "delta_stars": 2267,
       "url": "https://github.com/tailscale/tailscale"
     },
     {
@@ -90,9 +90,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 41291,
-      "forks": 1116,
-      "delta_stars": 1743,
+      "stars": 41320,
+      "forks": 1121,
+      "delta_stars": 1748,
       "url": "https://github.com/aquasecurity/trivy"
     },
     {
@@ -103,9 +103,9 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 92024,
-      "forks": 5719,
-      "delta_stars": 1652,
+      "stars": 92064,
+      "forks": 5721,
+      "delta_stars": 1695,
       "url": "https://github.com/syncthing/syncthing"
     },
     {
@@ -116,9 +116,9 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 41170,
-      "forks": 2198,
-      "delta_stars": 1024,
+      "stars": 41181,
+      "forks": 2199,
+      "delta_stars": 1050,
       "url": "https://github.com/gofiber/fiber"
     },
     {
@@ -129,9 +129,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 66122,
-      "forks": 6404,
-      "delta_stars": 729,
+      "stars": 66145,
+      "forks": 6409,
+      "delta_stars": 766,
       "url": "https://github.com/traefik/traefik"
     },
     {
@@ -142,9 +142,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 201204,
-      "forks": 13896,
-      "delta_stars": 6327,
+      "stars": 201393,
+      "forks": 13900,
+      "delta_stars": 6358,
       "url": "https://github.com/avelino/awesome-go"
     },
     {
@@ -155,9 +155,9 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 5255,
-      "forks": 487,
-      "delta_stars": 3546,
+      "stars": 5381,
+      "forks": 504,
+      "delta_stars": 3566,
       "url": "https://github.com/t8y2/motty"
     },
     {
@@ -168,9 +168,9 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 30333,
-      "forks": 1991,
-      "delta_stars": 2530,
+      "stars": 30383,
+      "forks": 1994,
+      "delta_stars": 2552,
       "url": "https://github.com/GopeedLab/gopeed"
     },
     {
@@ -182,8 +182,8 @@
       "language": "Go",
       "language_color": "#00ADD8",
       "stars": 30632,
-      "forks": 2191,
-      "delta_stars": 225,
+      "forks": 2190,
+      "delta_stars": 246,
       "url": "https://github.com/spf13/viper"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Like Prometheus, but for logs.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 29665,
-      "forks": 4266,
-      "delta_stars": 558,
+      "stars": 29674,
+      "forks": 4264,
+      "delta_stars": 590,
       "url": "https://github.com/grafana/loki"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 4233,
-      "forks": 2433,
-      "delta_stars": 1816,
+      "stars": 4287,
+      "forks": 2461,
+      "delta_stars": 1839,
       "url": "https://github.com/RuoJi6/ARTEX"
     },
     {
@@ -220,9 +220,9 @@
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 8857,
-      "forks": 858,
-      "delta_stars": 335,
+      "stars": 8862,
+      "forks": 859,
+      "delta_stars": 364,
       "url": "https://github.com/fluxcd/flux2"
     },
     {
@@ -233,9 +233,9 @@
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 17333,
-      "forks": 1868,
-      "delta_stars": 439,
+      "stars": 17344,
+      "forks": 1866,
+      "delta_stars": 441,
       "url": "https://github.com/googleapis/mcp-toolbox"
     },
     {
@@ -246,9 +246,9 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 47205,
-      "forks": 2702,
-      "delta_stars": 1303,
+      "stars": 47270,
+      "forks": 2704,
+      "delta_stars": 1324,
       "url": "https://github.com/juanfont/headscale"
     },
     {
@@ -259,9 +259,9 @@
       "description": "Lightweight Kubernetes",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 34792,
+      "stars": 34795,
       "forks": 2840,
-      "delta_stars": 429,
+      "delta_stars": 443,
       "url": "https://github.com/k3s-io/k3s"
     },
     {
@@ -272,9 +272,9 @@
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 30273,
-      "forks": 5523,
-      "delta_stars": 516,
+      "stars": 30275,
+      "forks": 5526,
+      "delta_stars": 547,
       "url": "https://github.com/goharbor/harbor"
     },
     {
@@ -285,9 +285,9 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 18266,
-      "forks": 1166,
-      "delta_stars": 357,
+      "stars": 18269,
+      "forks": 1169,
+      "delta_stars": 360,
       "url": "https://github.com/tinygo-org/tinygo"
     },
     {
@@ -299,8 +299,8 @@
       "language": "Go",
       "language_color": "#00ADD8",
       "stars": 26490,
-      "forks": 3273,
-      "delta_stars": 441,
+      "forks": 3275,
+      "delta_stars": 472,
       "url": "https://github.com/rancher/rancher"
     },
     {
@@ -311,9 +311,9 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 1899,
-      "forks": 232,
-      "delta_stars": 1090,
+      "stars": 1953,
+      "forks": 239,
+      "delta_stars": 1098,
       "url": "https://github.com/HuskerMinion/techo5"
     }
   ]
