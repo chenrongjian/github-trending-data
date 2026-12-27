@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:14:31.267Z",
+  "generated_at": "2026-12-27T20:50:14.151Z",
   "since": "monthly",
   "language": "c++",
   "count": 22,
@@ -12,9 +12,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 10211,
-      "forks": 1771,
-      "delta_stars": 7891,
+      "stars": 10456,
+      "forks": 1802,
+      "delta_stars": 8035,
       "url": "https://github.com/jesdga95/basalt"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 92550,
-      "forks": 39609,
-      "delta_stars": 1990,
+      "stars": 92568,
+      "forks": 39606,
+      "delta_stars": 1996,
       "url": "https://github.com/bitcoin/bitcoin"
     },
     {
@@ -38,9 +38,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 13645,
-      "forks": 1197,
-      "delta_stars": 1192,
+      "stars": 13731,
+      "forks": 1210,
+      "delta_stars": 1220,
       "url": "https://github.com/jrouwe/JoltPhysics"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 9698,
-      "forks": 817,
-      "delta_stars": 757,
+      "stars": 9724,
+      "forks": 823,
+      "delta_stars": 761,
       "url": "https://github.com/zeux/meshoptimizer"
     },
     {
@@ -64,9 +64,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 5044,
-      "forks": 564,
-      "delta_stars": 2225,
+      "stars": 5138,
+      "forks": 573,
+      "delta_stars": 2226,
       "url": "https://github.com/incoai/splash"
     },
     {
@@ -77,9 +77,9 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 56486,
-      "forks": 6466,
-      "delta_stars": 1164,
+      "stars": 56511,
+      "forks": 6472,
+      "delta_stars": 1159,
       "url": "https://github.com/ggml-org/whisper.cpp"
     },
     {
@@ -90,9 +90,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 51781,
-      "forks": 9546,
-      "delta_stars": 825,
+      "stars": 51798,
+      "forks": 9555,
+      "delta_stars": 807,
       "url": "https://github.com/ClickHouse/ClickHouse"
     },
     {
@@ -103,9 +103,9 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 18008,
-      "forks": 3307,
-      "delta_stars": 525,
+      "stars": 18029,
+      "forks": 3312,
+      "delta_stars": 538,
       "url": "https://github.com/official-stockfish/Stockfish"
     },
     {
@@ -116,9 +116,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 69640,
-      "forks": 7841,
-      "delta_stars": 21518,
+      "stars": 70304,
+      "forks": 7895,
+      "delta_stars": 21632,
       "url": "https://github.com/Niko1221/Strata"
     },
     {
@@ -129,9 +129,9 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 140830,
-      "forks": 27921,
-      "delta_stars": 5227,
+      "stars": 140974,
+      "forks": 27990,
+      "delta_stars": 5234,
       "url": "https://github.com/ggml-org/llama.cpp"
     },
     {
@@ -142,36 +142,36 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 14928,
-      "forks": 1620,
-      "delta_stars": 7253,
+      "stars": 14985,
+      "forks": 1630,
+      "delta_stars": 6674,
       "url": "https://github.com/kunkundi/crossdesk"
     },
     {
       "rank": 12,
-      "owner": "throneproj",
-      "name": "Throne",
-      "full_name": "throneproj/Throne",
-      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 9323,
-      "forks": 689,
-      "delta_stars": 1289,
-      "url": "https://github.com/throneproj/Throne"
-    },
-    {
-      "rank": 13,
       "owner": "qbittorrent",
       "name": "qBittorrent",
       "full_name": "qbittorrent/qBittorrent",
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 43125,
-      "forks": 5123,
-      "delta_stars": 1256,
+      "stars": 43175,
+      "forks": 5133,
+      "delta_stars": 1267,
       "url": "https://github.com/qbittorrent/qBittorrent"
+    },
+    {
+      "rank": 13,
+      "owner": "throneproj",
+      "name": "Throne",
+      "full_name": "throneproj/Throne",
+      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 9346,
+      "forks": 695,
+      "delta_stars": 1309,
+      "url": "https://github.com/throneproj/Throne"
     },
     {
       "rank": 14,
@@ -181,9 +181,9 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 34046,
-      "forks": 7996,
-      "delta_stars": 457,
+      "stars": 34054,
+      "forks": 8012,
+      "delta_stars": 462,
       "url": "https://github.com/telegramdesktop/tdesktop"
     },
     {
@@ -194,9 +194,9 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 122894,
-      "forks": 28136,
-      "delta_stars": 2477,
+      "stars": 123005,
+      "forks": 28155,
+      "delta_stars": 2483,
       "url": "https://github.com/godotengine/godot"
     },
     {
@@ -207,9 +207,9 @@
       "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 2040,
-      "forks": 581,
-      "delta_stars": 663,
+      "stars": 2045,
+      "forks": 583,
+      "delta_stars": 621,
       "url": "https://github.com/hypery11/flipper-tesla-fsd"
     },
     {
@@ -220,62 +220,62 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 5587,
-      "forks": 517,
-      "delta_stars": 734,
+      "stars": 5623,
+      "forks": 525,
+      "delta_stars": 745,
       "url": "https://github.com/TokisanGames/Terrain3D"
     },
     {
       "rank": 18,
-      "owner": "Helldez",
-      "name": "BigMoeOnEdge",
-      "full_name": "Helldez/BigMoeOnEdge",
-      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
+      "owner": "google",
+      "name": "or-tools",
+      "full_name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 1727,
-      "forks": 178,
-      "delta_stars": 615,
-      "url": "https://github.com/Helldez/BigMoeOnEdge"
+      "stars": 15884,
+      "forks": 2742,
+      "delta_stars": 1186,
+      "url": "https://github.com/google/or-tools"
     },
     {
       "rank": 19,
+      "owner": "SunshineStream",
+      "name": "Sunshine",
+      "full_name": "SunshineStream/Sunshine",
+      "description": "Self-hosted game stream host for Moonlight.",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 45541,
+      "forks": 2636,
+      "delta_stars": 1702,
+      "url": "https://github.com/SunshineStream/Sunshine"
+    },
+    {
+      "rank": 20,
+      "owner": "imputnet",
+      "name": "helium",
+      "full_name": "imputnet/helium",
+      "description": "Private, fast, and honest web browser",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 24378,
+      "forks": 803,
+      "delta_stars": 1398,
+      "url": "https://github.com/imputnet/helium"
+    },
+    {
+      "rank": 21,
       "owner": "k2-fsa",
       "name": "sherpa-onnx",
       "full_name": "k2-fsa/sherpa-onnx",
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 16910,
-      "forks": 2077,
-      "delta_stars": 689,
+      "stars": 16929,
+      "forks": 2085,
+      "delta_stars": 687,
       "url": "https://github.com/k2-fsa/sherpa-onnx"
-    },
-    {
-      "rank": 20,
-      "owner": "OrcaSlicer",
-      "name": "OrcaSlicer",
-      "full_name": "OrcaSlicer/OrcaSlicer",
-      "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 17078,
-      "forks": 3779,
-      "delta_stars": 444,
-      "url": "https://github.com/OrcaSlicer/OrcaSlicer"
-    },
-    {
-      "rank": 21,
-      "owner": "ClassicOldSong",
-      "name": "Apollo",
-      "full_name": "ClassicOldSong/Apollo",
-      "description": "Sunshine fork - The easiest way to stream with the native resolution of your client device",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 12206,
-      "forks": 669,
-      "delta_stars": 549,
-      "url": "https://github.com/ClassicOldSong/Apollo"
     },
     {
       "rank": 22,
@@ -285,9 +285,9 @@
       "description": "Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 8498,
-      "forks": 1095,
-      "delta_stars": 373,
+      "stars": 8505,
+      "forks": 1098,
+      "delta_stars": 384,
       "url": "https://github.com/leejet/stable-diffusion.cpp"
     }
   ]
