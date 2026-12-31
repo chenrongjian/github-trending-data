@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T22:15:43.711Z",
+  "generated_at": "2026-12-31T21:59:50.957Z",
   "since": "weekly",
   "language": "rust",
-  "count": 9,
+  "count": 8,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 15450,
-      "forks": 1120,
-      "delta_stars": 2379,
+      "stars": 15493,
+      "forks": 1124,
+      "delta_stars": 1867,
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
@@ -25,9 +25,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 10524,
-      "forks": 633,
-      "delta_stars": 1132,
+      "stars": 10548,
+      "forks": 638,
+      "delta_stars": 881,
       "url": "https://github.com/pydantic/monty"
     },
     {
@@ -38,9 +38,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 45266,
-      "forks": 1436,
-      "delta_stars": 10896,
+      "stars": 46486,
+      "forks": 1477,
+      "delta_stars": 11076,
       "url": "https://github.com/Ray-lea/Argus"
     },
     {
@@ -51,75 +51,62 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 36880,
-      "forks": 1348,
-      "delta_stars": 364,
+      "stars": 36947,
+      "forks": 1350,
+      "delta_stars": 391,
       "url": "https://github.com/qarmin/czkawka"
     },
     {
       "rank": 5,
-      "owner": "alphaXiv",
-      "name": "OpenResearch",
-      "full_name": "alphaXiv/OpenResearch",
-      "description": "Turn your coding agents into research agents",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 9669,
-      "forks": 717,
-      "delta_stars": 621,
-      "url": "https://github.com/alphaXiv/OpenResearch"
-    },
-    {
-      "rank": 6,
-      "owner": "nautechsystems",
-      "name": "nautilus_trader",
-      "full_name": "nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 33008,
-      "forks": 4612,
-      "delta_stars": 432,
-      "url": "https://github.com/nautechsystems/nautilus_trader"
-    },
-    {
-      "rank": 7,
-      "owner": "opengeos",
-      "name": "RustGIS",
-      "full_name": "opengeos/RustGIS",
-      "description": "A fast, free and open-source GIS in pure Rust.",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 3831,
-      "forks": 588,
-      "delta_stars": 374,
-      "url": "https://github.com/opengeos/RustGIS"
-    },
-    {
-      "rank": 8,
-      "owner": "thisnick",
-      "name": "agent-wechat",
-      "full_name": "thisnick/agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 5768,
-      "forks": 2328,
-      "delta_stars": 4352,
-      "url": "https://github.com/thisnick/agent-wechat"
-    },
-    {
-      "rank": 9,
       "owner": "physicsdolphin",
       "name": "nv-uefi-unlocker",
       "full_name": "physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "language_color": "#dea584",
-      "stars": 5735,
-      "forks": 445,
-      "delta_stars": 1667,
+      "stars": 7667,
+      "forks": 548,
+      "delta_stars": 1864,
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "rank": 6,
+      "owner": "krakenfx",
+      "name": "kraken-cli",
+      "full_name": "krakenfx/kraken-cli",
+      "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 1345,
+      "forks": 169,
+      "delta_stars": 168,
+      "url": "https://github.com/krakenfx/kraken-cli"
+    },
+    {
+      "rank": 7,
+      "owner": "alphaXiv",
+      "name": "OpenResearch",
+      "full_name": "alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 9850,
+      "forks": 728,
+      "delta_stars": 641,
+      "url": "https://github.com/alphaXiv/OpenResearch"
+    },
+    {
+      "rank": 8,
+      "owner": "nautechsystems",
+      "name": "nautilus_trader",
+      "full_name": "nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 33029,
+      "forks": 4614,
+      "delta_stars": 366,
+      "url": "https://github.com/nautechsystems/nautilus_trader"
     }
   ]
 }
