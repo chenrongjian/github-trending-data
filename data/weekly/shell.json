@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T21:59:50.957Z",
+  "generated_at": "2027-01-01T22:22:00.172Z",
   "since": "weekly",
   "language": "shell",
-  "count": 12,
+  "count": 11,
   "list": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 4931,
-      "forks": 447,
-      "delta_stars": 1028,
+      "stars": 5084,
+      "forks": 454,
+      "delta_stars": 1096,
       "url": "https://github.com/wondelai/skills"
     },
     {
@@ -25,9 +25,9 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 45317,
-      "forks": 6069,
-      "delta_stars": 1056,
+      "stars": 45436,
+      "forks": 6090,
+      "delta_stars": 1060,
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
     },
     {
@@ -38,9 +38,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 363524,
-      "forks": 30736,
-      "delta_stars": 6480,
+      "stars": 364703,
+      "forks": 30841,
+      "delta_stars": 6994,
       "url": "https://github.com/mattpocock/skills"
     },
     {
@@ -51,9 +51,9 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 96860,
-      "forks": 10723,
-      "delta_stars": 306,
+      "stars": 96905,
+      "forks": 10725,
+      "delta_stars": 260,
       "url": "https://github.com/nvm-sh/nvm"
     },
     {
@@ -64,9 +64,9 @@
       "description": "",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 2302,
-      "forks": 271,
-      "delta_stars": 61,
+      "stars": 2315,
+      "forks": 272,
+      "delta_stars": 59,
       "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin"
     },
     {
@@ -77,78 +77,13 @@
       "description": "",
       "language": "Shell",
       "language_color": "#89e051",
-      "stars": 1430,
-      "forks": 190,
-      "delta_stars": 78,
+      "stars": 1440,
+      "forks": 191,
+      "delta_stars": 81,
       "url": "https://github.com/Marker284/yandex-station-extended"
     },
     {
       "rank": 7,
-      "owner": "pi-hole",
-      "name": "pi-hole",
-      "full_name": "pi-hole/pi-hole",
-      "description": "A black hole for Internet advertisements",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 63203,
-      "forks": 3447,
-      "delta_stars": 216,
-      "url": "https://github.com/pi-hole/pi-hole"
-    },
-    {
-      "rank": 8,
-      "owner": "RROrg",
-      "name": "rr",
-      "full_name": "RROrg/rr",
-      "description": "Redpill Recovery (arpl-i18n)",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 8903,
-      "forks": 1410,
-      "delta_stars": 12,
-      "url": "https://github.com/RROrg/rr"
-    },
-    {
-      "rank": 9,
-      "owner": "wolfi-dev",
-      "name": "os",
-      "full_name": "wolfi-dev/os",
-      "description": "Main package repository for production Wolfi images",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 1331,
-      "forks": 465,
-      "delta_stars": 3,
-      "url": "https://github.com/wolfi-dev/os"
-    },
-    {
-      "rank": 10,
-      "owner": "yetone",
-      "name": "alma-releases",
-      "full_name": "yetone/alma-releases",
-      "description": "",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 871,
-      "forks": 31,
-      "delta_stars": 71,
-      "url": "https://github.com/yetone/alma-releases"
-    },
-    {
-      "rank": 11,
-      "owner": "InfinityLoop1308",
-      "name": "PipePipe",
-      "full_name": "InfinityLoop1308/PipePipe",
-      "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
-      "language": "Shell",
-      "language_color": "#89e051",
-      "stars": 7624,
-      "forks": 301,
-      "delta_stars": 86,
-      "url": "https://github.com/InfinityLoop1308/PipePipe"
-    },
-    {
-      "rank": 12,
       "owner": "armbian",
       "name": "build",
       "full_name": "armbian/build",
@@ -156,9 +91,61 @@
       "language": "Shell",
       "language_color": "#89e051",
       "stars": 5638,
-      "forks": 3357,
-      "delta_stars": 24,
+      "forks": 3356,
+      "delta_stars": 25,
       "url": "https://github.com/armbian/build"
+    },
+    {
+      "rank": 8,
+      "owner": "yetone",
+      "name": "alma-releases",
+      "full_name": "yetone/alma-releases",
+      "description": "",
+      "language": "Shell",
+      "language_color": "#89e051",
+      "stars": 877,
+      "forks": 31,
+      "delta_stars": 70,
+      "url": "https://github.com/yetone/alma-releases"
+    },
+    {
+      "rank": 9,
+      "owner": "pi-hole",
+      "name": "pi-hole",
+      "full_name": "pi-hole/pi-hole",
+      "description": "A black hole for Internet advertisements",
+      "language": "Shell",
+      "language_color": "#89e051",
+      "stars": 63222,
+      "forks": 3451,
+      "delta_stars": 211,
+      "url": "https://github.com/pi-hole/pi-hole"
+    },
+    {
+      "rank": 10,
+      "owner": "wolfi-dev",
+      "name": "os",
+      "full_name": "wolfi-dev/os",
+      "description": "Main package repository for production Wolfi images",
+      "language": "Shell",
+      "language_color": "#89e051",
+      "stars": 1332,
+      "forks": 465,
+      "delta_stars": 3,
+      "url": "https://github.com/wolfi-dev/os"
+    },
+    {
+      "rank": 11,
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "language_color": "#89e051",
+      "stars": 346968,
+      "forks": 30754,
+      "delta_stars": 3526,
+      "url": "https://github.com/obra/superpowers"
     }
   ]
 }
